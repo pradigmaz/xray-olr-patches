@@ -1,4 +1,4 @@
-[RU](README.md) | [EN](README.en.md) | [ZH](README.zh-Hans.md) | [DE](README.de.md) | [ES](README.es.md) | [FR](README.fr.md) | [JA](README.ja.md) | [KK](README.kk.md) | [KO](README.ko.md) | [PL](README.pl.md) | [UK](README.uk.md)
+[RU](README.md) | [EN](README.en.md) | [ZH](README.zh-Hans.md) | [DE](README.de.md) | [ES](README.es.md) | [FR](README.fr.md) | [KK](README.kk.md) | [PL](README.pl.md) | [UK](README.uk.md)
 
 <p align="center">
   <img src="assets/logo.png" alt="Oblivion Lost Remake" width="140">
