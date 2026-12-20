@@ -1,7 +1,7 @@
 {
-  "version": "2.0.2",
-  "url_win_x64": "https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.2/OLR_Launcher.exe",
-  "sha256_win_x64": "a2320d536186f1a1000ea89fb0ddd40b5b9a586b449d6a1e06f7d4f326f9bf4a",
-  "url_linux_x64": "https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.2/OLR_Launcher.exe",
-  "sha256_linux_x64": "a2320d536186f1a1000ea89fb0ddd40b5b9a586b449d6a1e06f7d4f326f9bf4a"
+  "version": "2.0.3",
+  "url_win_x64": "https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.3/OLR_Launcher.exe",
+  "sha256_win_x64": "80009ffc2c6256af02f17e31668c8464119708a74515867319cb7844eb000d14",
+  "url_linux_x64": "https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.3/OLR_Launcher.exe",
+  "sha256_linux_x64": "80009ffc2c6256af02f17e31668c8464119708a74515867319cb7844eb000d14"
 }
