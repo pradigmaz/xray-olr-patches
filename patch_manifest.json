@@ -1,9 +1,9 @@
 {
   "version": "3.2.1.1",
-  "revision": 2,
+  "revision": 3,
   "archive_url": "https://github.com/pradigmaz/xray-olr-patches/releases/download/v3.2.1.1/OLR_3.2.1.1_Hotfix.7z",
-  "archive_size": 43557003,
-  "archive_sha256": "5a9894fac50f72ed9bcff084aec6f325552802105d92f53704e5da6425d60113",
+  "archive_size": 43342180,
+  "archive_sha256": "2870b1f5b3280074c75b3fd0591cef027dfa8181e2fc95cdfdca66c7e54e90c9",
   "notes_ru": "Кумулятивный хотфикс OLR 3.2.1.1 (x64): исправлен вылет по заданиям на Янтаре и в Тёмной лощине, сцена с напарником на Свалке без выброса при раннем посещении Агропрома, ограничение скорости транспорта (20–22 км/ч), наложение текста в интерфейсе автомобиля на 1366x768 и 4:3, а также враждебность встречающего сталкера в Крысиных катакомбах; включает все изменения 3.2.1 и 3.2.0.1–3.2.0.7.",
   "notes_en": "Cumulative OLR 3.2.1.1 hotfix (x64): fixed Yantar/Darkscape quest crash, Garbage partner cutscene without blowout when visiting Agroprom early, 20–22 km/h vehicle speed cap, overlapping vehicle HUD text on 1366x768 and 4:3, and Rat Catacombs greeter stalker hostility; includes all changes from 3.2.1 and 3.2.0.1–3.2.0.7.",
   "files": [
@@ -2894,8 +2894,8 @@
     },
     {
       "path": "gamedata.db_20_core",
-      "size": 19349990,
-      "sha256": "7394df640e872c54f9a8578f7b1bfdf925f016d9484739345252e630edec6d7e"
+      "size": 19349995,
+      "sha256": "118007e865a40d54933cc1400111f218564cc4b18a56f93817ef55f04dd935ce"
     },
     {
       "path": "gamedata.db_21_locales",
