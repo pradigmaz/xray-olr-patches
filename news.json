@@ -1,0 +1,46 @@
+[
+  {
+    "id": "3.2.1",
+    "title_ru": "Патч OLR 3.2.1 (x64)",
+    "title_en": "OLR 3.2.1 Patch (x64)",
+    "body_ru": "Кумулятивный патч 3.2.1 для Oblivion Lost Remake 3.2 (20.12.2026).\n\nВключает все исправления из хотфиксов 3.2.0.1–3.2.0.7 и новые обновления:\n- Переход на единую систему локализаций (ru, en, uk, kk, de, fr, pl), переключение языка и шрифта (Graffiti / системный) в настройках игры\n- Добавлена и обновлена польская локализация; шрифт Graffiti дополнен поддержкой символов pl, uk и kk\n- Добавлены субтитры для зарубежных локализаций (автоматически скрыты для ru, uk, kk)\n- OLR Launcher v2: новый интерфейс, 15 языков, лента новостей, визуальные аддоны, докачка загрузок, откат патчей и лаунчера во вкладке «Диагностика»\n- Исправлены замедление бега и растянутые прыжки при просадках FPS, снижена нагрузка физики на слабые ПК\n- Исправлены отображение нейтралов и врагов на миникарте и в ПДА при отключённом распознавании НПС, иконка Майора («BloodCall») в ПДА и дубликат портрета эколога\n- Обновлены звук выстрела «Протекты», внешний вид газового Корпуса, текстуры и карты рельефа перчаток\n- Исправлены вылеты и текстовые ошибки в диалогах (включая Доктора и сюжетные ветки)",
+    "body_en": "Cumulative patch 3.2.1 for Oblivion Lost Remake 3.2 (2026-12-20).\n\nIncludes all fixes from hotfixes 3.2.0.1–3.2.0.7 and new updates:\n- Unified localization system (ru, en, uk, kk, de, fr, pl) with in-game language and font (Graffiti / system) switching\n- Added and updated Polish localization; Graffiti font expanded with Polish, Ukrainian, and Kazakh characters\n- Added subtitles for foreign localizations (automatically hidden for ru, uk, kk)\n- OLR Launcher v2: new interface, 15 languages, news feed, visual addons, resumable downloads, patch and launcher rollback in Diagnostics\n- Fixed slow-motion running and overly long jumps during FPS drops, reduced physics CPU load on weaker PCs\n- Fixed neutral/enemy markers on minimap and PDA when NPC recognition is disabled, Major (\"BloodCall\") PDA icon, and duplicate ecologist portrait\n- Updated Protecta firing sound, gas Korpus visuals, glove textures and bump maps\n- Fixed crashes and text errors in dialogs (including Doctor and main story lines)",
+    "date": "2026-12-20",
+    "tag": "v3.2.1",
+    "url": "https://github.com/pradigmaz/xray-olr-patches/releases/tag/v3.2.1",
+    "image_url": null
+  },
+  {
+    "id": "3.2.0.7",
+    "title_ru": "Хотфикс 3.2.0.7",
+    "title_en": "Hotfix 3.2.0.7",
+    "body_ru": "Кумулятивный хотфикс 3.2.0.7 для Oblivion Lost Remake 3.2 (17.12.2026).\n\nВключает все исправления 3.2.0.1–3.2.0.6 и новые правки 3.2.0.7:\n- Исправлено замедление бега (слоумо) и слишком далёкие прыжки при просадках FPS, снижена нагрузка физики на слабые процессоры\n- Исправлен вылет при загрузке сохранения в Баре из-за отсутствующего серверного объекта НПС\n- Исправлена ошибка, из-за которой Аметист в Баре не списывал деньги за срочный ремонт\n- Исправлена работа досок объявлений у Жабы, Осведомителя и Сахарова, а также сдача заказов на ликвидацию и предметных заданий\n- Исправлен вылет в Катакомбах и на новых локациях при вопросе сталкерам о месте\n- Исправлены повторы и ночной спам динамических сообщений в ПДА, восстановлены реакции сталкеров, убраны отладочные сообщения выброса\n- Исправлен эффект грави-аномалии под ногами после подбора артефакта и звук выбора среднего гравитационного артефакта\n- Исправлен лишний перезапуск рендера в настройках, скорректирована громкость дождя под открытым небом\n- В описания костюмов добавлена скорость восстановления выносливости, обновлены текстуры и карты рельефа перчаток, исправлены перчатки костюма Голмара и квест Спрута на Свалке",
+    "body_en": "Cumulative hotfix 3.2.0.7 for Oblivion Lost Remake 3.2 (2026-12-17).\n\nIncludes all fixes from 3.2.0.1–3.2.0.6 and new 3.2.0.7 changes:\n- Fixed slow-motion running and overly long jumps during FPS drops, reduced physics CPU load on weaker processors\n- Fixed a crash when loading a save in the Bar caused by a missing NPC server object\n- Fixed a bug where Amethyst in the Bar did not charge money for urgent repairs\n- Fixed bulletin boards at Toad (Zhaba), Informant, and Sakharov, as well as turning in elimination contracts and item quests\n- Fixed a crash in the Catacombs and on new locations when asking stalkers about the place\n- Fixed repeated and nighttime spam of dynamic PDA messages, restored stalker reactions, removed debug blowout messages\n- Fixed the gravitational anomaly effect under the player's feet after picking up an artifact and the selection sound for medium gravitational artifacts\n- Fixed an unnecessary renderer restart in settings, adjusted outdoor rain volume\n- Added stamina recovery rate to suit descriptions, updated glove textures and bump maps, fixed Golmar suit gloves and Octopus (Sprut) quest at the Garbage",
+    "date": "2026-12-17",
+    "tag": "v3.2.0.7",
+    "url": "https://github.com/pradigmaz/xray-olr-patches/releases/tag/v3.2.0.7",
+    "image_url": null
+  },
+  {
+    "id": "3.2.0.6",
+    "title_ru": "Хотфикс 3.2.0.6",
+    "title_en": "Hotfix 3.2.0.6",
+    "body_ru": "Кумулятивный хотфикс 3.2.0.6 для Oblivion Lost Remake 3.2 (12.12.2026).\n\nВключает все исправления 3.2.0.1–3.2.0.5 и новые правки 3.2.0.6:\n- Выбор реплик клавишами 1–9 в диалогах теперь работает с первого нажатия, без предварительного клика мышкой\n- Исправлено положение за спиной у LR-300, «Протекты», «Страйкера» и «Винтореза»",
+    "body_en": "Cumulative hotfix 3.2.0.6 for Oblivion Lost Remake 3.2 (2026-12-12).\n\nIncludes all fixes from 3.2.0.1–3.2.0.5 and new 3.2.0.6 changes:\n- Selecting dialog replies with keys 1–9 now works on the first press without clicking with the mouse first\n- Fixed back-holstered weapon positioning for LR-300, Protecta, Striker, and Vintorez",
+    "date": "2026-12-12",
+    "tag": "v3.2.0.6",
+    "url": "https://github.com/pradigmaz/xray-olr-patches/releases/tag/v3.2.0.6",
+    "image_url": null
+  },
+  {
+    "id": "3.2.0.5",
+    "title_ru": "Хотфикс 3.2.0.5 (rev 2)",
+    "title_en": "Hotfix 3.2.0.5 (rev 2)",
+    "body_ru": "Кумулятивный хотфикс 3.2.0.5 (rev 2) для Oblivion Lost Remake 3.2 (12.12.2026).\n\nВключает все исправления 3.2.0.1–3.2.0.4 и правки 3.2.0.5:\n- При выключенной настройке «Распознавание НПС» сталкеры на миникарте и в ПДА отображаются белыми точками без цвета, а при включённой — цветными метками вместе с телами\n- Исправлен вылет при запуске на старых процессорах без инструкции POPCNT (например, Intel Core 2)\n- Дальность прорисовки теней на динамическом освещении возвращена к уровню OLR 3.1.6; устранено мерцание и запоздалое появление дальних ламп и костров\n- Восстановлены штатные настройки HDR, bloom и фонового освещения на динамическом освещении (исправлена ослабленная шкала HDR из первой ревизии)\n- Исправлено редкое почернение неба при отключении HDR в настройках\n- Снижены микрофризы и просадки 1% / 0.1% Low: догрузка текстур после префетча, сглаживание физики после загрузки, очистка памяти Lua на экране загрузки и оптимизация фоновой проверки на Агропроме\n- Исправлен вылет при переходе на локацию (в т.ч. на Медприбор) из-за несовпадения костей модели после смены экипировки НПС\n- Исправлен вылет на Медприборе при столкновении физических объектов с полтергейстами\n- Исправлен вылет при попытке надеть лишний налобный фонарь на заполненный пояс",
+    "body_en": "Cumulative hotfix 3.2.0.5 (rev 2) for Oblivion Lost Remake 3.2 (2026-12-12).\n\nIncludes all fixes from 3.2.0.1–3.2.0.4 and 3.2.0.5 changes:\n- When \"NPC Recognition\" is disabled, stalkers appear on the minimap and PDA as uncolored white dots; when enabled, colored markers are shown along with corpses\n- Fixed a startup crash on older CPUs without the POPCNT instruction (e.g., Intel Core 2)\n- Dynamic lighting shadow draw distance restored to OLR 3.1.6 level; eliminated flickering and delayed pop-in of distant lamps and campfires\n- Restored standard HDR, bloom, and ambient lighting settings on dynamic lighting (fixed the weakened HDR scale from revision 1)\n- Fixed a rare blackened sky issue when disabling HDR in settings\n- Reduced micro-stutters and 1% / 0.1% low FPS drops: texture streaming after prefetch, physics smoothing after loading, Lua memory cleanup on loading screen, and background check optimization on Agroprom\n- Fixed a crash during level transitions (including Medpribor) caused by model bone mismatch after NPC equipment changes\n- Fixed a crash at Medpribor when physical objects collide with poltergeists\n- Fixed a crash when trying to equip an extra headlamp onto a full belt",
+    "date": "2026-12-12",
+    "tag": "v3.2.0.5",
+    "url": "https://github.com/pradigmaz/xray-olr-patches/releases/tag/v3.2.0.5",
+    "image_url": null
+  }
+]
