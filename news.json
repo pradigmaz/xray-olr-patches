@@ -1,5 +1,26 @@
 [
   {
+    "id": "3.2.1.1",
+    "title_ru": "Хотфикс 3.2.1.1",
+    "title_en": "Hotfix 3.2.1.1",
+    "body_ru": "Кумулятивный хотфикс 3.2.1.1 для Oblivion Lost Remake 3.2 (20.12.2026).\n\nУстанавливается поверх OLR 3.2.0 и OLR 3.2.1:\n- Исправлен вылет на Янтаре (и аналогичные вылеты по квестам в Тёмной Лощине) из-за потерянных данных заданий\n- Исправлена поломка сюжетной сцены с напарником и выбросом на Свалке, если игрок заранее заходил на Агропром до похода с напарником\n- Исправлено ограничение скорости транспорта (~20–22 км/ч на любой передаче) — машины снова разгоняются штатно\n- Исправлено наложение текста приборной панели транспорта (аккумулятор, топливо, скорость) и смещение надписей выше рамки на разрешениях 1366×768 и 4:3\n- Исправлена враждебность встречающего сталкера в Крысиных катакомбах по заданию Жабы — диалог теперь доступен при любой репутации",
+    "body_en": "Cumulative hotfix 3.2.1.1 for Oblivion Lost Remake 3.2 (2026-12-20).\n\nInstalls over OLR 3.2.0 and OLR 3.2.1:\n- Fixed a crash on Yantar (and matching quest crashes in Darkscape) caused by missing quest data entries\n- Fixed the Garbage partner cutscene and blowout failing to trigger after visiting Agroprom early before the story trip\n- Fixed vehicle speed being capped at ~20–22 km/h in every gear — cars accelerate normally again\n- Fixed overlapping vehicle dashboard HUD text (battery, fuel, speed) and text floating above the frame at 1366×768 and 4:3\n- Fixed the greeter stalker in the Rat Catacombs (Toad's quest) turning hostile — his dialog is now always accessible regardless of reputation",
+    "translations": {
+      "pl": {
+        "title": "Hotfix 3.2.1.1",
+        "body": "Kumulatywny hotfix 3.2.1.1 dla Oblivion Lost Remake 3.2 (20.12.2026).\n\nInstalowany na OLR 3.2.0 i OLR 3.2.1:\n- Naprawiono wylot na Jantarze (oraz analogiczne wyloty w zadaniach w Mrocznym Parowie) spowodowany brakującymi wpisami zadań\n- Naprawiono błąd sceny fabularnej z towarzyszem i emisją na Wysypisku po wcześniejszym wejściu na Agroprom przed wyprawą z towarzyszem\n- Naprawiono ograniczenie prędkości pojazdów (~20–22 km/h na każdym biegu) — samochody znów przyspieszają normalnie\n- Naprawiono nakładanie się tekstu deski rozdzielczej pojazdu (akumulator, paliwo, prędkość) i przesunięcie napisów nad ramkę w rozdzielczościach 1366×768 oraz 4:3\n- Naprawiono wrogość stalkera witającego w Szczurzych Katakumbach w zadaniu Żaby — dialog jest teraz dostępny niezależnie od reputacji"
+      },
+      "zh": {
+        "title": "热修补丁 3.2.1.1",
+        "body": "Oblivion Lost Remake 3.2 累积热修补丁 3.2.1.1 (2026-12-20)。\n\n可直接覆盖安装于 OLR 3.2.0 与 OLR 3.2.1：\n- 修复杨塔尔（及黑暗峡谷同类任务）因任务数据条目缺失导致的闪退\n- 修复在主线同行前提前进入农垦研究所，导致垃圾场同伴过场动画与喷发无法触发的问题\n- 修复载具在任意档位下最高时速被限制在约 20–22 km/h 的问题，车辆现已恢复正常加速\n- 修复 1366×768 与 4:3 分辨率下车辆仪表盘 HUD 文字（电瓶、油量、速度）重叠及偏移至边框上方的问题\n- 修复蛤蟆任务中鼠穴地下墓穴迎宾潜行者变为敌对的问题，现在无论声望如何均可正常对话"
+      }
+    },
+    "date": "2026-12-20",
+    "tag": "v3.2.1.1",
+    "url": "https://github.com/pradigmaz/xray-olr-patches/releases/tag/v3.2.1.1",
+    "image_url": null
+  },
+  {
     "id": "3.2.1",
     "title_ru": "Патч OLR 3.2.1 (x64)",
     "title_en": "OLR 3.2.1 Patch (x64)",
