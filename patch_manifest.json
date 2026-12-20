@@ -1,21 +1,1891 @@
 {
   "version": "3.2.1",
-  "revision": 1,
+  "revision": 2,
   "archive_url": "https://github.com/pradigmaz/xray-olr-patches/releases/download/v3.2.1/OLR_3.2.1_Patch.7z",
-  "archive_size": 38333560,
-  "archive_sha256": "fce71732bc8900f6c27c73358d36596b1cc255ad350e30f9258d47fcae717417",
-  "notes_ru": "Кумулятивный патч OLR 3.2.1 (x64): полная мультиязычность, польский перевод, новый лаунчер v2 и все фиксы 3.2.0.1-3.2.0.7.",
-  "notes_en": "Cumulative OLR 3.2.1 (x64) patch: unified multilingual support, Polish translation, new Launcher v2, and all 3.2.0.1-3.2.0.7 fixes.",
+  "archive_size": 43395235,
+  "archive_sha256": "0e0f1caab0203133d97358cc76df3d5936d74970e4cd1e2ef22934c3cd390f2a",
+  "notes_ru": "Кумулятивный патч OLR 3.2.1 (rev 2, x64): полная мультиязычность, польский перевод (metek58, yellow), новый лаунчер v2 и все фиксы 3.2.0.1-3.2.0.7.",
+  "notes_en": "Cumulative OLR 3.2.1 (rev 2, x64) patch: unified multilingual support, Polish translation (metek58, yellow), new Launcher v2, and all 3.2.0.1-3.2.0.7 fixes.",
   "files": [
-    {
-      "path": "OLR_Launcher.exe",
-      "size": 15726080,
-      "sha256": "8cb28c5c321952f1ede518b8540b00c229e3e81af8343b30425f90402d51afb2"
-    },
     {
       "path": "_translators_kit/README_TRANSLATORS.md",
       "size": 8084,
       "sha256": "c6de48bbe5f579d8c5219e3e974d99a9bb08c6b6054bca200f1e65e281a59f3d"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/stable_dialog_manager.xml",
+      "size": 74774,
+      "sha256": "d6d74c932243b4a74f1bbb86733dc633f2c9533d23c775e7860cfceb1af7ef47"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/stable_dialog_manager_uni.xml",
+      "size": 928,
+      "sha256": "e6142262761259d4c9a67c9a0a88f70963f2ce1ca992493a2a5fd70762462ea0"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/stable_dialogs.xml",
+      "size": 1452,
+      "sha256": "d366bad6f2bcc9109708a0faa77b6c43ba2e545850be536b244440d083711a6d"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/stable_dialogs_aes.xml",
+      "size": 7938,
+      "sha256": "9d5ce6b15932b60b6c1c50232ec2175e6fef9c98aebc5c47b1ac1326be39c50d"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/stable_dialogs_agroprom.xml",
+      "size": 5437,
+      "sha256": "5e700a6c275c6a9ac49c1d9994bf79b5e257e8b90aa8a42c3cbd02e251044f8a"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/stable_dialogs_bar.xml",
+      "size": 153456,
+      "sha256": "04c0ccc88498788da90b18abb594bc6fa75bbe38c931647991ae7405a02249e1"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/stable_dialogs_darkvalley.xml",
+      "size": 6115,
+      "sha256": "22088cc82b90b6ec980e7dcfcf8737fe1de087d882bd2c1698483c879651d99c"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/stable_dialogs_escape.xml",
+      "size": 105878,
+      "sha256": "9ff5dd81ec8b2e94022a5601b7fe87ba373945c5bd9b77c51236942fdb5439c7"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/stable_dialogs_garbage.xml",
+      "size": 1041,
+      "sha256": "702eae473fce4ce990bca04d25b7f2fe0226fc2fd1214931d7858dc64d6af9dc"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/stable_dialogs_military.xml",
+      "size": 12486,
+      "sha256": "e3405061bce3543e43a7e53e226298d7deef7a9cc2db4c2e1f7d64c5faaf6b98"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/stable_dialogs_yantar.xml",
+      "size": 29422,
+      "sha256": "b88f954cad31f3106466b9d4f0b98559c6e3469c0e3498c7266dda9d2b616892"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/string_table_dialogs_nick_agroprom.xml",
+      "size": 7836,
+      "sha256": "e950a8013c40aeed7f61d2c2dc8c6e1481512b4351e6620b43d254ce8244a66c"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/string_table_dialogs_nick_bar.xml",
+      "size": 36246,
+      "sha256": "2692e6410c939f96b6a8745230b390cb9f95b3ef1bf3d67c8624189e11666265"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/string_table_dialogs_nick_darkvalley.xml",
+      "size": 10833,
+      "sha256": "6f525c290997528574f4310668fa635c1ede445902d32e65657f5198c1d2a0c5"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/string_table_dialogs_nick_escape.xml",
+      "size": 40145,
+      "sha256": "7f5290a6b98c7012a6ee9a77d99cfdbcce891f114cb30428ec32966685ccfcac"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/string_table_dialogs_nick_factions.xml",
+      "size": 5779,
+      "sha256": "3257c3a39c158c850747f2f8c8ec91053347030561a5859a96fdf777e1fcd71b"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/string_table_dialogs_nick_garbage.xml",
+      "size": 877,
+      "sha256": "d14c6ada88d697631fc1feb9d04b2e2769ee0d1588d8056533c3918b862d7301"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/string_table_dialogs_nick_generic.xml",
+      "size": 18128,
+      "sha256": "b685ff95a883071b6ba2b08bc3f2a7d096b65adf91a5dee234e87133cf3bac05"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/string_table_dialogs_nick_military.xml",
+      "size": 1422,
+      "sha256": "f520e2708d2188a9626a4ab6ba1c760c7d399291d0c8c598b64c93de671fcd0e"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/string_table_dialogs_nick_north.xml",
+      "size": 10526,
+      "sha256": "7f6fec732fbad04a066ce87f50bad5350c529e0eca7e3ac67e4db07e084a6b8c"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/string_table_dialogs_nick_npcs.xml",
+      "size": 34257,
+      "sha256": "4f566139cfa4beb120f91b659801986518362565bf05db1277ba83656b9a76cf"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/string_table_dialogs_nick_other_locs.xml",
+      "size": 9301,
+      "sha256": "e79f32ecc66a0509577df04e6b1763b81843ccee5bc0197992dd40455b125182"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/string_table_dialogs_nick_radar.xml",
+      "size": 1951,
+      "sha256": "b7e1e48f50ec8ad0f3bc56fe6b57bb59711c80e7a67a2ee2f42a790a64ed349e"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/string_table_dialogs_nick_scientists.xml",
+      "size": 24508,
+      "sha256": "353a1be1341f96743544e1e5989a1154f3571bacc45cad6ff52332814ec0508b"
+    },
+    {
+      "path": "_translators_kit/de/dialogs/string_table_dialogs_nick_yantar.xml",
+      "size": 19813,
+      "sha256": "c293c2bece688eccef3a2203bd2ce28c109c353037af4df87aa3f14cec902ab7"
+    },
+    {
+      "path": "_translators_kit/de/encyclopedia/stable_stories.xml",
+      "size": 38952,
+      "sha256": "0b4f15a4255a1aae80ef18a3bbd71717f7954f10b0f96ccab47decb642da1065"
+    },
+    {
+      "path": "_translators_kit/de/encyclopedia/stable_storyline_info_agroprom.xml",
+      "size": 1552,
+      "sha256": "9b3ac6039cd24235f510312ef25861315575f7cdeb7ab7fa6c5fecb747b530ea"
+    },
+    {
+      "path": "_translators_kit/de/encyclopedia/stable_storyline_info_bar-rostok.xml",
+      "size": 503,
+      "sha256": "29f9531f918dac0ec734978c062bab7d39a34f91bbc6408b859ff71acdcb01d1"
+    },
+    {
+      "path": "_translators_kit/de/encyclopedia/stable_storyline_info_bar.xml",
+      "size": 2097,
+      "sha256": "9c0e63cbd7032c6e81813e424904934148c77ae175c89d8f88d8d63bae9141f8"
+    },
+    {
+      "path": "_translators_kit/de/encyclopedia/stable_storyline_info_deadcity.xml",
+      "size": 1494,
+      "sha256": "8109960a1b3ca3da7d18093a229be04b89eb964cd5d96181b17e8937c75c9564"
+    },
+    {
+      "path": "_translators_kit/de/encyclopedia/stable_storyline_info_escape.xml",
+      "size": 1006,
+      "sha256": "5d9827452478a4c13c8e97fdc87d92327be7203bfcc2b4ee167558e9defe577a"
+    },
+    {
+      "path": "_translators_kit/de/encyclopedia/stable_storyline_info_garbage.xml",
+      "size": 5485,
+      "sha256": "c2a1de0fdeabb8931e5b0717ac56d9e98c2a5ebf73ab625984cbed565668aa73"
+    },
+    {
+      "path": "_translators_kit/de/encyclopedia/stable_storyline_info_military.xml",
+      "size": 6401,
+      "sha256": "87fa29362f124d5133cc23e18f5125ca1d54631a77a2056bc9738a516dabe548"
+    },
+    {
+      "path": "_translators_kit/de/encyclopedia/stable_storyline_info_pripyat.xml",
+      "size": 919,
+      "sha256": "abab2407cebd931c7e3c9f6f444a0b669ef201d8946b54e270a9039abd605e5e"
+    },
+    {
+      "path": "_translators_kit/de/encyclopedia/stable_storyline_info_radar.xml",
+      "size": 2390,
+      "sha256": "ec8ad0e9c0735ec1de140e013106dbd872a0567c5907ed92a2248a3890ef5aca"
+    },
+    {
+      "path": "_translators_kit/de/encyclopedia/stable_storyline_info_sarcofag.xml",
+      "size": 1203,
+      "sha256": "5e27ab2c7878ebc9f1a27e002d5d195eb0ebbc848f152a146e0797c0e68f4e4b"
+    },
+    {
+      "path": "_translators_kit/de/encyclopedia/stable_storyline_info_yantar.xml",
+      "size": 6850,
+      "sha256": "b03b066e3e5a3659fc05e4136dfd406734b2a7f9c981f2ab70d364fd23e0aa83"
+    },
+    {
+      "path": "_translators_kit/de/encyclopedia/string_table_enc_equipment.xml",
+      "size": 6015,
+      "sha256": "1f84bf6046dabd2402f68284190469691b47d35543cb4a03cef80dd244cb0c6f"
+    },
+    {
+      "path": "_translators_kit/de/encyclopedia/string_table_enc_mutants.xml",
+      "size": 16089,
+      "sha256": "a5077400532842c8bf987912a39a9acdf226ccc41c614e5287185e0ab9f48290"
+    },
+    {
+      "path": "_translators_kit/de/encyclopedia/string_table_enc_social.xml",
+      "size": 6177,
+      "sha256": "c72423335dea4c0fb552f6a2815f0288b9952c2f7a182e66a61bf65039c5c5b8"
+    },
+    {
+      "path": "_translators_kit/de/encyclopedia/string_table_enc_vehicles.xml",
+      "size": 2597,
+      "sha256": "979d4041adea2c3cf9329d82f30a4a764ae085d4a61bb72dc13696af27eda28c"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/stable_bio_name.xml",
+      "size": 47029,
+      "sha256": "5a71ef7ef124a36d0b3dcf95c904dd00eaf7b163e4339f2d3eb79d3f7cc85345"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/stable_game_credits.xml",
+      "size": 2455,
+      "sha256": "d6dbb3241bb8fa94178e3e9b1133231e2b63f83b9c087ab21cc5f3232c33cf65"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/stable_generate_fnames.xml",
+      "size": 12033,
+      "sha256": "0cb2989121d846552b70cd17dc3918e2d2b089d655807b3c7b63d6a9124d7473"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/stable_generate_snames.xml",
+      "size": 112679,
+      "sha256": "a5ba79f1ffff925f01b59f9bfa1ee72fc821f1da383b9686baaea92e5b69c9ad"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/stable_statistic_caption.xml",
+      "size": 5613,
+      "sha256": "a412eb5651282d26565d918e95aabdb80417f7706def0142653539dc57b06b39"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/stable_task_manager.xml",
+      "size": 151,
+      "sha256": "1dcf0c44b5aa3967f49fab0753640ed119bca6138416a804dcaabcf5ed39049f"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/stable_treasure_manager.xml",
+      "size": 325,
+      "sha256": "c1698c792cf2e63c9475eec9ae2d6bf5110148d4471b229d0cc193d5de4eda53"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/string_table_gameplay_chars.xml",
+      "size": 24166,
+      "sha256": "4814a360cb00a5bd5111330be32dc2c8cdd9f53022d7b023c0483d161a93c840"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/string_table_gameplay_dialogs_nick.xml",
+      "size": 125632,
+      "sha256": "183495453974ba305aab99bbe34c3be12dc582423f77e7818ef0106a2702291f"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/string_table_gameplay_misc.xml",
+      "size": 6456,
+      "sha256": "4580c1c0a647dbab5e72709a46c4d429d40d6d8aab35e653cbbfb2450cb7b74a"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/string_table_gameplay_tasks_nick.xml",
+      "size": 62554,
+      "sha256": "f448587937ae2cbe01dd9ed99609add70d0a69cef94316786973ea38d1d0626a"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/string_table_includes.xml",
+      "size": 2265,
+      "sha256": "d74a6e52ff7ad6ff0fff609cca56b11e24a3c98d2f2d9a4bee68a282f4996cdc"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/string_table_ltx_items.xml",
+      "size": 4617,
+      "sha256": "852bc91754d7c1ef44849d061db953a6ac16ef1441a02d3a1ad4ae2ab92d700b"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/string_table_tasks_aes.xml",
+      "size": 82,
+      "sha256": "d28da80fa465934334bc2cd9dc7b2fbcbebfe8d807e6cd77f18293c5f867a1d3"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/string_table_tasks_agroprom.xml",
+      "size": 83,
+      "sha256": "49ed6ab7a4050e343bf87869b6de5a3f17f388e42154bcb8df776bbefee675e1"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/string_table_tasks_bar.xml",
+      "size": 231,
+      "sha256": "8213e7dd59a7c7f9337e935842bb98dfc2a39a56aab22a4ecc32280481a93e4c"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/string_table_tasks_darkvalley.xml",
+      "size": 113,
+      "sha256": "297f29d76850398cff46b599865cbfa287407f66d9793965fb462edb62d2ea7b"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/string_table_tasks_deadcity.xml",
+      "size": 81,
+      "sha256": "b2d8fdbc234068f82dd7b4524fa58fb1d3290ef58bf56f3caf8b9cd5da30e1e1"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/string_table_tasks_escape.xml",
+      "size": 193,
+      "sha256": "d9474d7bdfb9242685f18cfddf5e93a5298fc2d1a2fc23f59f8c0a5922451b7f"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/string_table_tasks_garbage.xml",
+      "size": 95,
+      "sha256": "cd6216a24f4af0da404ef6e8f3548bad309eec1b4e4ac5884a01dd873d31df9f"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/string_table_tasks_military.xml",
+      "size": 112,
+      "sha256": "5d1cbf58eed6b3e43bf0ce11fd560c7a3b43a58746556dd88ee71d0c5c4e7940"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/string_table_tasks_radar.xml",
+      "size": 94,
+      "sha256": "338c26e033356772db39fd20fd1d47b36ee3fcfb2e2b0d8df3a5007074676d67"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/string_table_tasks_sarcofag.xml",
+      "size": 73,
+      "sha256": "dbb5378b6631be6e2b11f5216922b744dd78068f78eaeea7cca75ea7dc8ec971"
+    },
+    {
+      "path": "_translators_kit/de/gameplay/string_table_tasks_yantar.xml",
+      "size": 89,
+      "sha256": "a1c4bbb2c97ccbe225d64a563af6a26b4e7dfc33a2e04597f84836e8c5240f67"
+    },
+    {
+      "path": "_translators_kit/de/lang.ltx",
+      "size": 22,
+      "sha256": "04a19714eda8645777c3925c8d9041f6ba1c50b995b859c43a23d229c1be9e59"
+    },
+    {
+      "path": "_translators_kit/de/scripts/string_table_level_tips.xml",
+      "size": 1946,
+      "sha256": "ad226cd494da25e66ed127bfbae6bab88106cd658bad79aa656ddad7ce31f1fb"
+    },
+    {
+      "path": "_translators_kit/de/scripts/string_table_scripts_a.xml",
+      "size": 33602,
+      "sha256": "e3bdc3b72531c1c31df905f62ae196268f6d4321ba13e321337273cfe6ffccc8"
+    },
+    {
+      "path": "_translators_kit/de/scripts/string_table_scripts_b.xml",
+      "size": 6774,
+      "sha256": "7e131f79f7a9b9614736e2393fc46b2a1ed6893515c21346a630201d0171b9ff"
+    },
+    {
+      "path": "_translators_kit/de/scripts/string_table_scripts_c.xml",
+      "size": 45897,
+      "sha256": "5a8ccbc212254ead9b1d51e921a98fddf4c40a3c6055a66b179a1c66118fc935"
+    },
+    {
+      "path": "_translators_kit/de/scripts/string_table_scripts_news_data.xml",
+      "size": 92780,
+      "sha256": "c3e37a26ddb6b78e562ead99fc75058c73ad48f1488d613653b46fa6bb04cf76"
+    },
+    {
+      "path": "_translators_kit/de/scripts/string_table_scripts_nick.xml",
+      "size": 131134,
+      "sha256": "23ea0fb22064d0e1da25e5e9da40a46deac90dc06929e4e306b343acefdda8d8"
+    },
+    {
+      "path": "_translators_kit/de/scripts/string_table_scripts_zone_master.xml",
+      "size": 41498,
+      "sha256": "ab768131d2e79d849d335de0974019f01267cee6a6f47d136516c94da2029de0"
+    },
+    {
+      "path": "_translators_kit/de/scripts/string_table_tips_agroprom.xml",
+      "size": 147,
+      "sha256": "8618433b0e57dfb969445c8bf1218d4de06874266094fbedb5701972af291e86"
+    },
+    {
+      "path": "_translators_kit/de/scripts/string_table_tips_bar-rostok.xml",
+      "size": 164,
+      "sha256": "2d577d27c912d7f874a90b0f57be75adef2799de4f898cb874b62f78c982d9a7"
+    },
+    {
+      "path": "_translators_kit/de/scripts/string_table_tips_darkvalley.xml",
+      "size": 106,
+      "sha256": "1736b3a0dd0894c1292c102ba27f89641878e54ee47d4ec81a227799e4c4c4be"
+    },
+    {
+      "path": "_translators_kit/de/scripts/string_table_tips_escape.xml",
+      "size": 117,
+      "sha256": "bd4ea552af08d5c4d5276409ece5e38363d1bc232656de0aae50b5c2ed5dfb2f"
+    },
+    {
+      "path": "_translators_kit/de/scripts/string_table_tips_garbage.xml",
+      "size": 204,
+      "sha256": "b00ffe2ee35ad7a91cf636414ef6eabca5b76bab5d4ed45c66b62fbd7f863acb"
+    },
+    {
+      "path": "_translators_kit/de/scripts/string_table_tips_military.xml",
+      "size": 177,
+      "sha256": "a1b3eb8d18abbefd90b12ffeafa701c6be01137440f96d3b54515218124dec42"
+    },
+    {
+      "path": "_translators_kit/de/scripts/string_table_tips_radar.xml",
+      "size": 223,
+      "sha256": "9dc353dd20205d6e2f6c2032a32ff83c5e517702eebfff61804e9eb7b0ea5fce"
+    },
+    {
+      "path": "_translators_kit/de/scripts/string_table_tips_yantar.xml",
+      "size": 247,
+      "sha256": "40e883d6af6fb0e3ed1a8970d8043c21751071fd86e9f133e55c61f35875ee55"
+    },
+    {
+      "path": "_translators_kit/de/scripts/string_table_tutorial.xml",
+      "size": 5595,
+      "sha256": "515dd8ddbb2d67e294f7ef6ba7807a6a9914df421c739f7b03d250bdb239b1dc"
+    },
+    {
+      "path": "_translators_kit/de/string_table_general.xml",
+      "size": 333741,
+      "sha256": "60a9b3e175847f1e0dd654e3223d6eb3065baa7731be56ba023f139fe7b79b33"
+    },
+    {
+      "path": "_translators_kit/de/subtitles/string_table_subtitles.xml",
+      "size": 2985308,
+      "sha256": "d8d9f4c4069725712d312f11461bef61fe924a39992b2550483007fb105fa561"
+    },
+    {
+      "path": "_translators_kit/de/ui/string_table_ui_olr.xml",
+      "size": 3454,
+      "sha256": "679606b245011d39e698e8262472ba0b19c2c0d55a54f2a6800330271a687d52"
+    },
+    {
+      "path": "_translators_kit/de/ui/ui_mp_teamdesc.xml",
+      "size": 159,
+      "sha256": "331a7f85f20d0ae519cf3eb672eaa40a8cd8c4b07e3c81f4e5f01e81edeb4bd3"
+    },
+    {
+      "path": "_translators_kit/de/ui/ui_st_inventory.xml",
+      "size": 4543,
+      "sha256": "76247e9549a4c1cbc81382bae9f4bd49a49cd182751edfbfd3f8986a34798e77"
+    },
+    {
+      "path": "_translators_kit/de/ui/ui_st_keybinding.xml",
+      "size": 5163,
+      "sha256": "505e73b25d7984e553d8918b3c976f7894c278b13538178b147dda9432e14c0e"
+    },
+    {
+      "path": "_translators_kit/de/ui/ui_st_mapdesc.xml",
+      "size": 267,
+      "sha256": "bcd0764977bcd0bee122b440f41fa4a679ab37de8c955a69ebbb5d253efb766b"
+    },
+    {
+      "path": "_translators_kit/de/ui/ui_st_mm.xml",
+      "size": 13728,
+      "sha256": "8bf408165cc17799a6a47c676c73c102540ad19afc37dcce84dddbf84fef51cc"
+    },
+    {
+      "path": "_translators_kit/de/ui/ui_st_mm_mp.xml",
+      "size": 382,
+      "sha256": "d54f1e3164c4432cb3d2573923c7039a0e1b2126ee3a6edae26ff2d8f1e56e57"
+    },
+    {
+      "path": "_translators_kit/de/ui/ui_st_mp.xml",
+      "size": 176,
+      "sha256": "81d0b817f8c8b5c59a25950cd0a9cb0f74932dd430e83c473dac25f896611574"
+    },
+    {
+      "path": "_translators_kit/de/ui/ui_st_other.xml",
+      "size": 5869,
+      "sha256": "9dd5f57fdc66cd0341dca7c0ea20020fd446c054bad96a30fc796793b450f065"
+    },
+    {
+      "path": "_translators_kit/de/ui/ui_st_pda.xml",
+      "size": 5039,
+      "sha256": "cac3c314a15b1effd915cb27eb1da526fa229f5e2f65980bcf7b4c886aaf089f"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/stable_dialog_manager.xml",
+      "size": 61211,
+      "sha256": "9974d419ffd020d82bbfef3cab10c3d57d58ca06b33c3b384e7eb88d556befff"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/stable_dialog_manager_uni.xml",
+      "size": 899,
+      "sha256": "7ff74542e756bdadd0d9ef52ce81f03726e2a3bd16d77852969c3c13e505b07b"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/stable_dialogs.xml",
+      "size": 1343,
+      "sha256": "c8a1b95747c6c82478b5df1cb7aa1cdc3cc151162662b0ec8eee4adce214619f"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/stable_dialogs_aes.xml",
+      "size": 6316,
+      "sha256": "5b5ecea4a9962f6797bc045735afe2cabbcea2f577abbeb1baecea0fd34bfb89"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/stable_dialogs_agroprom.xml",
+      "size": 4668,
+      "sha256": "5c3f500b9d6ad846a0bba7aa7a57033aa1eac1a971b4dd622421fae70ef3d1ce"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/stable_dialogs_bar.xml",
+      "size": 134024,
+      "sha256": "e960bb562c34533abf66f064aefe5bcec147d4586879d139ed8e74e4f4fda1ef"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/stable_dialogs_darkvalley.xml",
+      "size": 5113,
+      "sha256": "f3a950504e2bb89eb85b313a17eb532df5a0c97559cbac8340ecae263f9ad549"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/stable_dialogs_escape.xml",
+      "size": 86780,
+      "sha256": "67414ac54dd6673b332a7dee6bdabf58d032392c4db2da147739b93423b89b4d"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/stable_dialogs_garbage.xml",
+      "size": 939,
+      "sha256": "8c9326292d08d9f0b6d58ae5c4e0c061234188d48eb3aceeece4e4a392566c90"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/stable_dialogs_military.xml",
+      "size": 10871,
+      "sha256": "ae78fa771a9adc8f5a25ba1de9ed346d1128585fd1abf1189e526fff76188f07"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/stable_dialogs_yantar.xml",
+      "size": 24840,
+      "sha256": "aaa2d99e77c8bef44cb2bb41d8adc107c157c379cce065e8a0409e7b75035132"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/string_table_dialogs_nick_agroprom.xml",
+      "size": 6945,
+      "sha256": "25aa4038b0de3644054d38b17b22d47508dd0b836f9e4a3d87b1035c57f23891"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/string_table_dialogs_nick_bar.xml",
+      "size": 33891,
+      "sha256": "c9057ba5341fd412804038664d4e06a00e2424fe7d2604cc4bda3fdfe107d057"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/string_table_dialogs_nick_darkvalley.xml",
+      "size": 9883,
+      "sha256": "6900bb0af1c37ba89feb608b086ef13efc12ed71da6eccb65b599b769ff5a8e6"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/string_table_dialogs_nick_escape.xml",
+      "size": 37406,
+      "sha256": "68c241cd2ad498a18ebedef94084e7d0762d95813b3a67fabcbdf0260892890a"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/string_table_dialogs_nick_factions.xml",
+      "size": 5254,
+      "sha256": "61bd8b096877db8b8a1b7de2eba595e8275447d5a689f82ef4791e0a06d7914d"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/string_table_dialogs_nick_garbage.xml",
+      "size": 852,
+      "sha256": "09788b3f57bbaf3032006a5a93fd632c005b733b06ada184ce995e68c6688e74"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/string_table_dialogs_nick_generic.xml",
+      "size": 16659,
+      "sha256": "8f53a12c1b51434a0d1028f7e8815068ed8ff1d9963c131c3c97008b85652125"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/string_table_dialogs_nick_military.xml",
+      "size": 1350,
+      "sha256": "a6bfc572028536310882bca7cc7a44e99784b1f4c7988d03d41d751b9ef9b845"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/string_table_dialogs_nick_north.xml",
+      "size": 9482,
+      "sha256": "c105003ec44065c2c6d82380de1d451d16b25a13e3afc45c740fdcbeefa8ff02"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/string_table_dialogs_nick_npcs.xml",
+      "size": 31353,
+      "sha256": "6a100a5b89b0fa851efc075b8446761156653b5ede0715d8122d6549d10f7c5c"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/string_table_dialogs_nick_other_locs.xml",
+      "size": 8736,
+      "sha256": "3826138ae8a250740c77a7464da5b15444226834c802aec872cbcd9f0fd37ba4"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/string_table_dialogs_nick_radar.xml",
+      "size": 1867,
+      "sha256": "a8e05fc530a9b4238076e8aa852778b5a7edee15cc774f98568b25712341c453"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/string_table_dialogs_nick_scientists.xml",
+      "size": 22069,
+      "sha256": "10bb500d0c608d914a9d4e0bcd0e70f870061e550e165ab232284519b13854c1"
+    },
+    {
+      "path": "_translators_kit/en/dialogs/string_table_dialogs_nick_yantar.xml",
+      "size": 18085,
+      "sha256": "f9d4e508d98e122803b86bd799ddfb1e2a60b471dc8acf1069a292529475ca7c"
+    },
+    {
+      "path": "_translators_kit/en/encyclopedia/stable_stories.xml",
+      "size": 32336,
+      "sha256": "05de86d4159dc7eb1957b5bdeef7764580d3c94a139167cbb9a16cba659fcf32"
+    },
+    {
+      "path": "_translators_kit/en/encyclopedia/stable_storyline_info_agroprom.xml",
+      "size": 1344,
+      "sha256": "61a1732aee4839b5f3e79312cfd192f3ac83eb30c5053e05b997f2c56e3cf476"
+    },
+    {
+      "path": "_translators_kit/en/encyclopedia/stable_storyline_info_bar-rostok.xml",
+      "size": 482,
+      "sha256": "3de7eaf2b371a009e46c88cb05437f7e471dbf64b79275cc6ce2d55b5143bc7c"
+    },
+    {
+      "path": "_translators_kit/en/encyclopedia/stable_storyline_info_bar.xml",
+      "size": 1699,
+      "sha256": "b3ad45d4a9ff26fe197315d10d09f366488a660b6521a928f129fc0dda72783d"
+    },
+    {
+      "path": "_translators_kit/en/encyclopedia/stable_storyline_info_deadcity.xml",
+      "size": 1228,
+      "sha256": "250567220e04ba57fdfbf607622afb487dbb637b63b8e47e72c487df8c337b57"
+    },
+    {
+      "path": "_translators_kit/en/encyclopedia/stable_storyline_info_escape.xml",
+      "size": 864,
+      "sha256": "7cba777bc750b9ed308a9f119764210d1214a4d93edccdebbd6054d3e83a7c31"
+    },
+    {
+      "path": "_translators_kit/en/encyclopedia/stable_storyline_info_garbage.xml",
+      "size": 4423,
+      "sha256": "274ec9299dd46f8aa8480e3713bac3668b300c99227d43f3c20591f758091e49"
+    },
+    {
+      "path": "_translators_kit/en/encyclopedia/stable_storyline_info_military.xml",
+      "size": 5063,
+      "sha256": "a653609e218b8870230414724543ed1b5e6b3b89a9865c8520a9be022b00b439"
+    },
+    {
+      "path": "_translators_kit/en/encyclopedia/stable_storyline_info_pripyat.xml",
+      "size": 762,
+      "sha256": "f108da421a4606655d09572a38892718005cc0412ccf0909e5cd468d5a7bb78f"
+    },
+    {
+      "path": "_translators_kit/en/encyclopedia/stable_storyline_info_radar.xml",
+      "size": 1997,
+      "sha256": "3913c6750c2d4d85cfdb4054396835edbd0d6a4c2285abfda07dc303312f303d"
+    },
+    {
+      "path": "_translators_kit/en/encyclopedia/stable_storyline_info_sarcofag.xml",
+      "size": 1010,
+      "sha256": "5aca77350e5e4cdbd0a9de5e1b5661d9d85a82d102797a827c47007085805485"
+    },
+    {
+      "path": "_translators_kit/en/encyclopedia/stable_storyline_info_yantar.xml",
+      "size": 5449,
+      "sha256": "32800c3a6d8714f1e20c362e02269a47f8ee84540bc419d35faae603db4bea79"
+    },
+    {
+      "path": "_translators_kit/en/encyclopedia/string_table_enc_equipment.xml",
+      "size": 3523,
+      "sha256": "6ae7874e24bdf492c9a7457c54eaa33b6b228a60f0159e3ffb4f65aec3414295"
+    },
+    {
+      "path": "_translators_kit/en/encyclopedia/string_table_enc_mutants.xml",
+      "size": 14258,
+      "sha256": "eb3bbbd8ad84f9d555678846c10f08f5539c6c850b7eb60b794d82f2ab6adbe3"
+    },
+    {
+      "path": "_translators_kit/en/encyclopedia/string_table_enc_social.xml",
+      "size": 5425,
+      "sha256": "2fe304469e2d0c74021017342896f435109297e1267d92db8a20545caf56851a"
+    },
+    {
+      "path": "_translators_kit/en/encyclopedia/string_table_enc_vehicles.xml",
+      "size": 2338,
+      "sha256": "1289d46ffe8370617ba66df013717920848fa4ab6026bd11840c557f6426f450"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/stable_bio_name.xml",
+      "size": 45404,
+      "sha256": "260a07534b667579d0c9428ed11488630c10aa6d1e20dc058b65d07a1847fe76"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/stable_game_credits.xml",
+      "size": 2304,
+      "sha256": "69d032dc23c03e5f173dac61e86163795c5b53bc1ca387bc2eef0e6d5138dbdc"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/stable_generate_fnames.xml",
+      "size": 12005,
+      "sha256": "a71be43379742300f0dc6e3c55931ecbccd1a3012da0783a881e475cd3e30374"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/stable_generate_snames.xml",
+      "size": 111624,
+      "sha256": "4cb5d56570b4e06c459803a6dfbe3cc8851ff480bbf8266f599f9bee6ca0b6f9"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/stable_statistic_caption.xml",
+      "size": 5426,
+      "sha256": "790f00cbd6b1093c244333f97124d59fa2e0af60d40dee912f628536d50e1370"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/stable_task_manager.xml",
+      "size": 154,
+      "sha256": "6e71a24110ec80eb917efb48b30d8f4767d7661169d4a742f3548cee16b04e34"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/stable_treasure_manager.xml",
+      "size": 312,
+      "sha256": "4fb962d8695320cd01230ff2649471800efe5c07b341529ed0dab3facc91927c"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/string_table_gameplay_chars.xml",
+      "size": 22745,
+      "sha256": "85f4228461f0a7758b41f4b0f3c9332934fa47070d20672c9d8dcc7e74947a3d"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/string_table_gameplay_dialogs_nick.xml",
+      "size": 116967,
+      "sha256": "a0ee376301e36b81140806e103b5f72c663d9900503df242dede6266fdc9b25c"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/string_table_gameplay_misc.xml",
+      "size": 6090,
+      "sha256": "151abd15365e52fbb9b4c5699635332bec809cf9f66af5183e588c4a90ab8ccc"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/string_table_gameplay_tasks_nick.xml",
+      "size": 58777,
+      "sha256": "d0160299b96818cf5aee8b08d59dd25452c04bf1cdaf0e6a212d78326fad32de"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/string_table_includes.xml",
+      "size": 2247,
+      "sha256": "f1be68f874c9b593c467267f50936499f11ad6d1ad39cab94d55e2ad70cbfa96"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/string_table_ltx_items.xml",
+      "size": 4595,
+      "sha256": "7f7bb1fb34ac9685e2d80b6968c2cb24bdf3e16af7c16bb3653419b5b79e26a5"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/string_table_tasks_aes.xml",
+      "size": 81,
+      "sha256": "d856d2934357cd67af5bf237aa31eb1438ce92d2895f53292ea49560141d79db"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/string_table_tasks_agroprom.xml",
+      "size": 81,
+      "sha256": "14e8520a56ca5960bf5124034c379e978e6c9ff25c2c5a9c9a01b6eb0b161b2a"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/string_table_tasks_bar.xml",
+      "size": 210,
+      "sha256": "c84ebee893fab56c075e027e15b991cf9b009b650c05261bf081319fcfc6e4ea"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/string_table_tasks_darkvalley.xml",
+      "size": 110,
+      "sha256": "18242a01a16a8f461b486bb23df679eb108d10ae54f0a3d82a4a578e148c63b0"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/string_table_tasks_deadcity.xml",
+      "size": 78,
+      "sha256": "83e11eb11855062d4c6742d439a661ee3914566be84e00e32fabd214b7a76c6e"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/string_table_tasks_escape.xml",
+      "size": 191,
+      "sha256": "701f94063689092e5d499523a61b59c43082b298f01bbdddd2b78a0bb1ea84e8"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/string_table_tasks_garbage.xml",
+      "size": 97,
+      "sha256": "9059b47724cac8a477d66c458e3f526b3d12d6c63285456f47b5c83ccb02dab3"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/string_table_tasks_military.xml",
+      "size": 103,
+      "sha256": "0519df6a89e5c888e998574322e2dec8f57f407a1b24ca478f4aa3e21174df67"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/string_table_tasks_radar.xml",
+      "size": 94,
+      "sha256": "769d9590c19ecfa8f6c6f3fe73705b6530ede48438e354fb0d219524caf8be65"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/string_table_tasks_sarcofag.xml",
+      "size": 70,
+      "sha256": "60d9536b732ea4d071a74d7730dee66297d26d795190909726d888d90a7c1d82"
+    },
+    {
+      "path": "_translators_kit/en/gameplay/string_table_tasks_yantar.xml",
+      "size": 89,
+      "sha256": "dcac455e3cd2e01ba3389d269fd1eaa7c2009e9b8376e0dab76bcd17bcc5d21c"
+    },
+    {
+      "path": "_translators_kit/en/lang.ltx",
+      "size": 22,
+      "sha256": "04a19714eda8645777c3925c8d9041f6ba1c50b995b859c43a23d229c1be9e59"
+    },
+    {
+      "path": "_translators_kit/en/scripts/string_table_level_tips.xml",
+      "size": 1845,
+      "sha256": "1faef2826620da9019deb5a445e0cb034e3a7a747b4b09e7461fe5f5af3b8467"
+    },
+    {
+      "path": "_translators_kit/en/scripts/string_table_scripts_a.xml",
+      "size": 32139,
+      "sha256": "e1875c8b39593f09cc18fa7908cff236a00e298d2dabb2afc343dbdf6a063a28"
+    },
+    {
+      "path": "_translators_kit/en/scripts/string_table_scripts_b.xml",
+      "size": 6379,
+      "sha256": "53851bc1a1cc3bbb9d71f514363858ea560ec4d361487e6a1c14ee548ea67cd3"
+    },
+    {
+      "path": "_translators_kit/en/scripts/string_table_scripts_c.xml",
+      "size": 42701,
+      "sha256": "868b4eb63c690179263a004974f52fa103c8b9f8073d9c5fc22265832e23e1dd"
+    },
+    {
+      "path": "_translators_kit/en/scripts/string_table_scripts_news_data.xml",
+      "size": 88053,
+      "sha256": "44ef2f5e0733b3334697f23675d5a900b0212453de0826417128b778c2451cdf"
+    },
+    {
+      "path": "_translators_kit/en/scripts/string_table_scripts_nick.xml",
+      "size": 119343,
+      "sha256": "b13f4da452f97d6864481f7e560bdd83f7acb50756832910f38802b8185a606e"
+    },
+    {
+      "path": "_translators_kit/en/scripts/string_table_scripts_zone_master.xml",
+      "size": 40809,
+      "sha256": "1919811e4a17ae13744a035eb0d3455ef454916b2396591e287019a9a2bcbcf5"
+    },
+    {
+      "path": "_translators_kit/en/scripts/string_table_tips_agroprom.xml",
+      "size": 144,
+      "sha256": "d2de1d95c4333a27e57e4245e57b1e15b8c33896646cab92c7a005a45364e2f6"
+    },
+    {
+      "path": "_translators_kit/en/scripts/string_table_tips_bar-rostok.xml",
+      "size": 152,
+      "sha256": "ae54bb61de82672967169dbc263dad80b30efe72662957f15fcb782b033b8bca"
+    },
+    {
+      "path": "_translators_kit/en/scripts/string_table_tips_darkvalley.xml",
+      "size": 94,
+      "sha256": "3dbc2fd006e69de0977d351fa25126a914e4d957161e6704f8cba81e77c580cd"
+    },
+    {
+      "path": "_translators_kit/en/scripts/string_table_tips_escape.xml",
+      "size": 101,
+      "sha256": "239211aa2f480a3fa821584f491908ff7fa99e8e324f46f92638a9f93f71a68e"
+    },
+    {
+      "path": "_translators_kit/en/scripts/string_table_tips_garbage.xml",
+      "size": 177,
+      "sha256": "65a9a6dbe56fd92d026caa9b5897a9409a5f6d644c69f7e3c5453950e3284b95"
+    },
+    {
+      "path": "_translators_kit/en/scripts/string_table_tips_military.xml",
+      "size": 169,
+      "sha256": "ca9c421ea0b21a1e2075ffb458543733fa0a1d8ae1855fe77ab13ab860e4262e"
+    },
+    {
+      "path": "_translators_kit/en/scripts/string_table_tips_radar.xml",
+      "size": 212,
+      "sha256": "172d2e88cfedb03b627ebafc588c253febb9789687517053997d4739686b1d05"
+    },
+    {
+      "path": "_translators_kit/en/scripts/string_table_tips_yantar.xml",
+      "size": 244,
+      "sha256": "2bc5044eaae28f817e8b56053c4700623a26bcf5636410d8ccc9c8cf7b14653d"
+    },
+    {
+      "path": "_translators_kit/en/scripts/string_table_tutorial.xml",
+      "size": 4873,
+      "sha256": "27fa4ad25e9f822582b49f5518b9ea5fa0444e1cec73ef71e505a3dade978588"
+    },
+    {
+      "path": "_translators_kit/en/string_table_general.xml",
+      "size": 302497,
+      "sha256": "4bbd176894361456e9b5f2e583839a0442658a485fb3a050efaf4fc95963cd75"
+    },
+    {
+      "path": "_translators_kit/en/subtitles/string_table_subtitles.xml",
+      "size": 15647,
+      "sha256": "2f0cdc4c368acc8b44be64dd1a13638561d53a418b13a8d3717eab201a03f162"
+    },
+    {
+      "path": "_translators_kit/en/ui/string_table_ui_olr.xml",
+      "size": 3409,
+      "sha256": "dda58f8a6807a6c33dc43aa76183834c63808e2ae2e9cf2c1484eddd2115eb06"
+    },
+    {
+      "path": "_translators_kit/en/ui/ui_mp_teamdesc.xml",
+      "size": 164,
+      "sha256": "7d0437c5ec38db9503856ac62c57ca956c21405f5569f71b53c429625972ce99"
+    },
+    {
+      "path": "_translators_kit/en/ui/ui_st_inventory.xml",
+      "size": 4347,
+      "sha256": "d555f724db78b78f889bdea57271e6b0c23803692f3673ab05142e34d955181f"
+    },
+    {
+      "path": "_translators_kit/en/ui/ui_st_keybinding.xml",
+      "size": 5021,
+      "sha256": "fa3805152f11ae9850b5705865c239a81eb0160e9f89bae89752c527fd3d3e2f"
+    },
+    {
+      "path": "_translators_kit/en/ui/ui_st_mapdesc.xml",
+      "size": 247,
+      "sha256": "a2334e8fe07b171254e887999206f2b01b8ae934e47f8e84628a671b33b6de6a"
+    },
+    {
+      "path": "_translators_kit/en/ui/ui_st_mm.xml",
+      "size": 15919,
+      "sha256": "6775cfa7efd1c59c7164734eccbf1da228a5a3b6f7af00801d155821707e53bc"
+    },
+    {
+      "path": "_translators_kit/en/ui/ui_st_mm_mp.xml",
+      "size": 390,
+      "sha256": "3f5fd63e0038f16e793220e21709fb2252740cbfd84598937171ed54c86988a4"
+    },
+    {
+      "path": "_translators_kit/en/ui/ui_st_mp.xml",
+      "size": 183,
+      "sha256": "bffc547e64faf4914921c2bb14dcdd8a9ffa082b68cc3880a39c3de01ceadcea"
+    },
+    {
+      "path": "_translators_kit/en/ui/ui_st_other.xml",
+      "size": 5449,
+      "sha256": "596588644a1e13c391cce119638ea86e719b97c3d9aca84ae0218a5149c813ab"
+    },
+    {
+      "path": "_translators_kit/en/ui/ui_st_pda.xml",
+      "size": 4834,
+      "sha256": "4f17b222d36f3055b578e3313222fcb46e8adb71db203deb31271999f6cb64dc"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/stable_dialog_manager.xml",
+      "size": 71855,
+      "sha256": "80560edbe18d3f345c3ce99f61971d43280032275955ab5d3a85aaf0e3ba1c7a"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/stable_dialog_manager_uni.xml",
+      "size": 937,
+      "sha256": "005265642df999d5490aa56fc7a41d28ad76cd43f65bd35a8694e589c9025541"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/stable_dialogs.xml",
+      "size": 1430,
+      "sha256": "b7c80fd0fa8f988908cbb0344485b39dc3bf28cbfa508ae85b84c77a8bccc67a"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/stable_dialogs_aes.xml",
+      "size": 7922,
+      "sha256": "883086aab6210c64e5af5c284d69c12a63d8bc7b645ae18753811ae2c95bcacf"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/stable_dialogs_agroprom.xml",
+      "size": 5382,
+      "sha256": "0a791fe7ea0853ae072a1cfbd801185d358596b5b5d067f0e1f395fc8ee01ca3"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/stable_dialogs_bar.xml",
+      "size": 152094,
+      "sha256": "9b97eae7921c9394752e45ba9f2f2e2acbb0a3b36dda0e0414dfa8732e9ba41a"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/stable_dialogs_darkvalley.xml",
+      "size": 5824,
+      "sha256": "71b830645ca721051833ffb86c59a90fcb58a2f975566a8811e4ee14a923afb0"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/stable_dialogs_escape.xml",
+      "size": 101905,
+      "sha256": "c5b44f714ec5540d37a0ca076e576d8141cae293eb4ff489d98fbb3ddb48a155"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/stable_dialogs_garbage.xml",
+      "size": 1023,
+      "sha256": "8fe1a356f4e2ca7f6df25fcda49e5f5c2b4708f2db7a0d423c2b7f0cf6080820"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/stable_dialogs_military.xml",
+      "size": 12421,
+      "sha256": "15f533ac96c954408886eb5087397b9a02a7921d7d46fbc3af2db1864ba3f9cb"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/stable_dialogs_yantar.xml",
+      "size": 28784,
+      "sha256": "7e7e0601c38c367976404c6863104b996cacadcb5d5fe606a22e3c92d906387e"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/string_table_dialogs_nick_agroprom.xml",
+      "size": 7600,
+      "sha256": "118dcebb164edc32794ec123962d663f5342d8d6c2a25361e14648291bdd0a1f"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/string_table_dialogs_nick_bar.xml",
+      "size": 35656,
+      "sha256": "39f53ed584ded9d48388bffe6b45f9604a3a10b38816195fc21b7027dd90df34"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/string_table_dialogs_nick_darkvalley.xml",
+      "size": 10607,
+      "sha256": "9fb6650d9b238d0843ca7c929be0fe21dc23895e26f824ce4481f6afe0d88f58"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/string_table_dialogs_nick_escape.xml",
+      "size": 39968,
+      "sha256": "974df96302bc035264c729f5b1276a42c7fe7e645ec344078b7e8ad626014ffb"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/string_table_dialogs_nick_factions.xml",
+      "size": 5571,
+      "sha256": "c0d9e6b86880e4ea003e32c8a1c3bf58905a50b1944aefbcefe5f63c9a10bd33"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/string_table_dialogs_nick_garbage.xml",
+      "size": 858,
+      "sha256": "08770d625d145852d3fd980142fdaa43c0a6777839fa14b27ddfa69c65201ef7"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/string_table_dialogs_nick_generic.xml",
+      "size": 17663,
+      "sha256": "5890375014a399734a1a9609904474a0e6692df56610056d01a77e437a421d3b"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/string_table_dialogs_nick_military.xml",
+      "size": 1377,
+      "sha256": "077802000c3bee44f6bd975683e477c73ae073aaacb843442dd067af54321665"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/string_table_dialogs_nick_north.xml",
+      "size": 10460,
+      "sha256": "c0605b17deb8e4867360b4fd5c6134111c2e2664da3d0134efac3a9405bd782f"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/string_table_dialogs_nick_npcs.xml",
+      "size": 33451,
+      "sha256": "e219444574bd01add17c3be792b0f38f019b4931e462e3161d258b99335625b4"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/string_table_dialogs_nick_other_locs.xml",
+      "size": 9232,
+      "sha256": "df1151d59ae553ab414fd085b7c0f8cbc74a4d09a758741f04a8efe9298d7436"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/string_table_dialogs_nick_radar.xml",
+      "size": 1977,
+      "sha256": "24d88fe1f685ac53c7cb02af94f00a3e327f9bf813dfb0f52c97bdd4248399ff"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/string_table_dialogs_nick_scientists.xml",
+      "size": 23703,
+      "sha256": "3d5853a16e78b815a47fa4ba401e76d451a361f50c73d1195ab2909e40e01661"
+    },
+    {
+      "path": "_translators_kit/fr/dialogs/string_table_dialogs_nick_yantar.xml",
+      "size": 19548,
+      "sha256": "5a27d2f3e2241b1db74bd20ed88c7e5caba449d5b114433d8eb9c691a5b42273"
+    },
+    {
+      "path": "_translators_kit/fr/encyclopedia/stable_stories.xml",
+      "size": 33875,
+      "sha256": "b265bfd6e384e8271cfad4f510e6c8ee49d3e632c35a2d633bb0a9aff24c728c"
+    },
+    {
+      "path": "_translators_kit/fr/encyclopedia/stable_storyline_info_agroprom.xml",
+      "size": 1662,
+      "sha256": "59e29fcd1464b90484dfa4797eaf81c4eeb4a17928b0bb35509505a30b854697"
+    },
+    {
+      "path": "_translators_kit/fr/encyclopedia/stable_storyline_info_bar-rostok.xml",
+      "size": 512,
+      "sha256": "da9bc2fd07215db29eeb57c6e6fd1dd551f3104cc42cb3eba6a343461a3b6d09"
+    },
+    {
+      "path": "_translators_kit/fr/encyclopedia/stable_storyline_info_bar.xml",
+      "size": 2070,
+      "sha256": "2c7a6f1702c2603f51ba0958446501138f6e4f6436ea74196d46ccdc66b983a8"
+    },
+    {
+      "path": "_translators_kit/fr/encyclopedia/stable_storyline_info_deadcity.xml",
+      "size": 1448,
+      "sha256": "bef8f70a8be5158e020ce61302d9b1deefa4f91e8f8bfe2ad0f5ca20eb6933cb"
+    },
+    {
+      "path": "_translators_kit/fr/encyclopedia/stable_storyline_info_escape.xml",
+      "size": 974,
+      "sha256": "e6c651240d20b8702cb591647c68bb8d22cbb2e3b1f911f71371a5d56e194b62"
+    },
+    {
+      "path": "_translators_kit/fr/encyclopedia/stable_storyline_info_garbage.xml",
+      "size": 5285,
+      "sha256": "615a7c28e3a01478afea2f39c1c96fb44d8a965d91186f709f8d6f7da2d91227"
+    },
+    {
+      "path": "_translators_kit/fr/encyclopedia/stable_storyline_info_military.xml",
+      "size": 6196,
+      "sha256": "2d67c41a519c231295c4db355b09444731b0258b338de516f87406df5afa788d"
+    },
+    {
+      "path": "_translators_kit/fr/encyclopedia/stable_storyline_info_pripyat.xml",
+      "size": 924,
+      "sha256": "2c46b2b634e49e0edc2d9969942b414c37d37ff1e6725363f395efecbbc818ec"
+    },
+    {
+      "path": "_translators_kit/fr/encyclopedia/stable_storyline_info_radar.xml",
+      "size": 2295,
+      "sha256": "ac19427fa04e42d4b8dd2973d6b81e0e60f7f0b8baa9186f442130efd98536a4"
+    },
+    {
+      "path": "_translators_kit/fr/encyclopedia/stable_storyline_info_sarcofag.xml",
+      "size": 1206,
+      "sha256": "8ad19b730c076880934d93409ce12954a1179d7cb3deae450e4c0291d75e383d"
+    },
+    {
+      "path": "_translators_kit/fr/encyclopedia/stable_storyline_info_yantar.xml",
+      "size": 6826,
+      "sha256": "a64d4c41303079cdcffbab1a6ed15ed8b2e502aa5a291fa33a342fe867d2a16d"
+    },
+    {
+      "path": "_translators_kit/fr/encyclopedia/string_table_enc_equipment.xml",
+      "size": 6137,
+      "sha256": "71202624f7d7cf682432723fbbc68f0414ec4c13686bc849a7e6c5567d514687"
+    },
+    {
+      "path": "_translators_kit/fr/encyclopedia/string_table_enc_mutants.xml",
+      "size": 16098,
+      "sha256": "e54c8cede137818a5d2eea6420cb5716eb56a1a83a224e82801bd81506c6b681"
+    },
+    {
+      "path": "_translators_kit/fr/encyclopedia/string_table_enc_social.xml",
+      "size": 6218,
+      "sha256": "1d96a3bdf337e8356885672b94135eb987370efae87bc1ac83ae6d9836bd9218"
+    },
+    {
+      "path": "_translators_kit/fr/encyclopedia/string_table_enc_vehicles.xml",
+      "size": 2648,
+      "sha256": "fdadf17b5afe5d3a0297a9c17780991c44cee9ec06a665f3472d029b4226a95c"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/stable_bio_name.xml",
+      "size": 49561,
+      "sha256": "a97f269c5f63f0e9e466e9e33bd28e703b44b808b1d1ab089e203ebfcab83d49"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/stable_game_credits.xml",
+      "size": 2486,
+      "sha256": "df6d0acc6146ca5592ebf9f8e1b9b96ccec59e2d58041667742b622be6f534ae"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/stable_generate_fnames.xml",
+      "size": 12026,
+      "sha256": "4d83e63032f55aca5ed5ea55633963b12bdbd1c5f95af1d5b3ac0418b4aebf5f"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/stable_generate_snames.xml",
+      "size": 112126,
+      "sha256": "bc703dce60d1b47a35112de8b28aca90c4a81fcb5507b2527320aba300bc7525"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/stable_statistic_caption.xml",
+      "size": 5564,
+      "sha256": "5895c4aa7aea6da37866f92939169fc5ce12868a8b9fe86c0174ab56c5b53bad"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/stable_task_manager.xml",
+      "size": 147,
+      "sha256": "62c582612da72bc3884ec932decd8822b6ee295e82e2d3a52216fc167c0d76b6"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/stable_treasure_manager.xml",
+      "size": 312,
+      "sha256": "f71c95e506276d76045e17bb27cc81c272b11bf54cdbc8d61d9e829db34a425f"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/string_table_gameplay_chars.xml",
+      "size": 23914,
+      "sha256": "a80635849c83b86070bdb1263de496110326902b298d93584ea7fe955a6d6557"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/string_table_gameplay_dialogs_nick.xml",
+      "size": 124330,
+      "sha256": "fe73332b58120940cd1d95a6bf924feb7a94c6d3614e0b99be9552cf52cc9be0"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/string_table_gameplay_misc.xml",
+      "size": 6468,
+      "sha256": "5b29a53d609e199378e15a5febc086d58747c166170cca2c81a474fa4434c168"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/string_table_gameplay_tasks_nick.xml",
+      "size": 61958,
+      "sha256": "a5d777243a7104208f894dc14dde01e07f80776945ad0b76a6b6f5dcaafd7da1"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/string_table_includes.xml",
+      "size": 2265,
+      "sha256": "3bf9f131f61c7e475980d7f9ed6e4f2b50ab20935a60778fd8270f320620f6d4"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/string_table_ltx_items.xml",
+      "size": 4629,
+      "sha256": "ce30543b2b7c5173e70eef558b99fb62205915b3095128ce43d1bf24170005db"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/string_table_tasks_aes.xml",
+      "size": 83,
+      "sha256": "2dd55c9959c77def4446c3f20c8cf151ce29a236ee53afdda6106322a7c58f4c"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/string_table_tasks_agroprom.xml",
+      "size": 84,
+      "sha256": "0f04997d6c4fc758a3819bb016c99ebdb543048e1a2b9691d56fb92e6e7652fd"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/string_table_tasks_bar.xml",
+      "size": 203,
+      "sha256": "8ebe2a4b60509fbbd3de12b02218c5efc56fccd2ac21ae058fb8e38c59ed139d"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/string_table_tasks_darkvalley.xml",
+      "size": 121,
+      "sha256": "add70fe0d695af9f2cc33b9384e1ad91534267e62de5735e83b661e361852e5a"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/string_table_tasks_deadcity.xml",
+      "size": 80,
+      "sha256": "4d9ae01312e5858abe1a703f729181ceaf9e76c7c3f86cf19d38bb41c92a97bb"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/string_table_tasks_escape.xml",
+      "size": 192,
+      "sha256": "aa9ca2e7cee09f4c5415a362b2d5e550aff0a3193a9de68b614aa5f89cffa9a6"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/string_table_tasks_garbage.xml",
+      "size": 99,
+      "sha256": "8894446c205019347c0893879f09be7d0d44242d5e13cae93c5251a58ff24bb2"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/string_table_tasks_military.xml",
+      "size": 111,
+      "sha256": "c9b70af891a74a54abddae18493686376b45af3a58acc31b9007f9990d5cca91"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/string_table_tasks_radar.xml",
+      "size": 98,
+      "sha256": "03ac833677d5fe2687d447ae07968dca4226feeb6ec7123df01769d8f6f0f994"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/string_table_tasks_sarcofag.xml",
+      "size": 75,
+      "sha256": "7e0f437d7d4aa6a596de3e5cf7e89bc9a0486467f1f19c2046beba202f696632"
+    },
+    {
+      "path": "_translators_kit/fr/gameplay/string_table_tasks_yantar.xml",
+      "size": 94,
+      "sha256": "63fab08b691aa2a180f0b1c26f9fea35ef881e2a1aab7953535df7379581dda9"
+    },
+    {
+      "path": "_translators_kit/fr/lang.ltx",
+      "size": 22,
+      "sha256": "04a19714eda8645777c3925c8d9041f6ba1c50b995b859c43a23d229c1be9e59"
+    },
+    {
+      "path": "_translators_kit/fr/scripts/string_table_level_tips.xml",
+      "size": 2002,
+      "sha256": "aefc2a0ef9e7f3a89cfb3ee2e043836cf9c9fe5be6bfe8ed6a1ce5f2e440b5f6"
+    },
+    {
+      "path": "_translators_kit/fr/scripts/string_table_scripts_a.xml",
+      "size": 33973,
+      "sha256": "76ec58775b5edcdbb4a9672f15662228c2017b5ece9947bbffdc6003745dd6bc"
+    },
+    {
+      "path": "_translators_kit/fr/scripts/string_table_scripts_b.xml",
+      "size": 6897,
+      "sha256": "bb87dfd0afa111605b3f9acdec529206f6fbb7dbad2d1c6451bbeafeafaf84bd"
+    },
+    {
+      "path": "_translators_kit/fr/scripts/string_table_scripts_c.xml",
+      "size": 45816,
+      "sha256": "98e934633a45c7e8f37b07bc675ee402b12ca9616730c3bc8197a81511eb25f5"
+    },
+    {
+      "path": "_translators_kit/fr/scripts/string_table_scripts_news_data.xml",
+      "size": 91996,
+      "sha256": "b408210b65a2f6bb8df9216470794e11a3639161fc9f226948a583291e68dad5"
+    },
+    {
+      "path": "_translators_kit/fr/scripts/string_table_scripts_nick.xml",
+      "size": 128513,
+      "sha256": "97f36cc8c6a6a0ba39f807656928a96e2f8e7a991777c7ef7011b9c479f4dd56"
+    },
+    {
+      "path": "_translators_kit/fr/scripts/string_table_scripts_zone_master.xml",
+      "size": 42065,
+      "sha256": "312d0c123c7c56bd986d799a55a480b9c55579567660215f1f4877bb46cf70fe"
+    },
+    {
+      "path": "_translators_kit/fr/scripts/string_table_tips_agroprom.xml",
+      "size": 157,
+      "sha256": "650c3d1922929d4c437d2b5972c9123d678222993ddebc55bd60813d920f87dd"
+    },
+    {
+      "path": "_translators_kit/fr/scripts/string_table_tips_bar-rostok.xml",
+      "size": 153,
+      "sha256": "277f924ee621f9956463f72f3dc6e52adadc138003d3ea6e3f22ed3e986961d8"
+    },
+    {
+      "path": "_translators_kit/fr/scripts/string_table_tips_darkvalley.xml",
+      "size": 101,
+      "sha256": "6435744cb1d2b6f3cdd26e59520f5432a2b282ba707be4c4525962d668890aee"
+    },
+    {
+      "path": "_translators_kit/fr/scripts/string_table_tips_escape.xml",
+      "size": 123,
+      "sha256": "ff58c4fb0aaf36ad39c4795f62ca6b8d4b5a0e0c68dfef98f45961fecf33def3"
+    },
+    {
+      "path": "_translators_kit/fr/scripts/string_table_tips_garbage.xml",
+      "size": 198,
+      "sha256": "8806ec6a435ae909094198a91c2215a2db7fa0864bead9418aac30dc2a594fae"
+    },
+    {
+      "path": "_translators_kit/fr/scripts/string_table_tips_military.xml",
+      "size": 180,
+      "sha256": "f65d621dbfe26b002e8c8d379ac8e3a616da6d463e03ea3b4b9c9d5e0e625f50"
+    },
+    {
+      "path": "_translators_kit/fr/scripts/string_table_tips_radar.xml",
+      "size": 249,
+      "sha256": "ae85f7de091e01b32b6f570ca163c497210a2569feb9e8813ecd1ee03da9cd81"
+    },
+    {
+      "path": "_translators_kit/fr/scripts/string_table_tips_yantar.xml",
+      "size": 271,
+      "sha256": "61fb8a39574c072caff0dba385e8ba68c0301834e7fe43060dfeea2ee986c79c"
+    },
+    {
+      "path": "_translators_kit/fr/scripts/string_table_tutorial.xml",
+      "size": 5925,
+      "sha256": "84c215b663bf5fc7292122ffa2e58918fe7d73226847dd75fa06641b290945ff"
+    },
+    {
+      "path": "_translators_kit/fr/string_table_general.xml",
+      "size": 331640,
+      "sha256": "412c5ec00065a0da4ed23600f677e2f05b39b5d3bca86f920780fb7c5eaeb775"
+    },
+    {
+      "path": "_translators_kit/fr/subtitles/string_table_subtitles.xml",
+      "size": 2987529,
+      "sha256": "dc30ace71a4cc1b78d7d7925461ae0a6069a2a840db5019a166090487c190b83"
+    },
+    {
+      "path": "_translators_kit/fr/ui/string_table_ui_olr.xml",
+      "size": 3479,
+      "sha256": "b70e34383228ebdf7b613a4399862fd564df460655af9b86b42f5b24779347a6"
+    },
+    {
+      "path": "_translators_kit/fr/ui/ui_mp_teamdesc.xml",
+      "size": 171,
+      "sha256": "5b6d509a39ddb236273a1d0a1dd59a075ff0b2178747d1f2b5489dcf16a7a9b6"
+    },
+    {
+      "path": "_translators_kit/fr/ui/ui_st_inventory.xml",
+      "size": 4551,
+      "sha256": "626717704d552781380a6cade56f8a1c06d1a557747bbc17e6b0432b846ba4b0"
+    },
+    {
+      "path": "_translators_kit/fr/ui/ui_st_keybinding.xml",
+      "size": 5252,
+      "sha256": "8b65922dd3ec38647eb6ecaa717b1dc1a8fc73f43312a8966f16fb1f122a92eb"
+    },
+    {
+      "path": "_translators_kit/fr/ui/ui_st_mapdesc.xml",
+      "size": 265,
+      "sha256": "f7475cbd21bfb2fd930815dfa0e11d5928bec6278c07e861b1faf1aba2de1d96"
+    },
+    {
+      "path": "_translators_kit/fr/ui/ui_st_mm.xml",
+      "size": 13511,
+      "sha256": "8240c1cd451c646d3430e4219e2d524fdbd2e9e45324f6a439e1199adfb3fbe6"
+    },
+    {
+      "path": "_translators_kit/fr/ui/ui_st_mm_mp.xml",
+      "size": 387,
+      "sha256": "254d7c0018b324d8d9d3a259af23acd05ed72f1ca2fd4eb84be8050c74c7debd"
+    },
+    {
+      "path": "_translators_kit/fr/ui/ui_st_mp.xml",
+      "size": 179,
+      "sha256": "991495d55f1cece156380becbd8cab2bbcb68125287f1e29cc06e8712f66545b"
+    },
+    {
+      "path": "_translators_kit/fr/ui/ui_st_other.xml",
+      "size": 5883,
+      "sha256": "004e35fe19eac22a80a9cd39607629da7e61bc27612de3089c5f5bd005b7cb9a"
+    },
+    {
+      "path": "_translators_kit/fr/ui/ui_st_pda.xml",
+      "size": 5110,
+      "sha256": "ddd442ccce1a37b06418d464c067dc99fada5431ea4ec13d8f45f77620b445e3"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/stable_dialog_manager.xml",
+      "size": 103900,
+      "sha256": "b4c87a8fa08b0835991b8c7520ee80531dc52aa360fbdb8ed6f4ce3b0fca7544"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/stable_dialog_manager_uni.xml",
+      "size": 1017,
+      "sha256": "41b588db82a893debd0792104eecc4d8579283de3d39c11f2eaba9fd427f5354"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/stable_dialogs.xml",
+      "size": 1669,
+      "sha256": "7081f2536663c70464f6e24b349728a90cb7d493aba9ad36bd1a51bd7e206de2"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/stable_dialogs_aes.xml",
+      "size": 10882,
+      "sha256": "7922e21b3e174a890c7c7cd8c2d56a9eecfb1db02011d72fe4ba474cbfd4c10e"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/stable_dialogs_agroprom.xml",
+      "size": 7727,
+      "sha256": "8873615a4bf6eb234694dd13b34fe75fa0b6595a8ebd87ffbd5fd8140e0de15c"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/stable_dialogs_bar.xml",
+      "size": 209348,
+      "sha256": "c3deddd58a910492d633eee655f231b3ae7ac9ee58fa0d445c4c4f14fdfceb80"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/stable_dialogs_darkvalley.xml",
+      "size": 8146,
+      "sha256": "349a1942d6a26851ffe0626a487ad1caa21a614188403596b7fff9149adc8b7a"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/stable_dialogs_escape.xml",
+      "size": 142265,
+      "sha256": "7e3a7f7d1c355f959a7993073fd88501fb3a47f39e5a6aa77caa7c15354eef8a"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/stable_dialogs_garbage.xml",
+      "size": 1351,
+      "sha256": "3df2b39d851f9051efc5acb347f294d653917c20966b1dcea790ddfeed0e02da"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/stable_dialogs_military.xml",
+      "size": 16526,
+      "sha256": "03ae7af4b7a2bab9c9906f165303a005c553066923e02c776d40309491d18e8c"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/stable_dialogs_yantar.xml",
+      "size": 39070,
+      "sha256": "eb0eaf49a1c5d701c7917b023170a47891e204505e7b5d558a9e997fb25fd529"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/string_table_dialogs_nick_agroprom.xml",
+      "size": 10480,
+      "sha256": "b94ea2f3050d44a917b7d3edc089f904a105f87ab1a568b022b304d84902a51a"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/string_table_dialogs_nick_bar.xml",
+      "size": 45986,
+      "sha256": "3331917530593d34cdf7fa290637e9f34d134e51a764680ac8fc83cd9e09d9b9"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/string_table_dialogs_nick_darkvalley.xml",
+      "size": 14108,
+      "sha256": "d9fc2670c6347629652bbb7a9492c115817a3dda1026b36bde73c9440c09df21"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/string_table_dialogs_nick_escape.xml",
+      "size": 51464,
+      "sha256": "93352e74122c860b70f58ffbbbadee2fb27e2015b315b654c15b232330eb1c3a"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/string_table_dialogs_nick_factions.xml",
+      "size": 7306,
+      "sha256": "161f4aa78db5a6b776b1301fe80680f65df334ddb62b828e143499aaf4cab177"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/string_table_dialogs_nick_garbage.xml",
+      "size": 1119,
+      "sha256": "96455d1dbd53122cf02a14861244c292b6a3043b1edd6a9934f24fe0e5a96a58"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/string_table_dialogs_nick_generic.xml",
+      "size": 23767,
+      "sha256": "ecd33574781eada3cb4a30b8486d4894a5d2d051355d4b4ae126d49c1980890c"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/string_table_dialogs_nick_military.xml",
+      "size": 1740,
+      "sha256": "70a11a5633538727388c9ffbd7be262b021343f346366c41bb7096be2761a951"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/string_table_dialogs_nick_north.xml",
+      "size": 13863,
+      "sha256": "00555b2803efa781d04985e2766864a8c813cae7727f3e43bf610f00602dfdf2"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/string_table_dialogs_nick_npcs.xml",
+      "size": 44564,
+      "sha256": "c514b67865a9bed1ac47156fdf785e35c872d0816e3f3d291b02504991ac9eb9"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/string_table_dialogs_nick_other_locs.xml",
+      "size": 12029,
+      "sha256": "cca345f9c40df7f30b5bdca498553c205ef4a99979c7dc097c3b543de1149070"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/string_table_dialogs_nick_radar.xml",
+      "size": 2365,
+      "sha256": "a4051699138bc46d13d04fe13e469e55f997a0ad87dd63d4165afe696204ef03"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/string_table_dialogs_nick_scientists.xml",
+      "size": 31996,
+      "sha256": "9efd1525f51d2a5c5b1b4ec920ef9ccea0f1c2308828ff2d9f0cba6c2ddaa6d8"
+    },
+    {
+      "path": "_translators_kit/kk/dialogs/string_table_dialogs_nick_yantar.xml",
+      "size": 26257,
+      "sha256": "d764fbb0685cda4f6d9b5cbc83300f3ffc03e20c3051931c81a34194944dd4cf"
+    },
+    {
+      "path": "_translators_kit/kk/encyclopedia/stable_stories.xml",
+      "size": 56129,
+      "sha256": "f925e786a802478c6e643c11745c5041308631b7dc1a1b4e2343f97a122f7789"
+    },
+    {
+      "path": "_translators_kit/kk/encyclopedia/stable_storyline_info_agroprom.xml",
+      "size": 2256,
+      "sha256": "a1261f71b5211d213fd2840bc9ad17fe3b6d4a48e7759b6dc0dc54c52e618319"
+    },
+    {
+      "path": "_translators_kit/kk/encyclopedia/stable_storyline_info_bar-rostok.xml",
+      "size": 573,
+      "sha256": "078c385abd1c53de4b8e142c3ccb0443f00d005a118e386d77e60d6abfd1186d"
+    },
+    {
+      "path": "_translators_kit/kk/encyclopedia/stable_storyline_info_bar.xml",
+      "size": 3052,
+      "sha256": "30b6155011a07a649bbf267fd2833f5fa9c000d270a65dce04341ff8bc9add4e"
+    },
+    {
+      "path": "_translators_kit/kk/encyclopedia/stable_storyline_info_deadcity.xml",
+      "size": 2131,
+      "sha256": "707cc0201ef92f635ed29aacdfb996f13704a99ea72564467477b0f2364e9492"
+    },
+    {
+      "path": "_translators_kit/kk/encyclopedia/stable_storyline_info_escape.xml",
+      "size": 1268,
+      "sha256": "b1388eb835198b367ed4487e8df5741b69180c9f1f4cef47bd65b5c8f9236a19"
+    },
+    {
+      "path": "_translators_kit/kk/encyclopedia/stable_storyline_info_garbage.xml",
+      "size": 7478,
+      "sha256": "61ed6f4555594df72f254076c2f0f2efc982c02c25c63cd730660363ae7f13b5"
+    },
+    {
+      "path": "_translators_kit/kk/encyclopedia/stable_storyline_info_military.xml",
+      "size": 8785,
+      "sha256": "79d6aefd99a72fcb530f25b882fc283258ceac6d0a6026dc85b7c41122d55af7"
+    },
+    {
+      "path": "_translators_kit/kk/encyclopedia/stable_storyline_info_pripyat.xml",
+      "size": 1324,
+      "sha256": "6c88300b4276d4b3ccae479864ff40b95fa112affe190dbd937622c2f22758cd"
+    },
+    {
+      "path": "_translators_kit/kk/encyclopedia/stable_storyline_info_radar.xml",
+      "size": 3298,
+      "sha256": "edfe6b4d49a2109eb826767a9f158577150707c65f289b6c5be55473952fe0b1"
+    },
+    {
+      "path": "_translators_kit/kk/encyclopedia/stable_storyline_info_sarcofag.xml",
+      "size": 1690,
+      "sha256": "fdf9cc9722c8f824a8128c708b272ba05384266d24b3a1a5869a58df6d84158e"
+    },
+    {
+      "path": "_translators_kit/kk/encyclopedia/stable_storyline_info_yantar.xml",
+      "size": 9694,
+      "sha256": "6e56fe25456b2ae17eb636dd372cd6bf9cc67ab393894add4abe865ea6fabfda"
+    },
+    {
+      "path": "_translators_kit/kk/encyclopedia/string_table_enc_equipment.xml",
+      "size": 7836,
+      "sha256": "c5ed7f64ca77132b067141589015fb24517d9e47392d3f434cc0773b9317ed6e"
+    },
+    {
+      "path": "_translators_kit/kk/encyclopedia/string_table_enc_mutants.xml",
+      "size": 23229,
+      "sha256": "2c500bbb24db8664fbb6c9bda2ec0e87c0e2d2a59192eb49734c8d08db208d99"
+    },
+    {
+      "path": "_translators_kit/kk/encyclopedia/string_table_enc_social.xml",
+      "size": 8748,
+      "sha256": "2b7f7d4a7c27101221e1a66a35a3a396473816fae292ba52e5114904833c5c9f"
+    },
+    {
+      "path": "_translators_kit/kk/encyclopedia/string_table_enc_vehicles.xml",
+      "size": 3462,
+      "sha256": "249449dbbfb6c60595e94b02a0205b232459fd1b7fa9b937ca3840c6b498bddf"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/stable_bio_name.xml",
+      "size": 64411,
+      "sha256": "5873db94abfde75f6d2048de372c5b8a332f8be49f9ab20a0b061bda4ccf7ca8"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/stable_game_credits.xml",
+      "size": 3290,
+      "sha256": "23eb7b87ed7fd96f2a661648ea20ff2e2ab112cc90418f302e8cf2769095d377"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/stable_generate_fnames.xml",
+      "size": 12722,
+      "sha256": "6516e17732041bc3b54e06ec31a9aa4895237661e2221a6c46831daf8556d4c4"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/stable_generate_snames.xml",
+      "size": 120101,
+      "sha256": "b63ca82a9bf4c047ad89a01445cdc1d72c6a5ebddc9cc7e715c699fb2520cbec"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/stable_statistic_caption.xml",
+      "size": 6361,
+      "sha256": "e77b0cc7fe59489bbd2ab823bfac4678f726a36bcbb3910ba7c3a2c53bfa8552"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/stable_task_manager.xml",
+      "size": 153,
+      "sha256": "e4b709f83add1389c1b21e63b3216c87ef3df545629d18759ed2bf2d8507be4c"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/stable_treasure_manager.xml",
+      "size": 421,
+      "sha256": "83e0cdcf4baa302a634093e7acb14d065bc3142a5d8856f5af3db0b01d5cee11"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/string_table_gameplay_chars.xml",
+      "size": 29071,
+      "sha256": "cd0cb18dfb597c3d2f073fd640d321c7fd14048b2d463d612bcc9ff2b7275d54"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/string_table_gameplay_dialogs_nick.xml",
+      "size": 160188,
+      "sha256": "2359d2f37e32546b19c21ebe0e3bcf4417441dfbb86bda3849495f36d7080538"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/string_table_gameplay_misc.xml",
+      "size": 7724,
+      "sha256": "dc3da3ba1d348475a4013d2c057a33f5fc4099aa6424742f291c30954afeb5d5"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/string_table_gameplay_tasks_nick.xml",
+      "size": 75653,
+      "sha256": "7a12bb10df7b5dec263b49e5e85f5cc48dc892843d139d7b5da8a9081f6729af"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/string_table_includes.xml",
+      "size": 2265,
+      "sha256": "3525b3f27747f5d95126ccd976416f834525cd246e69682b06c5fc2b63565481"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/string_table_ltx_items.xml",
+      "size": 5129,
+      "sha256": "33d54445592b7f064e90efbc9cccbf5fca5742a85be5cc465e3cddd57e8c7cb7"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/string_table_tasks_aes.xml",
+      "size": 97,
+      "sha256": "7f283c297cc57421cb3dd14374fbd6c9ae6efb8e888d56652f4d9b8c14645ae4"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/string_table_tasks_agroprom.xml",
+      "size": 106,
+      "sha256": "722faa7f6fa4a8b30f0430fc402a3cd86f94a2508798db0222ebba5838b7b73b"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/string_table_tasks_bar.xml",
+      "size": 295,
+      "sha256": "7371a4ce471b29d4e2f53f4dbd3cfa450f04f1c025ce68b51765c1f2ceb1cf9a"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/string_table_tasks_darkvalley.xml",
+      "size": 140,
+      "sha256": "3bf4c7edd356462b3a34b7e69486f1644ad787c009f5fd14add18d0417850d66"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/string_table_tasks_deadcity.xml",
+      "size": 104,
+      "sha256": "fc1e330e9e9a0c0f4f8d98ff6759a63589e70620a3d2fe93ee0bbf148393b494"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/string_table_tasks_escape.xml",
+      "size": 223,
+      "sha256": "ce949405caf1d9e5d24253483857ee01ac9f747ce85604a8ee343fe4290b12f3"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/string_table_tasks_garbage.xml",
+      "size": 118,
+      "sha256": "cccbee6ff64b8bf1810285001c7ae9b0d47205d505c47f5494b4ec29aff6c624"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/string_table_tasks_military.xml",
+      "size": 144,
+      "sha256": "ddd61bbfd5e06e003acb2ffddd7d3524a337793ccfd8a64b7dd6b6d730ff0a39"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/string_table_tasks_radar.xml",
+      "size": 127,
+      "sha256": "13e13be8e70ff4a1daa9ef33504a3158877a0c73e024166bd55db7db2a654d60"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/string_table_tasks_sarcofag.xml",
+      "size": 97,
+      "sha256": "f5aa7252c2b92575df45978074e80fadfc03ea16cf1462e180a24d92eac198d5"
+    },
+    {
+      "path": "_translators_kit/kk/gameplay/string_table_tasks_yantar.xml",
+      "size": 108,
+      "sha256": "44cb6f71ebcae3afe99490efee5aa2115cfb3d9a90e1388046958ac1aa2471bb"
+    },
+    {
+      "path": "_translators_kit/kk/lang.ltx",
+      "size": 22,
+      "sha256": "04a19714eda8645777c3925c8d9041f6ba1c50b995b859c43a23d229c1be9e59"
+    },
+    {
+      "path": "_translators_kit/kk/scripts/string_table_level_tips.xml",
+      "size": 2251,
+      "sha256": "1315cf06dbc5e0b300a50e904ad693ade3acd4ae63a49f3802191456585b7c8b"
+    },
+    {
+      "path": "_translators_kit/kk/scripts/string_table_scripts_a.xml",
+      "size": 40162,
+      "sha256": "3a80348d0bee0d6e762903de0e27dc8d04ea0f10038674021dc09ef1497bcd2b"
+    },
+    {
+      "path": "_translators_kit/kk/scripts/string_table_scripts_b.xml",
+      "size": 8442,
+      "sha256": "76d3ac25403d316b8bd8bbc979b25e7218f27b771aa4e4ffaa2dc0097005252a"
+    },
+    {
+      "path": "_translators_kit/kk/scripts/string_table_scripts_c.xml",
+      "size": 58076,
+      "sha256": "9dec7ca27cd727ad346e45df14c7384ad1d9e669b97d74ac05246399b48078b3"
+    },
+    {
+      "path": "_translators_kit/kk/scripts/string_table_scripts_news_data.xml",
+      "size": 108919,
+      "sha256": "9c2714e0423176b4a7e6645b152e1a513b6cf65c63e31f6ec26f0786e8d8965a"
+    },
+    {
+      "path": "_translators_kit/kk/scripts/string_table_scripts_nick.xml",
+      "size": 173204,
+      "sha256": "84e6c026dcd3946c544236128e7aaa72701b39cd0db711f9589fd35c7551abbd"
+    },
+    {
+      "path": "_translators_kit/kk/scripts/string_table_scripts_zone_master.xml",
+      "size": 48059,
+      "sha256": "cf6464ba7b24dd2b884e6fe65a943fd470efa9698a1269b749bdc025d4f6d3ba"
+    },
+    {
+      "path": "_translators_kit/kk/scripts/string_table_tips_agroprom.xml",
+      "size": 236,
+      "sha256": "82adea1a4cf969e3ab43d9252aa33c87a2f96b1bdef80595b1d327188997a045"
+    },
+    {
+      "path": "_translators_kit/kk/scripts/string_table_tips_bar-rostok.xml",
+      "size": 168,
+      "sha256": "59d3e66732c75e76571f2a71b2eb19fb271b98311fbb42433bc9ab4ad26892a2"
+    },
+    {
+      "path": "_translators_kit/kk/scripts/string_table_tips_darkvalley.xml",
+      "size": 121,
+      "sha256": "6937fdc829d41bff6249e305160d8485295daf9794e3fa11348001e03ba9e48a"
+    },
+    {
+      "path": "_translators_kit/kk/scripts/string_table_tips_escape.xml",
+      "size": 162,
+      "sha256": "63398c9498912b94e414cf288aa8e56aab0adc893e0ce33e3aa13365eb236f59"
+    },
+    {
+      "path": "_translators_kit/kk/scripts/string_table_tips_garbage.xml",
+      "size": 261,
+      "sha256": "8dff7511f1301c327e3988015711046ec5a43d32fabc71fa87cb7bf9ff54f8d6"
+    },
+    {
+      "path": "_translators_kit/kk/scripts/string_table_tips_military.xml",
+      "size": 266,
+      "sha256": "1a6b9df2b87c6d9bc8dbaf26f2139427aadbecb43e95e72ad59d93481dcf057d"
+    },
+    {
+      "path": "_translators_kit/kk/scripts/string_table_tips_radar.xml",
+      "size": 280,
+      "sha256": "b07bd87c37a27b5daeacd015ce68f76161b4d044a91c3078f5b507de7daa5bc8"
+    },
+    {
+      "path": "_translators_kit/kk/scripts/string_table_tips_yantar.xml",
+      "size": 294,
+      "sha256": "3699b9e9172289422e9df25e266de0b7500b684e8bf2447f6a506b00fd94cfd2"
+    },
+    {
+      "path": "_translators_kit/kk/scripts/string_table_tutorial.xml",
+      "size": 8353,
+      "sha256": "bea81e1018302370a0f2afc77f6fec1586f9d7bef8e43c9df21bc144eddadf70"
+    },
+    {
+      "path": "_translators_kit/kk/string_table_general.xml",
+      "size": 467207,
+      "sha256": "c916537bea3f07c340e10c29df3cee8accc24bc16c30227d478a283a405d4d7d"
+    },
+    {
+      "path": "_translators_kit/kk/ui/string_table_ui_olr.xml",
+      "size": 3778,
+      "sha256": "38e3aaf3b4c7dc9fca2fad1cccf23f842ad82e4daa9969b252e9d53a25b74c9f"
+    },
+    {
+      "path": "_translators_kit/kk/ui/ui_mp_teamdesc.xml",
+      "size": 175,
+      "sha256": "3badebbb515ddc78361bb4ffccb2200b68c636ca7caac01f1195d94bbbd602c0"
+    },
+    {
+      "path": "_translators_kit/kk/ui/ui_st_inventory.xml",
+      "size": 5007,
+      "sha256": "c8ee397d9506688f4ec4df08fde77a6e991238086f8471cc2a2e93a0c1d8f6ea"
+    },
+    {
+      "path": "_translators_kit/kk/ui/ui_st_keybinding.xml",
+      "size": 5929,
+      "sha256": "a2b4011850721d8b4f7b36b0ff200c3c30152e8bad31dd75c8a6679cd3c4f5e7"
+    },
+    {
+      "path": "_translators_kit/kk/ui/ui_st_mapdesc.xml",
+      "size": 329,
+      "sha256": "29b7772767b058e6f798b47732b904961a524b1b6b9354e71769785a91d8b18d"
+    },
+    {
+      "path": "_translators_kit/kk/ui/ui_st_mm.xml",
+      "size": 15061,
+      "sha256": "3c4c19d5b90182c54d3147e40581a04f1ea26fb7d49423c93432bd06d56a4fd8"
+    },
+    {
+      "path": "_translators_kit/kk/ui/ui_st_mm_mp.xml",
+      "size": 417,
+      "sha256": "ae211fdf689030bccbec5d8ab50466671f74931db5d1e2dc1b235a4c837903be"
+    },
+    {
+      "path": "_translators_kit/kk/ui/ui_st_mp.xml",
+      "size": 191,
+      "sha256": "9b97ad2fd0a296671e480a03ae29f36269999c59f774c3dffb8f6886bfc02a65"
+    },
+    {
+      "path": "_translators_kit/kk/ui/ui_st_other.xml",
+      "size": 6480,
+      "sha256": "ce7259b412da54248f4f67d2404c1c236ad2ef3d822557c1da49430ede5e6a9f"
+    },
+    {
+      "path": "_translators_kit/kk/ui/ui_st_pda.xml",
+      "size": 5978,
+      "sha256": "0a6937162b129e45868eb966ed1854c43310f673389d6b3003cf657ae488a492"
     },
     {
       "path": "_translators_kit/ru/dialogs/stable_dialog_manager.xml",
@@ -483,6 +2353,471 @@
       "sha256": "1c165dd71b3e13934a1824f62cf29e8d6a13ef7a1d922cdaac619e78224e1a72"
     },
     {
+      "path": "_translators_kit/uk/dialogs/stable_dialog_manager.xml",
+      "size": 96431,
+      "sha256": "1629e4b9771f55ef1db31327279066c4c547b73126646802d2b891b2264d7f99"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/stable_dialog_manager_uni.xml",
+      "size": 1019,
+      "sha256": "cc6085e765b016c4caf63f3e426edcea76a497460064a0a3878f8a59c85c3a59"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/stable_dialogs.xml",
+      "size": 1606,
+      "sha256": "27c0640d2f2089926fc883139e831b6f0b4fa0370be6d2a4414b7b2db5ad588d"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/stable_dialogs_aes.xml",
+      "size": 10802,
+      "sha256": "9bfd4fec2ddfeebe7ae397e06a6e000ac27020225f7f09ae03f2bc5dd096e004"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/stable_dialogs_agroprom.xml",
+      "size": 7079,
+      "sha256": "422a3e9252f5b81b14ff3b423ab9a26aeb10870e3d8fef53608df2c7f21fc999"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/stable_dialogs_bar.xml",
+      "size": 198514,
+      "sha256": "e62ba267d2cdbb899ab32c28cd10f809aca796d7adbe96c7e34ddd306bb86b02"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/stable_dialogs_darkvalley.xml",
+      "size": 7566,
+      "sha256": "d5e274a46e14fb370c4ec895de34d59dce9829bfe0df916f730da6dc314a006c"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/stable_dialogs_escape.xml",
+      "size": 133072,
+      "sha256": "4cf33a46836f4f0693775872583afd2fe50241fc30424a6d076d1b9eb25007e0"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/stable_dialogs_garbage.xml",
+      "size": 1232,
+      "sha256": "25a2e30b8d47bd1670f369244723698b5680ce31155e690fb8e0ad26cf23138f"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/stable_dialogs_military.xml",
+      "size": 15503,
+      "sha256": "3b4f3ceb2948005e72fad71d36240d11175881a134cef6d9fd78ba96a07edcbc"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/stable_dialogs_yantar.xml",
+      "size": 37844,
+      "sha256": "df571491c7fdddd70f20751cf23000c7f69b895f2634c2d031d4e7e24ec6fcae"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/string_table_dialogs_nick_agroprom.xml",
+      "size": 9936,
+      "sha256": "3108e2cb8adddda277e6c220adbfe5f4a7dc4d9e044a7505042e3dfb32e17348"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/string_table_dialogs_nick_bar.xml",
+      "size": 44323,
+      "sha256": "46c34c6096bdab2d18f4570658a0cbaaa18e666eb029d7e75ac20157ff367dc3"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/string_table_dialogs_nick_darkvalley.xml",
+      "size": 13373,
+      "sha256": "a73fd0e1fd739bc019c14de959efebe51cbfb961907dc898081f9ae6139ae6e8"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/string_table_dialogs_nick_escape.xml",
+      "size": 48846,
+      "sha256": "ac20b980765bf8f09adfd28d17d3339c7f5fa2eed94b3f44c75c1bd1abe4c6c2"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/string_table_dialogs_nick_factions.xml",
+      "size": 6881,
+      "sha256": "fd88be951296cc95ad4be7a52892bc08e11f5c12b08534bb8c5d2c49be0d0175"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/string_table_dialogs_nick_garbage.xml",
+      "size": 1054,
+      "sha256": "8c08479cf297e8741263c1d0422821786954bdcfdd6b6a9212bebb071feb32cb"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/string_table_dialogs_nick_generic.xml",
+      "size": 22158,
+      "sha256": "e12cdaa938c7c509f9f3b6add9ba4877579bdc4b0034c9cd1a151312d25bb78d"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/string_table_dialogs_nick_military.xml",
+      "size": 1645,
+      "sha256": "3773802687e85a6ca7f84f3a3cbaea49dc5baa87e654d19052afaced2f5f8e52"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/string_table_dialogs_nick_north.xml",
+      "size": 13137,
+      "sha256": "9e21623f948612c71f002438368da5c19d5c42527bcf632f3ea8fbb0adc191d8"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/string_table_dialogs_nick_npcs.xml",
+      "size": 42118,
+      "sha256": "00c177fa22c17d851917fe4798000a2db5d7d9574e541278754b1235c122476f"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/string_table_dialogs_nick_other_locs.xml",
+      "size": 11278,
+      "sha256": "22678778ae638f70a1ff2ef66cdefe85372cb09fb8c20d780934909aa5b66978"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/string_table_dialogs_nick_radar.xml",
+      "size": 2362,
+      "sha256": "88fae58b008574266fb7cfe2b949194d0eddf7e05b57065459ee220d59f5d09d"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/string_table_dialogs_nick_scientists.xml",
+      "size": 30282,
+      "sha256": "b5f3b984557939c2fc2859349705a316e3b24dc1f5d4ca983b2959cf8f69620d"
+    },
+    {
+      "path": "_translators_kit/uk/dialogs/string_table_dialogs_nick_yantar.xml",
+      "size": 24818,
+      "sha256": "887bffa4ab74db619b99f003cb533c39cbfaeb290553252c81bfe409e54c0c56"
+    },
+    {
+      "path": "_translators_kit/uk/encyclopedia/stable_stories.xml",
+      "size": 51962,
+      "sha256": "460ac6ca98caf54d8a4cda5074b58c427cb6d2a98d104cd9532dd263d19c61ae"
+    },
+    {
+      "path": "_translators_kit/uk/encyclopedia/stable_storyline_info_agroprom.xml",
+      "size": 2175,
+      "sha256": "45b4a67a53611991e3f8900af0f7c1a42f9da9c0f1455232c99f386b16c0b9e5"
+    },
+    {
+      "path": "_translators_kit/uk/encyclopedia/stable_storyline_info_bar-rostok.xml",
+      "size": 562,
+      "sha256": "4f05bd0bbbbd49545d7dc8cffa733ea41be226611eba41b6361f9ecad495dac6"
+    },
+    {
+      "path": "_translators_kit/uk/encyclopedia/stable_storyline_info_bar.xml",
+      "size": 2977,
+      "sha256": "5fa373d9b349b95256abf8d753b809e5d9c39c5a9ea37a1e900b189027f6ec25"
+    },
+    {
+      "path": "_translators_kit/uk/encyclopedia/stable_storyline_info_deadcity.xml",
+      "size": 1994,
+      "sha256": "a8061cd56f957df2568e0fb4e77ac47c3b464579a6f7cbef1738c0db63bdb08d"
+    },
+    {
+      "path": "_translators_kit/uk/encyclopedia/stable_storyline_info_escape.xml",
+      "size": 1229,
+      "sha256": "fcc72accd4e2fe60d65c529238c9f12103836bb782503cc007b9938979bac604"
+    },
+    {
+      "path": "_translators_kit/uk/encyclopedia/stable_storyline_info_garbage.xml",
+      "size": 6994,
+      "sha256": "17d789e5791ef026bb86888f0760454371b5e93e31c1cd7668cb8788eb183362"
+    },
+    {
+      "path": "_translators_kit/uk/encyclopedia/stable_storyline_info_military.xml",
+      "size": 8368,
+      "sha256": "47834b0aacb67b4a6b855f4ef00cb0b45799773711eff2322e86977a9bec2027"
+    },
+    {
+      "path": "_translators_kit/uk/encyclopedia/stable_storyline_info_pripyat.xml",
+      "size": 1277,
+      "sha256": "0f244521b963ec4358968767e135d8b66707cfc7e0d9277e7bfd51aa8b9b9d13"
+    },
+    {
+      "path": "_translators_kit/uk/encyclopedia/stable_storyline_info_radar.xml",
+      "size": 3066,
+      "sha256": "f3f07d7431f520e1023d5c03e5b2fa4f891c0dbd69d1a114f48b3258855e083d"
+    },
+    {
+      "path": "_translators_kit/uk/encyclopedia/stable_storyline_info_sarcofag.xml",
+      "size": 1671,
+      "sha256": "4426d09e0ec8fde2f76ebac430fe3bb977186dd1c7fc30507cdb8bc36e31fe4c"
+    },
+    {
+      "path": "_translators_kit/uk/encyclopedia/stable_storyline_info_yantar.xml",
+      "size": 9462,
+      "sha256": "76d713156ba2453027cd11df8ca4d0bd0c85d849093739836d106d20e2ef175c"
+    },
+    {
+      "path": "_translators_kit/uk/encyclopedia/string_table_enc_equipment.xml",
+      "size": 7574,
+      "sha256": "ba24936db26770dc53e17856fdfd9c6f45d85124fb80e17a71c0a70cbaffc83b"
+    },
+    {
+      "path": "_translators_kit/uk/encyclopedia/string_table_enc_mutants.xml",
+      "size": 21950,
+      "sha256": "f84cbd8115ebdd7cda42f08c455397750e72b5b263eed12dfcf7b12e7b98a7bb"
+    },
+    {
+      "path": "_translators_kit/uk/encyclopedia/string_table_enc_social.xml",
+      "size": 8612,
+      "sha256": "a751e6322a9445c4bc13c863a4a6546e19e3a6cc53707f251831ec484b92e0f5"
+    },
+    {
+      "path": "_translators_kit/uk/encyclopedia/string_table_enc_vehicles.xml",
+      "size": 3626,
+      "sha256": "d0b4c99c35d60dcdf7cfef76b900fb4c7c35b260aa490d9dcd2de3eb5110072d"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/stable_bio_name.xml",
+      "size": 66075,
+      "sha256": "e04b0f83a17ad332ec9d5e81ece1919f6fe364dcec059b296e15115cd9b0c37f"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/stable_game_credits.xml",
+      "size": 3098,
+      "sha256": "43a763f29a735b3404c6916f4a707efc3d341ec23cb1ae70e796ff3936b49122"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/stable_generate_fnames.xml",
+      "size": 12760,
+      "sha256": "11170a8065143c199a03ecfc2ee35fd97481a5148c9255fd011bdc88f4002203"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/stable_generate_snames.xml",
+      "size": 120111,
+      "sha256": "310e46888f67dae2b9e06da34eb6e188772d2c714a2b0d6d43c22bbb054d1ce8"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/stable_statistic_caption.xml",
+      "size": 6429,
+      "sha256": "7d40528f1964933fcdd0d9c2169bde71e234681c73e73474a50416cb177333a9"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/stable_task_manager.xml",
+      "size": 159,
+      "sha256": "61862b5fdf6b0fff18731799ab296183f0a3bd66c06a9f329e4511d818be039e"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/stable_treasure_manager.xml",
+      "size": 359,
+      "sha256": "4bddd16fcfea4fe0a1d5066651696a225ea31dbee7813f951c65f6fd20fff226"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/string_table_gameplay_chars.xml",
+      "size": 29322,
+      "sha256": "42706b3b89eb05b49c4465565f74f11cfb8fcb0400bb9dcbd7be06dfa6d512c3"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/string_table_gameplay_dialogs_nick.xml",
+      "size": 151529,
+      "sha256": "ffb894b12591ecfd4e994e69b60538cd666c63987c44074192086fce674f4f85"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/string_table_gameplay_misc.xml",
+      "size": 7510,
+      "sha256": "87a58fe418fe3c5a43f76dd622c55cc726803e07a3999d16ad2aa22ec73ae03d"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/string_table_gameplay_tasks_nick.xml",
+      "size": 76358,
+      "sha256": "f8d2cdfffa0e5892505a63b5cb73092e770269883abf2e1c19463c2c2a1abe0d"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/string_table_includes.xml",
+      "size": 2265,
+      "sha256": "f2ccfbc12202d4bc51a024365bf1a2936005c566d57c75e1b74a47e48d020338"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/string_table_ltx_items.xml",
+      "size": 5022,
+      "sha256": "8f8bf22ec91880e42d0587286e8dd6a5bf15995894f1122f2298b052e1129c8f"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/string_table_tasks_aes.xml",
+      "size": 94,
+      "sha256": "d8f2b43f9f7add80c58356016c7823e9e9960a4dcaa20577d3d0645e7324dfbe"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/string_table_tasks_agroprom.xml",
+      "size": 95,
+      "sha256": "a95251cf5c55907895b7c4a91eb75664cc230777e2442912943e86bb7a755124"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/string_table_tasks_bar.xml",
+      "size": 289,
+      "sha256": "b8038010057a45d62f7ca4682edfa109678923a168061bc507530be3e67fec82"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/string_table_tasks_darkvalley.xml",
+      "size": 145,
+      "sha256": "ea1173aa86ce5b754dc0b3adb075214f5a8ec6abd33c8258b57ca6b8ac23c7c9"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/string_table_tasks_deadcity.xml",
+      "size": 95,
+      "sha256": "a88a25daa086d4c15e4c95f8c1dfa5dd6c8b1b982a7f853146d58f3abc14add4"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/string_table_tasks_escape.xml",
+      "size": 221,
+      "sha256": "1d3397c6c07b6b9ddf655f5e4a8510e52684d51255b1f71e6b7a558d799e6370"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/string_table_tasks_garbage.xml",
+      "size": 131,
+      "sha256": "9fb696d680a3409a551a16ab3dfaf49a6ad947e500fb31a7ca5ae23117c6c3c5"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/string_table_tasks_military.xml",
+      "size": 143,
+      "sha256": "20e442464078ec0cf12ab32d91ea16eed541c2cbb39d18b40518310aec940ae9"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/string_table_tasks_radar.xml",
+      "size": 113,
+      "sha256": "2dd5c9a1b6f53590108b032a333417ed61e623f9a672de671a7d14b3ccbfa0e9"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/string_table_tasks_sarcofag.xml",
+      "size": 91,
+      "sha256": "fa10d5051ca102d29e7db99f7da68dd848c4bf11fb1ba2103f6749341b533ddd"
+    },
+    {
+      "path": "_translators_kit/uk/gameplay/string_table_tasks_yantar.xml",
+      "size": 107,
+      "sha256": "a72dd728a751a5151fad5dfc68c83532e135eb05640b422e5780fbea15ad638f"
+    },
+    {
+      "path": "_translators_kit/uk/lang.ltx",
+      "size": 22,
+      "sha256": "04a19714eda8645777c3925c8d9041f6ba1c50b995b859c43a23d229c1be9e59"
+    },
+    {
+      "path": "_translators_kit/uk/scripts/string_table_level_tips.xml",
+      "size": 2245,
+      "sha256": "b5d9c4fe4a0fee3e558d790da1ac32fb23b0ed8ac9a830eb59bbf3e294ded663"
+    },
+    {
+      "path": "_translators_kit/uk/scripts/string_table_scripts_a.xml",
+      "size": 39993,
+      "sha256": "0c3f9e45473f13580d941125cf5919c9908274e291b56d92c011beffc0ad6c4d"
+    },
+    {
+      "path": "_translators_kit/uk/scripts/string_table_scripts_b.xml",
+      "size": 8359,
+      "sha256": "be84232c32144b77a72ccfa48fac04f666862b5b58e2d1887c9cec654462d353"
+    },
+    {
+      "path": "_translators_kit/uk/scripts/string_table_scripts_c.xml",
+      "size": 56057,
+      "sha256": "d8eacc98cf0194b09cad4a0b3e2bfbd749ec677c1aa917d36af267f55f8b9dc5"
+    },
+    {
+      "path": "_translators_kit/uk/scripts/string_table_scripts_news_data.xml",
+      "size": 104645,
+      "sha256": "a1ac12df5ea454e71a1801ae5965cc5eac19ce69519ff2d1046d94c3e2439f01"
+    },
+    {
+      "path": "_translators_kit/uk/scripts/string_table_scripts_nick.xml",
+      "size": 166146,
+      "sha256": "065a48b7a2b45d725cca7ee1173ff4109917300ee3eafb2b4cb5187459c64b22"
+    },
+    {
+      "path": "_translators_kit/uk/scripts/string_table_scripts_zone_master.xml",
+      "size": 48028,
+      "sha256": "0d5951c84a5db5ddb94dd43e8d44a05e1d66712ebc1b13391dfc3647cc865ea2"
+    },
+    {
+      "path": "_translators_kit/uk/scripts/string_table_tips_agroprom.xml",
+      "size": 199,
+      "sha256": "bc29cc32cbf2eaa3478b6d462527efd2b0784d4971201207da9a1e7e8209dc82"
+    },
+    {
+      "path": "_translators_kit/uk/scripts/string_table_tips_bar-rostok.xml",
+      "size": 177,
+      "sha256": "2c55318167af454c5006e0068928e017efc11df51c99b98351489b38fa145dfc"
+    },
+    {
+      "path": "_translators_kit/uk/scripts/string_table_tips_darkvalley.xml",
+      "size": 115,
+      "sha256": "f146a55f7ef5b28addf0155f90d7c6b09bc9e397ad45623a975901e61d673f6f"
+    },
+    {
+      "path": "_translators_kit/uk/scripts/string_table_tips_escape.xml",
+      "size": 158,
+      "sha256": "ab406d63b7c6c938cb8b78c78640ca77bb29d476ac1afa160e59e5588920c431"
+    },
+    {
+      "path": "_translators_kit/uk/scripts/string_table_tips_garbage.xml",
+      "size": 268,
+      "sha256": "a36272e3e35dd723d19089a2bac88bda0d5afbe0e4220dc166897466eb6073c6"
+    },
+    {
+      "path": "_translators_kit/uk/scripts/string_table_tips_military.xml",
+      "size": 234,
+      "sha256": "ca167fa83e37bb52aaf25ffbc8a0bcd0da9ef7b549a05bd180a38b92cced8084"
+    },
+    {
+      "path": "_translators_kit/uk/scripts/string_table_tips_radar.xml",
+      "size": 262,
+      "sha256": "3477ca478367c6a433b6dbb394d31f81ef9fa03d7d61162dee48b7091d5850f5"
+    },
+    {
+      "path": "_translators_kit/uk/scripts/string_table_tips_yantar.xml",
+      "size": 307,
+      "sha256": "3679becba62c2b90ee0206684c1bfff88e9d7f18a63e69ec6169c7bdffce6d9e"
+    },
+    {
+      "path": "_translators_kit/uk/scripts/string_table_tutorial.xml",
+      "size": 8456,
+      "sha256": "b77c08682e74751dcaefcc42cdb107d39ea0d83198566d526adbecb1abd1cf85"
+    },
+    {
+      "path": "_translators_kit/uk/string_table_general.xml",
+      "size": 456483,
+      "sha256": "006721c0d96a79c2243888056ab3f2e0b51f54876d78b327e27677d7aeeb1173"
+    },
+    {
+      "path": "_translators_kit/uk/ui/string_table_ui_olr.xml",
+      "size": 3850,
+      "sha256": "8e8131214c0dc7bbf9e27c1536e047c34beb71a784b3f66db04c875adb7cecc1"
+    },
+    {
+      "path": "_translators_kit/uk/ui/ui_mp_teamdesc.xml",
+      "size": 181,
+      "sha256": "644badfceefe20d5350019ced38a4ebb278fb821d04a9c26bf48607564615462"
+    },
+    {
+      "path": "_translators_kit/uk/ui/ui_st_inventory.xml",
+      "size": 5098,
+      "sha256": "3e463debff2a445858bfc112bd8680998f6baf378747c67987922a5117b5c70a"
+    },
+    {
+      "path": "_translators_kit/uk/ui/ui_st_keybinding.xml",
+      "size": 6000,
+      "sha256": "93afde94ae6671f278fb6a25c80ba27680e8abb801a1a111976127205bc9d0c0"
+    },
+    {
+      "path": "_translators_kit/uk/ui/ui_st_mapdesc.xml",
+      "size": 314,
+      "sha256": "9d9978b53fab1847ebb506f8ecb3ed9948f14b42a99578e148c4e59ee3353c3c"
+    },
+    {
+      "path": "_translators_kit/uk/ui/ui_st_mm.xml",
+      "size": 14920,
+      "sha256": "0289feddba15e2062ff35c23f9d610c3f76ff0f2e5257bd148236048f9dba1db"
+    },
+    {
+      "path": "_translators_kit/uk/ui/ui_st_mm_mp.xml",
+      "size": 417,
+      "sha256": "cfe7ca65a4fa0c818d3757687d3e8c4586d3fa836dd836d577161cac5830deb5"
+    },
+    {
+      "path": "_translators_kit/uk/ui/ui_st_mp.xml",
+      "size": 191,
+      "sha256": "2ac489fa0bff9f1b99cfdb4b72f2c361795d1675fa6a3c2e3afa3601fa1bdd80"
+    },
+    {
+      "path": "_translators_kit/uk/ui/ui_st_other.xml",
+      "size": 6458,
+      "sha256": "c6f559d81143d0a73c057c7f8676b761c4bfaf02c942ca73faaeb02f0ad79c72"
+    },
+    {
+      "path": "_translators_kit/uk/ui/ui_st_pda.xml",
+      "size": 5813,
+      "sha256": "4d59feb842f2aa762055187e16c8b54449e6c02e0c6f9ccb6012faf4224fa957"
+    },
+    {
       "path": "binaries/XR_3DA.exe",
       "size": 1112064,
       "sha256": "8a4fcdbc756db5552cac648c58c7399e865c8ef872e3bd03567f0ac03aecd5d8"
@@ -564,2483 +2899,13 @@
     },
     {
       "path": "gamedata.db_21_locales",
-      "size": 1714823,
-      "sha256": "c0660ece12c0dfefc443995332d914cd47e04302deb5e7bdf38f48acfc7867b8"
+      "size": 4527490,
+      "sha256": "0294f79783e274f17525de0791d67741cee06cc849018c2a8d34a81569105daf"
     },
     {
-      "path": "gamedata/config/text/README_TRANSLATORS.md",
-      "size": 8084,
-      "sha256": "c6de48bbe5f579d8c5219e3e974d99a9bb08c6b6054bca200f1e65e281a59f3d"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/stable_dialog_manager.xml",
-      "size": 74774,
-      "sha256": "d6d74c932243b4a74f1bbb86733dc633f2c9533d23c775e7860cfceb1af7ef47"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/stable_dialog_manager_uni.xml",
-      "size": 928,
-      "sha256": "e6142262761259d4c9a67c9a0a88f70963f2ce1ca992493a2a5fd70762462ea0"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/stable_dialogs.xml",
-      "size": 1452,
-      "sha256": "d366bad6f2bcc9109708a0faa77b6c43ba2e545850be536b244440d083711a6d"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/stable_dialogs_aes.xml",
-      "size": 7938,
-      "sha256": "9d5ce6b15932b60b6c1c50232ec2175e6fef9c98aebc5c47b1ac1326be39c50d"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/stable_dialogs_agroprom.xml",
-      "size": 5437,
-      "sha256": "5e700a6c275c6a9ac49c1d9994bf79b5e257e8b90aa8a42c3cbd02e251044f8a"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/stable_dialogs_bar.xml",
-      "size": 153456,
-      "sha256": "04c0ccc88498788da90b18abb594bc6fa75bbe38c931647991ae7405a02249e1"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/stable_dialogs_darkvalley.xml",
-      "size": 6115,
-      "sha256": "22088cc82b90b6ec980e7dcfcf8737fe1de087d882bd2c1698483c879651d99c"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/stable_dialogs_escape.xml",
-      "size": 105878,
-      "sha256": "9ff5dd81ec8b2e94022a5601b7fe87ba373945c5bd9b77c51236942fdb5439c7"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/stable_dialogs_garbage.xml",
-      "size": 1041,
-      "sha256": "702eae473fce4ce990bca04d25b7f2fe0226fc2fd1214931d7858dc64d6af9dc"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/stable_dialogs_military.xml",
-      "size": 12486,
-      "sha256": "e3405061bce3543e43a7e53e226298d7deef7a9cc2db4c2e1f7d64c5faaf6b98"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/stable_dialogs_yantar.xml",
-      "size": 29422,
-      "sha256": "b88f954cad31f3106466b9d4f0b98559c6e3469c0e3498c7266dda9d2b616892"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/string_table_dialogs_nick_agroprom.xml",
-      "size": 7836,
-      "sha256": "e950a8013c40aeed7f61d2c2dc8c6e1481512b4351e6620b43d254ce8244a66c"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/string_table_dialogs_nick_bar.xml",
-      "size": 36246,
-      "sha256": "2692e6410c939f96b6a8745230b390cb9f95b3ef1bf3d67c8624189e11666265"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/string_table_dialogs_nick_darkvalley.xml",
-      "size": 10833,
-      "sha256": "6f525c290997528574f4310668fa635c1ede445902d32e65657f5198c1d2a0c5"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/string_table_dialogs_nick_escape.xml",
-      "size": 40145,
-      "sha256": "7f5290a6b98c7012a6ee9a77d99cfdbcce891f114cb30428ec32966685ccfcac"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/string_table_dialogs_nick_factions.xml",
-      "size": 5779,
-      "sha256": "3257c3a39c158c850747f2f8c8ec91053347030561a5859a96fdf777e1fcd71b"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/string_table_dialogs_nick_garbage.xml",
-      "size": 877,
-      "sha256": "d14c6ada88d697631fc1feb9d04b2e2769ee0d1588d8056533c3918b862d7301"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/string_table_dialogs_nick_generic.xml",
-      "size": 18128,
-      "sha256": "b685ff95a883071b6ba2b08bc3f2a7d096b65adf91a5dee234e87133cf3bac05"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/string_table_dialogs_nick_military.xml",
-      "size": 1422,
-      "sha256": "f520e2708d2188a9626a4ab6ba1c760c7d399291d0c8c598b64c93de671fcd0e"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/string_table_dialogs_nick_north.xml",
-      "size": 10526,
-      "sha256": "7f6fec732fbad04a066ce87f50bad5350c529e0eca7e3ac67e4db07e084a6b8c"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/string_table_dialogs_nick_npcs.xml",
-      "size": 34257,
-      "sha256": "4f566139cfa4beb120f91b659801986518362565bf05db1277ba83656b9a76cf"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/string_table_dialogs_nick_other_locs.xml",
-      "size": 9301,
-      "sha256": "e79f32ecc66a0509577df04e6b1763b81843ccee5bc0197992dd40455b125182"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/string_table_dialogs_nick_radar.xml",
-      "size": 1951,
-      "sha256": "b7e1e48f50ec8ad0f3bc56fe6b57bb59711c80e7a67a2ee2f42a790a64ed349e"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/string_table_dialogs_nick_scientists.xml",
-      "size": 24508,
-      "sha256": "353a1be1341f96743544e1e5989a1154f3571bacc45cad6ff52332814ec0508b"
-    },
-    {
-      "path": "gamedata/config/text/de/dialogs/string_table_dialogs_nick_yantar.xml",
-      "size": 19813,
-      "sha256": "c293c2bece688eccef3a2203bd2ce28c109c353037af4df87aa3f14cec902ab7"
-    },
-    {
-      "path": "gamedata/config/text/de/encyclopedia/stable_stories.xml",
-      "size": 38952,
-      "sha256": "0b4f15a4255a1aae80ef18a3bbd71717f7954f10b0f96ccab47decb642da1065"
-    },
-    {
-      "path": "gamedata/config/text/de/encyclopedia/stable_storyline_info_agroprom.xml",
-      "size": 1552,
-      "sha256": "9b3ac6039cd24235f510312ef25861315575f7cdeb7ab7fa6c5fecb747b530ea"
-    },
-    {
-      "path": "gamedata/config/text/de/encyclopedia/stable_storyline_info_bar-rostok.xml",
-      "size": 503,
-      "sha256": "29f9531f918dac0ec734978c062bab7d39a34f91bbc6408b859ff71acdcb01d1"
-    },
-    {
-      "path": "gamedata/config/text/de/encyclopedia/stable_storyline_info_bar.xml",
-      "size": 2097,
-      "sha256": "9c0e63cbd7032c6e81813e424904934148c77ae175c89d8f88d8d63bae9141f8"
-    },
-    {
-      "path": "gamedata/config/text/de/encyclopedia/stable_storyline_info_deadcity.xml",
-      "size": 1494,
-      "sha256": "8109960a1b3ca3da7d18093a229be04b89eb964cd5d96181b17e8937c75c9564"
-    },
-    {
-      "path": "gamedata/config/text/de/encyclopedia/stable_storyline_info_escape.xml",
-      "size": 1006,
-      "sha256": "5d9827452478a4c13c8e97fdc87d92327be7203bfcc2b4ee167558e9defe577a"
-    },
-    {
-      "path": "gamedata/config/text/de/encyclopedia/stable_storyline_info_garbage.xml",
-      "size": 5485,
-      "sha256": "c2a1de0fdeabb8931e5b0717ac56d9e98c2a5ebf73ab625984cbed565668aa73"
-    },
-    {
-      "path": "gamedata/config/text/de/encyclopedia/stable_storyline_info_military.xml",
-      "size": 6401,
-      "sha256": "87fa29362f124d5133cc23e18f5125ca1d54631a77a2056bc9738a516dabe548"
-    },
-    {
-      "path": "gamedata/config/text/de/encyclopedia/stable_storyline_info_pripyat.xml",
-      "size": 919,
-      "sha256": "abab2407cebd931c7e3c9f6f444a0b669ef201d8946b54e270a9039abd605e5e"
-    },
-    {
-      "path": "gamedata/config/text/de/encyclopedia/stable_storyline_info_radar.xml",
-      "size": 2390,
-      "sha256": "ec8ad0e9c0735ec1de140e013106dbd872a0567c5907ed92a2248a3890ef5aca"
-    },
-    {
-      "path": "gamedata/config/text/de/encyclopedia/stable_storyline_info_sarcofag.xml",
-      "size": 1203,
-      "sha256": "5e27ab2c7878ebc9f1a27e002d5d195eb0ebbc848f152a146e0797c0e68f4e4b"
-    },
-    {
-      "path": "gamedata/config/text/de/encyclopedia/stable_storyline_info_yantar.xml",
-      "size": 6850,
-      "sha256": "b03b066e3e5a3659fc05e4136dfd406734b2a7f9c981f2ab70d364fd23e0aa83"
-    },
-    {
-      "path": "gamedata/config/text/de/encyclopedia/string_table_enc_equipment.xml",
-      "size": 6015,
-      "sha256": "1f84bf6046dabd2402f68284190469691b47d35543cb4a03cef80dd244cb0c6f"
-    },
-    {
-      "path": "gamedata/config/text/de/encyclopedia/string_table_enc_mutants.xml",
-      "size": 16089,
-      "sha256": "a5077400532842c8bf987912a39a9acdf226ccc41c614e5287185e0ab9f48290"
-    },
-    {
-      "path": "gamedata/config/text/de/encyclopedia/string_table_enc_social.xml",
-      "size": 6177,
-      "sha256": "c72423335dea4c0fb552f6a2815f0288b9952c2f7a182e66a61bf65039c5c5b8"
-    },
-    {
-      "path": "gamedata/config/text/de/encyclopedia/string_table_enc_vehicles.xml",
-      "size": 2597,
-      "sha256": "979d4041adea2c3cf9329d82f30a4a764ae085d4a61bb72dc13696af27eda28c"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/stable_bio_name.xml",
-      "size": 47029,
-      "sha256": "5a71ef7ef124a36d0b3dcf95c904dd00eaf7b163e4339f2d3eb79d3f7cc85345"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/stable_game_credits.xml",
-      "size": 2455,
-      "sha256": "d6dbb3241bb8fa94178e3e9b1133231e2b63f83b9c087ab21cc5f3232c33cf65"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/stable_generate_fnames.xml",
-      "size": 12033,
-      "sha256": "0cb2989121d846552b70cd17dc3918e2d2b089d655807b3c7b63d6a9124d7473"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/stable_generate_snames.xml",
-      "size": 112679,
-      "sha256": "a5ba79f1ffff925f01b59f9bfa1ee72fc821f1da383b9686baaea92e5b69c9ad"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/stable_statistic_caption.xml",
-      "size": 5613,
-      "sha256": "a412eb5651282d26565d918e95aabdb80417f7706def0142653539dc57b06b39"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/stable_task_manager.xml",
-      "size": 151,
-      "sha256": "1dcf0c44b5aa3967f49fab0753640ed119bca6138416a804dcaabcf5ed39049f"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/stable_treasure_manager.xml",
-      "size": 325,
-      "sha256": "c1698c792cf2e63c9475eec9ae2d6bf5110148d4471b229d0cc193d5de4eda53"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/string_table_gameplay_chars.xml",
-      "size": 24166,
-      "sha256": "4814a360cb00a5bd5111330be32dc2c8cdd9f53022d7b023c0483d161a93c840"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/string_table_gameplay_dialogs_nick.xml",
-      "size": 125632,
-      "sha256": "183495453974ba305aab99bbe34c3be12dc582423f77e7818ef0106a2702291f"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/string_table_gameplay_misc.xml",
-      "size": 6456,
-      "sha256": "4580c1c0a647dbab5e72709a46c4d429d40d6d8aab35e653cbbfb2450cb7b74a"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/string_table_gameplay_tasks_nick.xml",
-      "size": 62554,
-      "sha256": "f448587937ae2cbe01dd9ed99609add70d0a69cef94316786973ea38d1d0626a"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/string_table_includes.xml",
-      "size": 2265,
-      "sha256": "d74a6e52ff7ad6ff0fff609cca56b11e24a3c98d2f2d9a4bee68a282f4996cdc"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/string_table_ltx_items.xml",
-      "size": 4617,
-      "sha256": "852bc91754d7c1ef44849d061db953a6ac16ef1441a02d3a1ad4ae2ab92d700b"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/string_table_tasks_aes.xml",
-      "size": 82,
-      "sha256": "d28da80fa465934334bc2cd9dc7b2fbcbebfe8d807e6cd77f18293c5f867a1d3"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/string_table_tasks_agroprom.xml",
-      "size": 83,
-      "sha256": "49ed6ab7a4050e343bf87869b6de5a3f17f388e42154bcb8df776bbefee675e1"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/string_table_tasks_bar.xml",
-      "size": 231,
-      "sha256": "8213e7dd59a7c7f9337e935842bb98dfc2a39a56aab22a4ecc32280481a93e4c"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/string_table_tasks_darkvalley.xml",
-      "size": 113,
-      "sha256": "297f29d76850398cff46b599865cbfa287407f66d9793965fb462edb62d2ea7b"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/string_table_tasks_deadcity.xml",
-      "size": 81,
-      "sha256": "b2d8fdbc234068f82dd7b4524fa58fb1d3290ef58bf56f3caf8b9cd5da30e1e1"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/string_table_tasks_escape.xml",
-      "size": 193,
-      "sha256": "d9474d7bdfb9242685f18cfddf5e93a5298fc2d1a2fc23f59f8c0a5922451b7f"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/string_table_tasks_garbage.xml",
-      "size": 95,
-      "sha256": "cd6216a24f4af0da404ef6e8f3548bad309eec1b4e4ac5884a01dd873d31df9f"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/string_table_tasks_military.xml",
-      "size": 112,
-      "sha256": "5d1cbf58eed6b3e43bf0ce11fd560c7a3b43a58746556dd88ee71d0c5c4e7940"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/string_table_tasks_radar.xml",
-      "size": 94,
-      "sha256": "338c26e033356772db39fd20fd1d47b36ee3fcfb2e2b0d8df3a5007074676d67"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/string_table_tasks_sarcofag.xml",
-      "size": 73,
-      "sha256": "dbb5378b6631be6e2b11f5216922b744dd78068f78eaeea7cca75ea7dc8ec971"
-    },
-    {
-      "path": "gamedata/config/text/de/gameplay/string_table_tasks_yantar.xml",
-      "size": 89,
-      "sha256": "a1c4bbb2c97ccbe225d64a563af6a26b4e7dfc33a2e04597f84836e8c5240f67"
-    },
-    {
-      "path": "gamedata/config/text/de/lang.ltx",
-      "size": 22,
-      "sha256": "04a19714eda8645777c3925c8d9041f6ba1c50b995b859c43a23d229c1be9e59"
-    },
-    {
-      "path": "gamedata/config/text/de/scripts/string_table_level_tips.xml",
-      "size": 1946,
-      "sha256": "ad226cd494da25e66ed127bfbae6bab88106cd658bad79aa656ddad7ce31f1fb"
-    },
-    {
-      "path": "gamedata/config/text/de/scripts/string_table_scripts_a.xml",
-      "size": 33602,
-      "sha256": "e3bdc3b72531c1c31df905f62ae196268f6d4321ba13e321337273cfe6ffccc8"
-    },
-    {
-      "path": "gamedata/config/text/de/scripts/string_table_scripts_b.xml",
-      "size": 6774,
-      "sha256": "7e131f79f7a9b9614736e2393fc46b2a1ed6893515c21346a630201d0171b9ff"
-    },
-    {
-      "path": "gamedata/config/text/de/scripts/string_table_scripts_c.xml",
-      "size": 45897,
-      "sha256": "5a8ccbc212254ead9b1d51e921a98fddf4c40a3c6055a66b179a1c66118fc935"
-    },
-    {
-      "path": "gamedata/config/text/de/scripts/string_table_scripts_news_data.xml",
-      "size": 92780,
-      "sha256": "c3e37a26ddb6b78e562ead99fc75058c73ad48f1488d613653b46fa6bb04cf76"
-    },
-    {
-      "path": "gamedata/config/text/de/scripts/string_table_scripts_nick.xml",
-      "size": 131134,
-      "sha256": "23ea0fb22064d0e1da25e5e9da40a46deac90dc06929e4e306b343acefdda8d8"
-    },
-    {
-      "path": "gamedata/config/text/de/scripts/string_table_scripts_zone_master.xml",
-      "size": 41498,
-      "sha256": "ab768131d2e79d849d335de0974019f01267cee6a6f47d136516c94da2029de0"
-    },
-    {
-      "path": "gamedata/config/text/de/scripts/string_table_tips_agroprom.xml",
-      "size": 147,
-      "sha256": "8618433b0e57dfb969445c8bf1218d4de06874266094fbedb5701972af291e86"
-    },
-    {
-      "path": "gamedata/config/text/de/scripts/string_table_tips_bar-rostok.xml",
-      "size": 164,
-      "sha256": "2d577d27c912d7f874a90b0f57be75adef2799de4f898cb874b62f78c982d9a7"
-    },
-    {
-      "path": "gamedata/config/text/de/scripts/string_table_tips_darkvalley.xml",
-      "size": 106,
-      "sha256": "1736b3a0dd0894c1292c102ba27f89641878e54ee47d4ec81a227799e4c4c4be"
-    },
-    {
-      "path": "gamedata/config/text/de/scripts/string_table_tips_escape.xml",
-      "size": 117,
-      "sha256": "bd4ea552af08d5c4d5276409ece5e38363d1bc232656de0aae50b5c2ed5dfb2f"
-    },
-    {
-      "path": "gamedata/config/text/de/scripts/string_table_tips_garbage.xml",
-      "size": 204,
-      "sha256": "b00ffe2ee35ad7a91cf636414ef6eabca5b76bab5d4ed45c66b62fbd7f863acb"
-    },
-    {
-      "path": "gamedata/config/text/de/scripts/string_table_tips_military.xml",
-      "size": 177,
-      "sha256": "a1b3eb8d18abbefd90b12ffeafa701c6be01137440f96d3b54515218124dec42"
-    },
-    {
-      "path": "gamedata/config/text/de/scripts/string_table_tips_radar.xml",
-      "size": 223,
-      "sha256": "9dc353dd20205d6e2f6c2032a32ff83c5e517702eebfff61804e9eb7b0ea5fce"
-    },
-    {
-      "path": "gamedata/config/text/de/scripts/string_table_tips_yantar.xml",
-      "size": 247,
-      "sha256": "40e883d6af6fb0e3ed1a8970d8043c21751071fd86e9f133e55c61f35875ee55"
-    },
-    {
-      "path": "gamedata/config/text/de/scripts/string_table_tutorial.xml",
-      "size": 5595,
-      "sha256": "515dd8ddbb2d67e294f7ef6ba7807a6a9914df421c739f7b03d250bdb239b1dc"
-    },
-    {
-      "path": "gamedata/config/text/de/string_table_general.xml",
-      "size": 333741,
-      "sha256": "60a9b3e175847f1e0dd654e3223d6eb3065baa7731be56ba023f139fe7b79b33"
-    },
-    {
-      "path": "gamedata/config/text/de/subtitles/string_table_subtitles.xml",
-      "size": 2985308,
-      "sha256": "d8d9f4c4069725712d312f11461bef61fe924a39992b2550483007fb105fa561"
-    },
-    {
-      "path": "gamedata/config/text/de/ui/string_table_ui_olr.xml",
-      "size": 3454,
-      "sha256": "679606b245011d39e698e8262472ba0b19c2c0d55a54f2a6800330271a687d52"
-    },
-    {
-      "path": "gamedata/config/text/de/ui/ui_mp_teamdesc.xml",
-      "size": 159,
-      "sha256": "331a7f85f20d0ae519cf3eb672eaa40a8cd8c4b07e3c81f4e5f01e81edeb4bd3"
-    },
-    {
-      "path": "gamedata/config/text/de/ui/ui_st_inventory.xml",
-      "size": 4543,
-      "sha256": "76247e9549a4c1cbc81382bae9f4bd49a49cd182751edfbfd3f8986a34798e77"
-    },
-    {
-      "path": "gamedata/config/text/de/ui/ui_st_keybinding.xml",
-      "size": 5163,
-      "sha256": "505e73b25d7984e553d8918b3c976f7894c278b13538178b147dda9432e14c0e"
-    },
-    {
-      "path": "gamedata/config/text/de/ui/ui_st_mapdesc.xml",
-      "size": 267,
-      "sha256": "bcd0764977bcd0bee122b440f41fa4a679ab37de8c955a69ebbb5d253efb766b"
-    },
-    {
-      "path": "gamedata/config/text/de/ui/ui_st_mm.xml",
-      "size": 13728,
-      "sha256": "8bf408165cc17799a6a47c676c73c102540ad19afc37dcce84dddbf84fef51cc"
-    },
-    {
-      "path": "gamedata/config/text/de/ui/ui_st_mm_mp.xml",
-      "size": 382,
-      "sha256": "d54f1e3164c4432cb3d2573923c7039a0e1b2126ee3a6edae26ff2d8f1e56e57"
-    },
-    {
-      "path": "gamedata/config/text/de/ui/ui_st_mp.xml",
-      "size": 176,
-      "sha256": "81d0b817f8c8b5c59a25950cd0a9cb0f74932dd430e83c473dac25f896611574"
-    },
-    {
-      "path": "gamedata/config/text/de/ui/ui_st_other.xml",
-      "size": 5869,
-      "sha256": "9dd5f57fdc66cd0341dca7c0ea20020fd446c054bad96a30fc796793b450f065"
-    },
-    {
-      "path": "gamedata/config/text/de/ui/ui_st_pda.xml",
-      "size": 5039,
-      "sha256": "cac3c314a15b1effd915cb27eb1da526fa229f5e2f65980bcf7b4c886aaf089f"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/stable_dialog_manager.xml",
-      "size": 61211,
-      "sha256": "9974d419ffd020d82bbfef3cab10c3d57d58ca06b33c3b384e7eb88d556befff"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/stable_dialog_manager_uni.xml",
-      "size": 899,
-      "sha256": "7ff74542e756bdadd0d9ef52ce81f03726e2a3bd16d77852969c3c13e505b07b"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/stable_dialogs.xml",
-      "size": 1343,
-      "sha256": "c8a1b95747c6c82478b5df1cb7aa1cdc3cc151162662b0ec8eee4adce214619f"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/stable_dialogs_aes.xml",
-      "size": 6316,
-      "sha256": "5b5ecea4a9962f6797bc045735afe2cabbcea2f577abbeb1baecea0fd34bfb89"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/stable_dialogs_agroprom.xml",
-      "size": 4668,
-      "sha256": "5c3f500b9d6ad846a0bba7aa7a57033aa1eac1a971b4dd622421fae70ef3d1ce"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/stable_dialogs_bar.xml",
-      "size": 134024,
-      "sha256": "e960bb562c34533abf66f064aefe5bcec147d4586879d139ed8e74e4f4fda1ef"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/stable_dialogs_darkvalley.xml",
-      "size": 5113,
-      "sha256": "f3a950504e2bb89eb85b313a17eb532df5a0c97559cbac8340ecae263f9ad549"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/stable_dialogs_escape.xml",
-      "size": 86780,
-      "sha256": "67414ac54dd6673b332a7dee6bdabf58d032392c4db2da147739b93423b89b4d"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/stable_dialogs_garbage.xml",
-      "size": 939,
-      "sha256": "8c9326292d08d9f0b6d58ae5c4e0c061234188d48eb3aceeece4e4a392566c90"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/stable_dialogs_military.xml",
-      "size": 10871,
-      "sha256": "ae78fa771a9adc8f5a25ba1de9ed346d1128585fd1abf1189e526fff76188f07"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/stable_dialogs_yantar.xml",
-      "size": 24840,
-      "sha256": "aaa2d99e77c8bef44cb2bb41d8adc107c157c379cce065e8a0409e7b75035132"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/string_table_dialogs_nick_agroprom.xml",
-      "size": 6945,
-      "sha256": "25aa4038b0de3644054d38b17b22d47508dd0b836f9e4a3d87b1035c57f23891"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/string_table_dialogs_nick_bar.xml",
-      "size": 33891,
-      "sha256": "c9057ba5341fd412804038664d4e06a00e2424fe7d2604cc4bda3fdfe107d057"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/string_table_dialogs_nick_darkvalley.xml",
-      "size": 9883,
-      "sha256": "6900bb0af1c37ba89feb608b086ef13efc12ed71da6eccb65b599b769ff5a8e6"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/string_table_dialogs_nick_escape.xml",
-      "size": 37406,
-      "sha256": "68c241cd2ad498a18ebedef94084e7d0762d95813b3a67fabcbdf0260892890a"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/string_table_dialogs_nick_factions.xml",
-      "size": 5254,
-      "sha256": "61bd8b096877db8b8a1b7de2eba595e8275447d5a689f82ef4791e0a06d7914d"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/string_table_dialogs_nick_garbage.xml",
-      "size": 852,
-      "sha256": "09788b3f57bbaf3032006a5a93fd632c005b733b06ada184ce995e68c6688e74"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/string_table_dialogs_nick_generic.xml",
-      "size": 16659,
-      "sha256": "8f53a12c1b51434a0d1028f7e8815068ed8ff1d9963c131c3c97008b85652125"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/string_table_dialogs_nick_military.xml",
-      "size": 1350,
-      "sha256": "a6bfc572028536310882bca7cc7a44e99784b1f4c7988d03d41d751b9ef9b845"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/string_table_dialogs_nick_north.xml",
-      "size": 9482,
-      "sha256": "c105003ec44065c2c6d82380de1d451d16b25a13e3afc45c740fdcbeefa8ff02"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/string_table_dialogs_nick_npcs.xml",
-      "size": 31353,
-      "sha256": "6a100a5b89b0fa851efc075b8446761156653b5ede0715d8122d6549d10f7c5c"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/string_table_dialogs_nick_other_locs.xml",
-      "size": 8736,
-      "sha256": "3826138ae8a250740c77a7464da5b15444226834c802aec872cbcd9f0fd37ba4"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/string_table_dialogs_nick_radar.xml",
-      "size": 1867,
-      "sha256": "a8e05fc530a9b4238076e8aa852778b5a7edee15cc774f98568b25712341c453"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/string_table_dialogs_nick_scientists.xml",
-      "size": 22069,
-      "sha256": "10bb500d0c608d914a9d4e0bcd0e70f870061e550e165ab232284519b13854c1"
-    },
-    {
-      "path": "gamedata/config/text/en/dialogs/string_table_dialogs_nick_yantar.xml",
-      "size": 18085,
-      "sha256": "f9d4e508d98e122803b86bd799ddfb1e2a60b471dc8acf1069a292529475ca7c"
-    },
-    {
-      "path": "gamedata/config/text/en/encyclopedia/stable_stories.xml",
-      "size": 32336,
-      "sha256": "05de86d4159dc7eb1957b5bdeef7764580d3c94a139167cbb9a16cba659fcf32"
-    },
-    {
-      "path": "gamedata/config/text/en/encyclopedia/stable_storyline_info_agroprom.xml",
-      "size": 1344,
-      "sha256": "61a1732aee4839b5f3e79312cfd192f3ac83eb30c5053e05b997f2c56e3cf476"
-    },
-    {
-      "path": "gamedata/config/text/en/encyclopedia/stable_storyline_info_bar-rostok.xml",
-      "size": 482,
-      "sha256": "3de7eaf2b371a009e46c88cb05437f7e471dbf64b79275cc6ce2d55b5143bc7c"
-    },
-    {
-      "path": "gamedata/config/text/en/encyclopedia/stable_storyline_info_bar.xml",
-      "size": 1699,
-      "sha256": "b3ad45d4a9ff26fe197315d10d09f366488a660b6521a928f129fc0dda72783d"
-    },
-    {
-      "path": "gamedata/config/text/en/encyclopedia/stable_storyline_info_deadcity.xml",
-      "size": 1228,
-      "sha256": "250567220e04ba57fdfbf607622afb487dbb637b63b8e47e72c487df8c337b57"
-    },
-    {
-      "path": "gamedata/config/text/en/encyclopedia/stable_storyline_info_escape.xml",
-      "size": 864,
-      "sha256": "7cba777bc750b9ed308a9f119764210d1214a4d93edccdebbd6054d3e83a7c31"
-    },
-    {
-      "path": "gamedata/config/text/en/encyclopedia/stable_storyline_info_garbage.xml",
-      "size": 4423,
-      "sha256": "274ec9299dd46f8aa8480e3713bac3668b300c99227d43f3c20591f758091e49"
-    },
-    {
-      "path": "gamedata/config/text/en/encyclopedia/stable_storyline_info_military.xml",
-      "size": 5063,
-      "sha256": "a653609e218b8870230414724543ed1b5e6b3b89a9865c8520a9be022b00b439"
-    },
-    {
-      "path": "gamedata/config/text/en/encyclopedia/stable_storyline_info_pripyat.xml",
-      "size": 762,
-      "sha256": "f108da421a4606655d09572a38892718005cc0412ccf0909e5cd468d5a7bb78f"
-    },
-    {
-      "path": "gamedata/config/text/en/encyclopedia/stable_storyline_info_radar.xml",
-      "size": 1997,
-      "sha256": "3913c6750c2d4d85cfdb4054396835edbd0d6a4c2285abfda07dc303312f303d"
-    },
-    {
-      "path": "gamedata/config/text/en/encyclopedia/stable_storyline_info_sarcofag.xml",
-      "size": 1010,
-      "sha256": "5aca77350e5e4cdbd0a9de5e1b5661d9d85a82d102797a827c47007085805485"
-    },
-    {
-      "path": "gamedata/config/text/en/encyclopedia/stable_storyline_info_yantar.xml",
-      "size": 5449,
-      "sha256": "32800c3a6d8714f1e20c362e02269a47f8ee84540bc419d35faae603db4bea79"
-    },
-    {
-      "path": "gamedata/config/text/en/encyclopedia/string_table_enc_equipment.xml",
-      "size": 3523,
-      "sha256": "6ae7874e24bdf492c9a7457c54eaa33b6b228a60f0159e3ffb4f65aec3414295"
-    },
-    {
-      "path": "gamedata/config/text/en/encyclopedia/string_table_enc_mutants.xml",
-      "size": 14258,
-      "sha256": "eb3bbbd8ad84f9d555678846c10f08f5539c6c850b7eb60b794d82f2ab6adbe3"
-    },
-    {
-      "path": "gamedata/config/text/en/encyclopedia/string_table_enc_social.xml",
-      "size": 5425,
-      "sha256": "2fe304469e2d0c74021017342896f435109297e1267d92db8a20545caf56851a"
-    },
-    {
-      "path": "gamedata/config/text/en/encyclopedia/string_table_enc_vehicles.xml",
-      "size": 2338,
-      "sha256": "1289d46ffe8370617ba66df013717920848fa4ab6026bd11840c557f6426f450"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/stable_bio_name.xml",
-      "size": 45404,
-      "sha256": "260a07534b667579d0c9428ed11488630c10aa6d1e20dc058b65d07a1847fe76"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/stable_game_credits.xml",
-      "size": 2304,
-      "sha256": "69d032dc23c03e5f173dac61e86163795c5b53bc1ca387bc2eef0e6d5138dbdc"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/stable_generate_fnames.xml",
-      "size": 12005,
-      "sha256": "a71be43379742300f0dc6e3c55931ecbccd1a3012da0783a881e475cd3e30374"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/stable_generate_snames.xml",
-      "size": 111624,
-      "sha256": "4cb5d56570b4e06c459803a6dfbe3cc8851ff480bbf8266f599f9bee6ca0b6f9"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/stable_statistic_caption.xml",
-      "size": 5426,
-      "sha256": "790f00cbd6b1093c244333f97124d59fa2e0af60d40dee912f628536d50e1370"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/stable_task_manager.xml",
-      "size": 154,
-      "sha256": "6e71a24110ec80eb917efb48b30d8f4767d7661169d4a742f3548cee16b04e34"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/stable_treasure_manager.xml",
-      "size": 312,
-      "sha256": "4fb962d8695320cd01230ff2649471800efe5c07b341529ed0dab3facc91927c"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/string_table_gameplay_chars.xml",
-      "size": 22745,
-      "sha256": "85f4228461f0a7758b41f4b0f3c9332934fa47070d20672c9d8dcc7e74947a3d"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/string_table_gameplay_dialogs_nick.xml",
-      "size": 116967,
-      "sha256": "a0ee376301e36b81140806e103b5f72c663d9900503df242dede6266fdc9b25c"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/string_table_gameplay_misc.xml",
-      "size": 6090,
-      "sha256": "151abd15365e52fbb9b4c5699635332bec809cf9f66af5183e588c4a90ab8ccc"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/string_table_gameplay_tasks_nick.xml",
-      "size": 58777,
-      "sha256": "d0160299b96818cf5aee8b08d59dd25452c04bf1cdaf0e6a212d78326fad32de"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/string_table_includes.xml",
-      "size": 2247,
-      "sha256": "f1be68f874c9b593c467267f50936499f11ad6d1ad39cab94d55e2ad70cbfa96"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/string_table_ltx_items.xml",
-      "size": 4595,
-      "sha256": "7f7bb1fb34ac9685e2d80b6968c2cb24bdf3e16af7c16bb3653419b5b79e26a5"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/string_table_tasks_aes.xml",
-      "size": 81,
-      "sha256": "d856d2934357cd67af5bf237aa31eb1438ce92d2895f53292ea49560141d79db"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/string_table_tasks_agroprom.xml",
-      "size": 81,
-      "sha256": "14e8520a56ca5960bf5124034c379e978e6c9ff25c2c5a9c9a01b6eb0b161b2a"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/string_table_tasks_bar.xml",
-      "size": 210,
-      "sha256": "c84ebee893fab56c075e027e15b991cf9b009b650c05261bf081319fcfc6e4ea"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/string_table_tasks_darkvalley.xml",
-      "size": 110,
-      "sha256": "18242a01a16a8f461b486bb23df679eb108d10ae54f0a3d82a4a578e148c63b0"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/string_table_tasks_deadcity.xml",
-      "size": 78,
-      "sha256": "83e11eb11855062d4c6742d439a661ee3914566be84e00e32fabd214b7a76c6e"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/string_table_tasks_escape.xml",
-      "size": 191,
-      "sha256": "701f94063689092e5d499523a61b59c43082b298f01bbdddd2b78a0bb1ea84e8"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/string_table_tasks_garbage.xml",
-      "size": 97,
-      "sha256": "9059b47724cac8a477d66c458e3f526b3d12d6c63285456f47b5c83ccb02dab3"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/string_table_tasks_military.xml",
-      "size": 103,
-      "sha256": "0519df6a89e5c888e998574322e2dec8f57f407a1b24ca478f4aa3e21174df67"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/string_table_tasks_radar.xml",
-      "size": 94,
-      "sha256": "769d9590c19ecfa8f6c6f3fe73705b6530ede48438e354fb0d219524caf8be65"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/string_table_tasks_sarcofag.xml",
-      "size": 70,
-      "sha256": "60d9536b732ea4d071a74d7730dee66297d26d795190909726d888d90a7c1d82"
-    },
-    {
-      "path": "gamedata/config/text/en/gameplay/string_table_tasks_yantar.xml",
-      "size": 89,
-      "sha256": "dcac455e3cd2e01ba3389d269fd1eaa7c2009e9b8376e0dab76bcd17bcc5d21c"
-    },
-    {
-      "path": "gamedata/config/text/en/lang.ltx",
-      "size": 22,
-      "sha256": "04a19714eda8645777c3925c8d9041f6ba1c50b995b859c43a23d229c1be9e59"
-    },
-    {
-      "path": "gamedata/config/text/en/scripts/string_table_level_tips.xml",
-      "size": 1845,
-      "sha256": "1faef2826620da9019deb5a445e0cb034e3a7a747b4b09e7461fe5f5af3b8467"
-    },
-    {
-      "path": "gamedata/config/text/en/scripts/string_table_scripts_a.xml",
-      "size": 32139,
-      "sha256": "e1875c8b39593f09cc18fa7908cff236a00e298d2dabb2afc343dbdf6a063a28"
-    },
-    {
-      "path": "gamedata/config/text/en/scripts/string_table_scripts_b.xml",
-      "size": 6379,
-      "sha256": "53851bc1a1cc3bbb9d71f514363858ea560ec4d361487e6a1c14ee548ea67cd3"
-    },
-    {
-      "path": "gamedata/config/text/en/scripts/string_table_scripts_c.xml",
-      "size": 42701,
-      "sha256": "868b4eb63c690179263a004974f52fa103c8b9f8073d9c5fc22265832e23e1dd"
-    },
-    {
-      "path": "gamedata/config/text/en/scripts/string_table_scripts_news_data.xml",
-      "size": 88053,
-      "sha256": "44ef2f5e0733b3334697f23675d5a900b0212453de0826417128b778c2451cdf"
-    },
-    {
-      "path": "gamedata/config/text/en/scripts/string_table_scripts_nick.xml",
-      "size": 119343,
-      "sha256": "b13f4da452f97d6864481f7e560bdd83f7acb50756832910f38802b8185a606e"
-    },
-    {
-      "path": "gamedata/config/text/en/scripts/string_table_scripts_zone_master.xml",
-      "size": 40809,
-      "sha256": "1919811e4a17ae13744a035eb0d3455ef454916b2396591e287019a9a2bcbcf5"
-    },
-    {
-      "path": "gamedata/config/text/en/scripts/string_table_tips_agroprom.xml",
-      "size": 144,
-      "sha256": "d2de1d95c4333a27e57e4245e57b1e15b8c33896646cab92c7a005a45364e2f6"
-    },
-    {
-      "path": "gamedata/config/text/en/scripts/string_table_tips_bar-rostok.xml",
-      "size": 152,
-      "sha256": "ae54bb61de82672967169dbc263dad80b30efe72662957f15fcb782b033b8bca"
-    },
-    {
-      "path": "gamedata/config/text/en/scripts/string_table_tips_darkvalley.xml",
-      "size": 94,
-      "sha256": "3dbc2fd006e69de0977d351fa25126a914e4d957161e6704f8cba81e77c580cd"
-    },
-    {
-      "path": "gamedata/config/text/en/scripts/string_table_tips_escape.xml",
-      "size": 101,
-      "sha256": "239211aa2f480a3fa821584f491908ff7fa99e8e324f46f92638a9f93f71a68e"
-    },
-    {
-      "path": "gamedata/config/text/en/scripts/string_table_tips_garbage.xml",
-      "size": 177,
-      "sha256": "65a9a6dbe56fd92d026caa9b5897a9409a5f6d644c69f7e3c5453950e3284b95"
-    },
-    {
-      "path": "gamedata/config/text/en/scripts/string_table_tips_military.xml",
-      "size": 169,
-      "sha256": "ca9c421ea0b21a1e2075ffb458543733fa0a1d8ae1855fe77ab13ab860e4262e"
-    },
-    {
-      "path": "gamedata/config/text/en/scripts/string_table_tips_radar.xml",
-      "size": 212,
-      "sha256": "172d2e88cfedb03b627ebafc588c253febb9789687517053997d4739686b1d05"
-    },
-    {
-      "path": "gamedata/config/text/en/scripts/string_table_tips_yantar.xml",
-      "size": 244,
-      "sha256": "2bc5044eaae28f817e8b56053c4700623a26bcf5636410d8ccc9c8cf7b14653d"
-    },
-    {
-      "path": "gamedata/config/text/en/scripts/string_table_tutorial.xml",
-      "size": 4873,
-      "sha256": "27fa4ad25e9f822582b49f5518b9ea5fa0444e1cec73ef71e505a3dade978588"
-    },
-    {
-      "path": "gamedata/config/text/en/string_table_general.xml",
-      "size": 302497,
-      "sha256": "4bbd176894361456e9b5f2e583839a0442658a485fb3a050efaf4fc95963cd75"
-    },
-    {
-      "path": "gamedata/config/text/en/subtitles/string_table_subtitles.xml",
-      "size": 15647,
-      "sha256": "2f0cdc4c368acc8b44be64dd1a13638561d53a418b13a8d3717eab201a03f162"
-    },
-    {
-      "path": "gamedata/config/text/en/ui/string_table_ui_olr.xml",
-      "size": 3409,
-      "sha256": "dda58f8a6807a6c33dc43aa76183834c63808e2ae2e9cf2c1484eddd2115eb06"
-    },
-    {
-      "path": "gamedata/config/text/en/ui/ui_mp_teamdesc.xml",
-      "size": 164,
-      "sha256": "7d0437c5ec38db9503856ac62c57ca956c21405f5569f71b53c429625972ce99"
-    },
-    {
-      "path": "gamedata/config/text/en/ui/ui_st_inventory.xml",
-      "size": 4347,
-      "sha256": "d555f724db78b78f889bdea57271e6b0c23803692f3673ab05142e34d955181f"
-    },
-    {
-      "path": "gamedata/config/text/en/ui/ui_st_keybinding.xml",
-      "size": 5021,
-      "sha256": "fa3805152f11ae9850b5705865c239a81eb0160e9f89bae89752c527fd3d3e2f"
-    },
-    {
-      "path": "gamedata/config/text/en/ui/ui_st_mapdesc.xml",
-      "size": 247,
-      "sha256": "a2334e8fe07b171254e887999206f2b01b8ae934e47f8e84628a671b33b6de6a"
-    },
-    {
-      "path": "gamedata/config/text/en/ui/ui_st_mm.xml",
-      "size": 15919,
-      "sha256": "6775cfa7efd1c59c7164734eccbf1da228a5a3b6f7af00801d155821707e53bc"
-    },
-    {
-      "path": "gamedata/config/text/en/ui/ui_st_mm_mp.xml",
-      "size": 390,
-      "sha256": "3f5fd63e0038f16e793220e21709fb2252740cbfd84598937171ed54c86988a4"
-    },
-    {
-      "path": "gamedata/config/text/en/ui/ui_st_mp.xml",
-      "size": 183,
-      "sha256": "bffc547e64faf4914921c2bb14dcdd8a9ffa082b68cc3880a39c3de01ceadcea"
-    },
-    {
-      "path": "gamedata/config/text/en/ui/ui_st_other.xml",
-      "size": 5449,
-      "sha256": "596588644a1e13c391cce119638ea86e719b97c3d9aca84ae0218a5149c813ab"
-    },
-    {
-      "path": "gamedata/config/text/en/ui/ui_st_pda.xml",
-      "size": 4834,
-      "sha256": "4f17b222d36f3055b578e3313222fcb46e8adb71db203deb31271999f6cb64dc"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/stable_dialog_manager.xml",
-      "size": 71855,
-      "sha256": "80560edbe18d3f345c3ce99f61971d43280032275955ab5d3a85aaf0e3ba1c7a"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/stable_dialog_manager_uni.xml",
-      "size": 937,
-      "sha256": "005265642df999d5490aa56fc7a41d28ad76cd43f65bd35a8694e589c9025541"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/stable_dialogs.xml",
-      "size": 1430,
-      "sha256": "b7c80fd0fa8f988908cbb0344485b39dc3bf28cbfa508ae85b84c77a8bccc67a"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/stable_dialogs_aes.xml",
-      "size": 7922,
-      "sha256": "883086aab6210c64e5af5c284d69c12a63d8bc7b645ae18753811ae2c95bcacf"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/stable_dialogs_agroprom.xml",
-      "size": 5382,
-      "sha256": "0a791fe7ea0853ae072a1cfbd801185d358596b5b5d067f0e1f395fc8ee01ca3"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/stable_dialogs_bar.xml",
-      "size": 152094,
-      "sha256": "9b97eae7921c9394752e45ba9f2f2e2acbb0a3b36dda0e0414dfa8732e9ba41a"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/stable_dialogs_darkvalley.xml",
-      "size": 5824,
-      "sha256": "71b830645ca721051833ffb86c59a90fcb58a2f975566a8811e4ee14a923afb0"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/stable_dialogs_escape.xml",
-      "size": 101905,
-      "sha256": "c5b44f714ec5540d37a0ca076e576d8141cae293eb4ff489d98fbb3ddb48a155"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/stable_dialogs_garbage.xml",
-      "size": 1023,
-      "sha256": "8fe1a356f4e2ca7f6df25fcda49e5f5c2b4708f2db7a0d423c2b7f0cf6080820"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/stable_dialogs_military.xml",
-      "size": 12421,
-      "sha256": "15f533ac96c954408886eb5087397b9a02a7921d7d46fbc3af2db1864ba3f9cb"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/stable_dialogs_yantar.xml",
-      "size": 28784,
-      "sha256": "7e7e0601c38c367976404c6863104b996cacadcb5d5fe606a22e3c92d906387e"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/string_table_dialogs_nick_agroprom.xml",
-      "size": 7600,
-      "sha256": "118dcebb164edc32794ec123962d663f5342d8d6c2a25361e14648291bdd0a1f"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/string_table_dialogs_nick_bar.xml",
-      "size": 35656,
-      "sha256": "39f53ed584ded9d48388bffe6b45f9604a3a10b38816195fc21b7027dd90df34"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/string_table_dialogs_nick_darkvalley.xml",
-      "size": 10607,
-      "sha256": "9fb6650d9b238d0843ca7c929be0fe21dc23895e26f824ce4481f6afe0d88f58"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/string_table_dialogs_nick_escape.xml",
-      "size": 39968,
-      "sha256": "974df96302bc035264c729f5b1276a42c7fe7e645ec344078b7e8ad626014ffb"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/string_table_dialogs_nick_factions.xml",
-      "size": 5571,
-      "sha256": "c0d9e6b86880e4ea003e32c8a1c3bf58905a50b1944aefbcefe5f63c9a10bd33"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/string_table_dialogs_nick_garbage.xml",
-      "size": 858,
-      "sha256": "08770d625d145852d3fd980142fdaa43c0a6777839fa14b27ddfa69c65201ef7"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/string_table_dialogs_nick_generic.xml",
-      "size": 17663,
-      "sha256": "5890375014a399734a1a9609904474a0e6692df56610056d01a77e437a421d3b"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/string_table_dialogs_nick_military.xml",
-      "size": 1377,
-      "sha256": "077802000c3bee44f6bd975683e477c73ae073aaacb843442dd067af54321665"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/string_table_dialogs_nick_north.xml",
-      "size": 10460,
-      "sha256": "c0605b17deb8e4867360b4fd5c6134111c2e2664da3d0134efac3a9405bd782f"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/string_table_dialogs_nick_npcs.xml",
-      "size": 33451,
-      "sha256": "e219444574bd01add17c3be792b0f38f019b4931e462e3161d258b99335625b4"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/string_table_dialogs_nick_other_locs.xml",
-      "size": 9232,
-      "sha256": "df1151d59ae553ab414fd085b7c0f8cbc74a4d09a758741f04a8efe9298d7436"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/string_table_dialogs_nick_radar.xml",
-      "size": 1977,
-      "sha256": "24d88fe1f685ac53c7cb02af94f00a3e327f9bf813dfb0f52c97bdd4248399ff"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/string_table_dialogs_nick_scientists.xml",
-      "size": 23703,
-      "sha256": "3d5853a16e78b815a47fa4ba401e76d451a361f50c73d1195ab2909e40e01661"
-    },
-    {
-      "path": "gamedata/config/text/fr/dialogs/string_table_dialogs_nick_yantar.xml",
-      "size": 19548,
-      "sha256": "5a27d2f3e2241b1db74bd20ed88c7e5caba449d5b114433d8eb9c691a5b42273"
-    },
-    {
-      "path": "gamedata/config/text/fr/encyclopedia/stable_stories.xml",
-      "size": 33875,
-      "sha256": "b265bfd6e384e8271cfad4f510e6c8ee49d3e632c35a2d633bb0a9aff24c728c"
-    },
-    {
-      "path": "gamedata/config/text/fr/encyclopedia/stable_storyline_info_agroprom.xml",
-      "size": 1662,
-      "sha256": "59e29fcd1464b90484dfa4797eaf81c4eeb4a17928b0bb35509505a30b854697"
-    },
-    {
-      "path": "gamedata/config/text/fr/encyclopedia/stable_storyline_info_bar-rostok.xml",
-      "size": 512,
-      "sha256": "da9bc2fd07215db29eeb57c6e6fd1dd551f3104cc42cb3eba6a343461a3b6d09"
-    },
-    {
-      "path": "gamedata/config/text/fr/encyclopedia/stable_storyline_info_bar.xml",
-      "size": 2070,
-      "sha256": "2c7a6f1702c2603f51ba0958446501138f6e4f6436ea74196d46ccdc66b983a8"
-    },
-    {
-      "path": "gamedata/config/text/fr/encyclopedia/stable_storyline_info_deadcity.xml",
-      "size": 1448,
-      "sha256": "bef8f70a8be5158e020ce61302d9b1deefa4f91e8f8bfe2ad0f5ca20eb6933cb"
-    },
-    {
-      "path": "gamedata/config/text/fr/encyclopedia/stable_storyline_info_escape.xml",
-      "size": 974,
-      "sha256": "e6c651240d20b8702cb591647c68bb8d22cbb2e3b1f911f71371a5d56e194b62"
-    },
-    {
-      "path": "gamedata/config/text/fr/encyclopedia/stable_storyline_info_garbage.xml",
-      "size": 5285,
-      "sha256": "615a7c28e3a01478afea2f39c1c96fb44d8a965d91186f709f8d6f7da2d91227"
-    },
-    {
-      "path": "gamedata/config/text/fr/encyclopedia/stable_storyline_info_military.xml",
-      "size": 6196,
-      "sha256": "2d67c41a519c231295c4db355b09444731b0258b338de516f87406df5afa788d"
-    },
-    {
-      "path": "gamedata/config/text/fr/encyclopedia/stable_storyline_info_pripyat.xml",
-      "size": 924,
-      "sha256": "2c46b2b634e49e0edc2d9969942b414c37d37ff1e6725363f395efecbbc818ec"
-    },
-    {
-      "path": "gamedata/config/text/fr/encyclopedia/stable_storyline_info_radar.xml",
-      "size": 2295,
-      "sha256": "ac19427fa04e42d4b8dd2973d6b81e0e60f7f0b8baa9186f442130efd98536a4"
-    },
-    {
-      "path": "gamedata/config/text/fr/encyclopedia/stable_storyline_info_sarcofag.xml",
-      "size": 1206,
-      "sha256": "8ad19b730c076880934d93409ce12954a1179d7cb3deae450e4c0291d75e383d"
-    },
-    {
-      "path": "gamedata/config/text/fr/encyclopedia/stable_storyline_info_yantar.xml",
-      "size": 6826,
-      "sha256": "a64d4c41303079cdcffbab1a6ed15ed8b2e502aa5a291fa33a342fe867d2a16d"
-    },
-    {
-      "path": "gamedata/config/text/fr/encyclopedia/string_table_enc_equipment.xml",
-      "size": 6137,
-      "sha256": "71202624f7d7cf682432723fbbc68f0414ec4c13686bc849a7e6c5567d514687"
-    },
-    {
-      "path": "gamedata/config/text/fr/encyclopedia/string_table_enc_mutants.xml",
-      "size": 16098,
-      "sha256": "e54c8cede137818a5d2eea6420cb5716eb56a1a83a224e82801bd81506c6b681"
-    },
-    {
-      "path": "gamedata/config/text/fr/encyclopedia/string_table_enc_social.xml",
-      "size": 6218,
-      "sha256": "1d96a3bdf337e8356885672b94135eb987370efae87bc1ac83ae6d9836bd9218"
-    },
-    {
-      "path": "gamedata/config/text/fr/encyclopedia/string_table_enc_vehicles.xml",
-      "size": 2648,
-      "sha256": "fdadf17b5afe5d3a0297a9c17780991c44cee9ec06a665f3472d029b4226a95c"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/stable_bio_name.xml",
-      "size": 49561,
-      "sha256": "a97f269c5f63f0e9e466e9e33bd28e703b44b808b1d1ab089e203ebfcab83d49"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/stable_game_credits.xml",
-      "size": 2486,
-      "sha256": "df6d0acc6146ca5592ebf9f8e1b9b96ccec59e2d58041667742b622be6f534ae"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/stable_generate_fnames.xml",
-      "size": 12026,
-      "sha256": "4d83e63032f55aca5ed5ea55633963b12bdbd1c5f95af1d5b3ac0418b4aebf5f"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/stable_generate_snames.xml",
-      "size": 112126,
-      "sha256": "bc703dce60d1b47a35112de8b28aca90c4a81fcb5507b2527320aba300bc7525"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/stable_statistic_caption.xml",
-      "size": 5564,
-      "sha256": "5895c4aa7aea6da37866f92939169fc5ce12868a8b9fe86c0174ab56c5b53bad"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/stable_task_manager.xml",
-      "size": 147,
-      "sha256": "62c582612da72bc3884ec932decd8822b6ee295e82e2d3a52216fc167c0d76b6"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/stable_treasure_manager.xml",
-      "size": 312,
-      "sha256": "f71c95e506276d76045e17bb27cc81c272b11bf54cdbc8d61d9e829db34a425f"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/string_table_gameplay_chars.xml",
-      "size": 23914,
-      "sha256": "a80635849c83b86070bdb1263de496110326902b298d93584ea7fe955a6d6557"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/string_table_gameplay_dialogs_nick.xml",
-      "size": 124330,
-      "sha256": "fe73332b58120940cd1d95a6bf924feb7a94c6d3614e0b99be9552cf52cc9be0"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/string_table_gameplay_misc.xml",
-      "size": 6468,
-      "sha256": "5b29a53d609e199378e15a5febc086d58747c166170cca2c81a474fa4434c168"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/string_table_gameplay_tasks_nick.xml",
-      "size": 61958,
-      "sha256": "a5d777243a7104208f894dc14dde01e07f80776945ad0b76a6b6f5dcaafd7da1"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/string_table_includes.xml",
-      "size": 2265,
-      "sha256": "3bf9f131f61c7e475980d7f9ed6e4f2b50ab20935a60778fd8270f320620f6d4"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/string_table_ltx_items.xml",
-      "size": 4629,
-      "sha256": "ce30543b2b7c5173e70eef558b99fb62205915b3095128ce43d1bf24170005db"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/string_table_tasks_aes.xml",
-      "size": 83,
-      "sha256": "2dd55c9959c77def4446c3f20c8cf151ce29a236ee53afdda6106322a7c58f4c"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/string_table_tasks_agroprom.xml",
-      "size": 84,
-      "sha256": "0f04997d6c4fc758a3819bb016c99ebdb543048e1a2b9691d56fb92e6e7652fd"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/string_table_tasks_bar.xml",
-      "size": 203,
-      "sha256": "8ebe2a4b60509fbbd3de12b02218c5efc56fccd2ac21ae058fb8e38c59ed139d"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/string_table_tasks_darkvalley.xml",
-      "size": 121,
-      "sha256": "add70fe0d695af9f2cc33b9384e1ad91534267e62de5735e83b661e361852e5a"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/string_table_tasks_deadcity.xml",
-      "size": 80,
-      "sha256": "4d9ae01312e5858abe1a703f729181ceaf9e76c7c3f86cf19d38bb41c92a97bb"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/string_table_tasks_escape.xml",
-      "size": 192,
-      "sha256": "aa9ca2e7cee09f4c5415a362b2d5e550aff0a3193a9de68b614aa5f89cffa9a6"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/string_table_tasks_garbage.xml",
-      "size": 99,
-      "sha256": "8894446c205019347c0893879f09be7d0d44242d5e13cae93c5251a58ff24bb2"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/string_table_tasks_military.xml",
-      "size": 111,
-      "sha256": "c9b70af891a74a54abddae18493686376b45af3a58acc31b9007f9990d5cca91"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/string_table_tasks_radar.xml",
-      "size": 98,
-      "sha256": "03ac833677d5fe2687d447ae07968dca4226feeb6ec7123df01769d8f6f0f994"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/string_table_tasks_sarcofag.xml",
-      "size": 75,
-      "sha256": "7e0f437d7d4aa6a596de3e5cf7e89bc9a0486467f1f19c2046beba202f696632"
-    },
-    {
-      "path": "gamedata/config/text/fr/gameplay/string_table_tasks_yantar.xml",
-      "size": 94,
-      "sha256": "63fab08b691aa2a180f0b1c26f9fea35ef881e2a1aab7953535df7379581dda9"
-    },
-    {
-      "path": "gamedata/config/text/fr/lang.ltx",
-      "size": 22,
-      "sha256": "04a19714eda8645777c3925c8d9041f6ba1c50b995b859c43a23d229c1be9e59"
-    },
-    {
-      "path": "gamedata/config/text/fr/scripts/string_table_level_tips.xml",
-      "size": 2002,
-      "sha256": "aefc2a0ef9e7f3a89cfb3ee2e043836cf9c9fe5be6bfe8ed6a1ce5f2e440b5f6"
-    },
-    {
-      "path": "gamedata/config/text/fr/scripts/string_table_scripts_a.xml",
-      "size": 33973,
-      "sha256": "76ec58775b5edcdbb4a9672f15662228c2017b5ece9947bbffdc6003745dd6bc"
-    },
-    {
-      "path": "gamedata/config/text/fr/scripts/string_table_scripts_b.xml",
-      "size": 6897,
-      "sha256": "bb87dfd0afa111605b3f9acdec529206f6fbb7dbad2d1c6451bbeafeafaf84bd"
-    },
-    {
-      "path": "gamedata/config/text/fr/scripts/string_table_scripts_c.xml",
-      "size": 45816,
-      "sha256": "98e934633a45c7e8f37b07bc675ee402b12ca9616730c3bc8197a81511eb25f5"
-    },
-    {
-      "path": "gamedata/config/text/fr/scripts/string_table_scripts_news_data.xml",
-      "size": 91996,
-      "sha256": "b408210b65a2f6bb8df9216470794e11a3639161fc9f226948a583291e68dad5"
-    },
-    {
-      "path": "gamedata/config/text/fr/scripts/string_table_scripts_nick.xml",
-      "size": 128513,
-      "sha256": "97f36cc8c6a6a0ba39f807656928a96e2f8e7a991777c7ef7011b9c479f4dd56"
-    },
-    {
-      "path": "gamedata/config/text/fr/scripts/string_table_scripts_zone_master.xml",
-      "size": 42065,
-      "sha256": "312d0c123c7c56bd986d799a55a480b9c55579567660215f1f4877bb46cf70fe"
-    },
-    {
-      "path": "gamedata/config/text/fr/scripts/string_table_tips_agroprom.xml",
-      "size": 157,
-      "sha256": "650c3d1922929d4c437d2b5972c9123d678222993ddebc55bd60813d920f87dd"
-    },
-    {
-      "path": "gamedata/config/text/fr/scripts/string_table_tips_bar-rostok.xml",
-      "size": 153,
-      "sha256": "277f924ee621f9956463f72f3dc6e52adadc138003d3ea6e3f22ed3e986961d8"
-    },
-    {
-      "path": "gamedata/config/text/fr/scripts/string_table_tips_darkvalley.xml",
-      "size": 101,
-      "sha256": "6435744cb1d2b6f3cdd26e59520f5432a2b282ba707be4c4525962d668890aee"
-    },
-    {
-      "path": "gamedata/config/text/fr/scripts/string_table_tips_escape.xml",
-      "size": 123,
-      "sha256": "ff58c4fb0aaf36ad39c4795f62ca6b8d4b5a0e0c68dfef98f45961fecf33def3"
-    },
-    {
-      "path": "gamedata/config/text/fr/scripts/string_table_tips_garbage.xml",
-      "size": 198,
-      "sha256": "8806ec6a435ae909094198a91c2215a2db7fa0864bead9418aac30dc2a594fae"
-    },
-    {
-      "path": "gamedata/config/text/fr/scripts/string_table_tips_military.xml",
-      "size": 180,
-      "sha256": "f65d621dbfe26b002e8c8d379ac8e3a616da6d463e03ea3b4b9c9d5e0e625f50"
-    },
-    {
-      "path": "gamedata/config/text/fr/scripts/string_table_tips_radar.xml",
-      "size": 249,
-      "sha256": "ae85f7de091e01b32b6f570ca163c497210a2569feb9e8813ecd1ee03da9cd81"
-    },
-    {
-      "path": "gamedata/config/text/fr/scripts/string_table_tips_yantar.xml",
-      "size": 271,
-      "sha256": "61fb8a39574c072caff0dba385e8ba68c0301834e7fe43060dfeea2ee986c79c"
-    },
-    {
-      "path": "gamedata/config/text/fr/scripts/string_table_tutorial.xml",
-      "size": 5925,
-      "sha256": "84c215b663bf5fc7292122ffa2e58918fe7d73226847dd75fa06641b290945ff"
-    },
-    {
-      "path": "gamedata/config/text/fr/string_table_general.xml",
-      "size": 331640,
-      "sha256": "412c5ec00065a0da4ed23600f677e2f05b39b5d3bca86f920780fb7c5eaeb775"
-    },
-    {
-      "path": "gamedata/config/text/fr/subtitles/string_table_subtitles.xml",
-      "size": 2987529,
-      "sha256": "dc30ace71a4cc1b78d7d7925461ae0a6069a2a840db5019a166090487c190b83"
-    },
-    {
-      "path": "gamedata/config/text/fr/ui/string_table_ui_olr.xml",
-      "size": 3479,
-      "sha256": "b70e34383228ebdf7b613a4399862fd564df460655af9b86b42f5b24779347a6"
-    },
-    {
-      "path": "gamedata/config/text/fr/ui/ui_mp_teamdesc.xml",
-      "size": 171,
-      "sha256": "5b6d509a39ddb236273a1d0a1dd59a075ff0b2178747d1f2b5489dcf16a7a9b6"
-    },
-    {
-      "path": "gamedata/config/text/fr/ui/ui_st_inventory.xml",
-      "size": 4551,
-      "sha256": "626717704d552781380a6cade56f8a1c06d1a557747bbc17e6b0432b846ba4b0"
-    },
-    {
-      "path": "gamedata/config/text/fr/ui/ui_st_keybinding.xml",
-      "size": 5252,
-      "sha256": "8b65922dd3ec38647eb6ecaa717b1dc1a8fc73f43312a8966f16fb1f122a92eb"
-    },
-    {
-      "path": "gamedata/config/text/fr/ui/ui_st_mapdesc.xml",
-      "size": 265,
-      "sha256": "f7475cbd21bfb2fd930815dfa0e11d5928bec6278c07e861b1faf1aba2de1d96"
-    },
-    {
-      "path": "gamedata/config/text/fr/ui/ui_st_mm.xml",
-      "size": 13511,
-      "sha256": "8240c1cd451c646d3430e4219e2d524fdbd2e9e45324f6a439e1199adfb3fbe6"
-    },
-    {
-      "path": "gamedata/config/text/fr/ui/ui_st_mm_mp.xml",
-      "size": 387,
-      "sha256": "254d7c0018b324d8d9d3a259af23acd05ed72f1ca2fd4eb84be8050c74c7debd"
-    },
-    {
-      "path": "gamedata/config/text/fr/ui/ui_st_mp.xml",
-      "size": 179,
-      "sha256": "991495d55f1cece156380becbd8cab2bbcb68125287f1e29cc06e8712f66545b"
-    },
-    {
-      "path": "gamedata/config/text/fr/ui/ui_st_other.xml",
-      "size": 5883,
-      "sha256": "004e35fe19eac22a80a9cd39607629da7e61bc27612de3089c5f5bd005b7cb9a"
-    },
-    {
-      "path": "gamedata/config/text/fr/ui/ui_st_pda.xml",
-      "size": 5110,
-      "sha256": "ddd442ccce1a37b06418d464c067dc99fada5431ea4ec13d8f45f77620b445e3"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/stable_dialog_manager.xml",
-      "size": 103900,
-      "sha256": "b4c87a8fa08b0835991b8c7520ee80531dc52aa360fbdb8ed6f4ce3b0fca7544"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/stable_dialog_manager_uni.xml",
-      "size": 1017,
-      "sha256": "41b588db82a893debd0792104eecc4d8579283de3d39c11f2eaba9fd427f5354"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/stable_dialogs.xml",
-      "size": 1669,
-      "sha256": "7081f2536663c70464f6e24b349728a90cb7d493aba9ad36bd1a51bd7e206de2"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/stable_dialogs_aes.xml",
-      "size": 10882,
-      "sha256": "7922e21b3e174a890c7c7cd8c2d56a9eecfb1db02011d72fe4ba474cbfd4c10e"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/stable_dialogs_agroprom.xml",
-      "size": 7727,
-      "sha256": "8873615a4bf6eb234694dd13b34fe75fa0b6595a8ebd87ffbd5fd8140e0de15c"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/stable_dialogs_bar.xml",
-      "size": 209348,
-      "sha256": "c3deddd58a910492d633eee655f231b3ae7ac9ee58fa0d445c4c4f14fdfceb80"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/stable_dialogs_darkvalley.xml",
-      "size": 8146,
-      "sha256": "349a1942d6a26851ffe0626a487ad1caa21a614188403596b7fff9149adc8b7a"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/stable_dialogs_escape.xml",
-      "size": 142265,
-      "sha256": "7e3a7f7d1c355f959a7993073fd88501fb3a47f39e5a6aa77caa7c15354eef8a"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/stable_dialogs_garbage.xml",
-      "size": 1351,
-      "sha256": "3df2b39d851f9051efc5acb347f294d653917c20966b1dcea790ddfeed0e02da"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/stable_dialogs_military.xml",
-      "size": 16526,
-      "sha256": "03ae7af4b7a2bab9c9906f165303a005c553066923e02c776d40309491d18e8c"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/stable_dialogs_yantar.xml",
-      "size": 39070,
-      "sha256": "eb0eaf49a1c5d701c7917b023170a47891e204505e7b5d558a9e997fb25fd529"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/string_table_dialogs_nick_agroprom.xml",
-      "size": 10480,
-      "sha256": "b94ea2f3050d44a917b7d3edc089f904a105f87ab1a568b022b304d84902a51a"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/string_table_dialogs_nick_bar.xml",
-      "size": 45986,
-      "sha256": "3331917530593d34cdf7fa290637e9f34d134e51a764680ac8fc83cd9e09d9b9"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/string_table_dialogs_nick_darkvalley.xml",
-      "size": 14108,
-      "sha256": "d9fc2670c6347629652bbb7a9492c115817a3dda1026b36bde73c9440c09df21"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/string_table_dialogs_nick_escape.xml",
-      "size": 51464,
-      "sha256": "93352e74122c860b70f58ffbbbadee2fb27e2015b315b654c15b232330eb1c3a"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/string_table_dialogs_nick_factions.xml",
-      "size": 7306,
-      "sha256": "161f4aa78db5a6b776b1301fe80680f65df334ddb62b828e143499aaf4cab177"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/string_table_dialogs_nick_garbage.xml",
-      "size": 1119,
-      "sha256": "96455d1dbd53122cf02a14861244c292b6a3043b1edd6a9934f24fe0e5a96a58"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/string_table_dialogs_nick_generic.xml",
-      "size": 23767,
-      "sha256": "ecd33574781eada3cb4a30b8486d4894a5d2d051355d4b4ae126d49c1980890c"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/string_table_dialogs_nick_military.xml",
-      "size": 1740,
-      "sha256": "70a11a5633538727388c9ffbd7be262b021343f346366c41bb7096be2761a951"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/string_table_dialogs_nick_north.xml",
-      "size": 13863,
-      "sha256": "00555b2803efa781d04985e2766864a8c813cae7727f3e43bf610f00602dfdf2"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/string_table_dialogs_nick_npcs.xml",
-      "size": 44564,
-      "sha256": "c514b67865a9bed1ac47156fdf785e35c872d0816e3f3d291b02504991ac9eb9"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/string_table_dialogs_nick_other_locs.xml",
-      "size": 12029,
-      "sha256": "cca345f9c40df7f30b5bdca498553c205ef4a99979c7dc097c3b543de1149070"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/string_table_dialogs_nick_radar.xml",
-      "size": 2365,
-      "sha256": "a4051699138bc46d13d04fe13e469e55f997a0ad87dd63d4165afe696204ef03"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/string_table_dialogs_nick_scientists.xml",
-      "size": 31996,
-      "sha256": "9efd1525f51d2a5c5b1b4ec920ef9ccea0f1c2308828ff2d9f0cba6c2ddaa6d8"
-    },
-    {
-      "path": "gamedata/config/text/kk/dialogs/string_table_dialogs_nick_yantar.xml",
-      "size": 26257,
-      "sha256": "d764fbb0685cda4f6d9b5cbc83300f3ffc03e20c3051931c81a34194944dd4cf"
-    },
-    {
-      "path": "gamedata/config/text/kk/encyclopedia/stable_stories.xml",
-      "size": 56129,
-      "sha256": "f925e786a802478c6e643c11745c5041308631b7dc1a1b4e2343f97a122f7789"
-    },
-    {
-      "path": "gamedata/config/text/kk/encyclopedia/stable_storyline_info_agroprom.xml",
-      "size": 2256,
-      "sha256": "a1261f71b5211d213fd2840bc9ad17fe3b6d4a48e7759b6dc0dc54c52e618319"
-    },
-    {
-      "path": "gamedata/config/text/kk/encyclopedia/stable_storyline_info_bar-rostok.xml",
-      "size": 573,
-      "sha256": "078c385abd1c53de4b8e142c3ccb0443f00d005a118e386d77e60d6abfd1186d"
-    },
-    {
-      "path": "gamedata/config/text/kk/encyclopedia/stable_storyline_info_bar.xml",
-      "size": 3052,
-      "sha256": "30b6155011a07a649bbf267fd2833f5fa9c000d270a65dce04341ff8bc9add4e"
-    },
-    {
-      "path": "gamedata/config/text/kk/encyclopedia/stable_storyline_info_deadcity.xml",
-      "size": 2131,
-      "sha256": "707cc0201ef92f635ed29aacdfb996f13704a99ea72564467477b0f2364e9492"
-    },
-    {
-      "path": "gamedata/config/text/kk/encyclopedia/stable_storyline_info_escape.xml",
-      "size": 1268,
-      "sha256": "b1388eb835198b367ed4487e8df5741b69180c9f1f4cef47bd65b5c8f9236a19"
-    },
-    {
-      "path": "gamedata/config/text/kk/encyclopedia/stable_storyline_info_garbage.xml",
-      "size": 7478,
-      "sha256": "61ed6f4555594df72f254076c2f0f2efc982c02c25c63cd730660363ae7f13b5"
-    },
-    {
-      "path": "gamedata/config/text/kk/encyclopedia/stable_storyline_info_military.xml",
-      "size": 8785,
-      "sha256": "79d6aefd99a72fcb530f25b882fc283258ceac6d0a6026dc85b7c41122d55af7"
-    },
-    {
-      "path": "gamedata/config/text/kk/encyclopedia/stable_storyline_info_pripyat.xml",
-      "size": 1324,
-      "sha256": "6c88300b4276d4b3ccae479864ff40b95fa112affe190dbd937622c2f22758cd"
-    },
-    {
-      "path": "gamedata/config/text/kk/encyclopedia/stable_storyline_info_radar.xml",
-      "size": 3298,
-      "sha256": "edfe6b4d49a2109eb826767a9f158577150707c65f289b6c5be55473952fe0b1"
-    },
-    {
-      "path": "gamedata/config/text/kk/encyclopedia/stable_storyline_info_sarcofag.xml",
-      "size": 1690,
-      "sha256": "fdf9cc9722c8f824a8128c708b272ba05384266d24b3a1a5869a58df6d84158e"
-    },
-    {
-      "path": "gamedata/config/text/kk/encyclopedia/stable_storyline_info_yantar.xml",
-      "size": 9694,
-      "sha256": "6e56fe25456b2ae17eb636dd372cd6bf9cc67ab393894add4abe865ea6fabfda"
-    },
-    {
-      "path": "gamedata/config/text/kk/encyclopedia/string_table_enc_equipment.xml",
-      "size": 7836,
-      "sha256": "c5ed7f64ca77132b067141589015fb24517d9e47392d3f434cc0773b9317ed6e"
-    },
-    {
-      "path": "gamedata/config/text/kk/encyclopedia/string_table_enc_mutants.xml",
-      "size": 23229,
-      "sha256": "2c500bbb24db8664fbb6c9bda2ec0e87c0e2d2a59192eb49734c8d08db208d99"
-    },
-    {
-      "path": "gamedata/config/text/kk/encyclopedia/string_table_enc_social.xml",
-      "size": 8748,
-      "sha256": "2b7f7d4a7c27101221e1a66a35a3a396473816fae292ba52e5114904833c5c9f"
-    },
-    {
-      "path": "gamedata/config/text/kk/encyclopedia/string_table_enc_vehicles.xml",
-      "size": 3462,
-      "sha256": "249449dbbfb6c60595e94b02a0205b232459fd1b7fa9b937ca3840c6b498bddf"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/stable_bio_name.xml",
-      "size": 64411,
-      "sha256": "5873db94abfde75f6d2048de372c5b8a332f8be49f9ab20a0b061bda4ccf7ca8"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/stable_game_credits.xml",
-      "size": 3290,
-      "sha256": "23eb7b87ed7fd96f2a661648ea20ff2e2ab112cc90418f302e8cf2769095d377"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/stable_generate_fnames.xml",
-      "size": 12722,
-      "sha256": "6516e17732041bc3b54e06ec31a9aa4895237661e2221a6c46831daf8556d4c4"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/stable_generate_snames.xml",
-      "size": 120101,
-      "sha256": "b63ca82a9bf4c047ad89a01445cdc1d72c6a5ebddc9cc7e715c699fb2520cbec"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/stable_statistic_caption.xml",
-      "size": 6361,
-      "sha256": "e77b0cc7fe59489bbd2ab823bfac4678f726a36bcbb3910ba7c3a2c53bfa8552"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/stable_task_manager.xml",
-      "size": 153,
-      "sha256": "e4b709f83add1389c1b21e63b3216c87ef3df545629d18759ed2bf2d8507be4c"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/stable_treasure_manager.xml",
-      "size": 421,
-      "sha256": "83e0cdcf4baa302a634093e7acb14d065bc3142a5d8856f5af3db0b01d5cee11"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/string_table_gameplay_chars.xml",
-      "size": 29071,
-      "sha256": "cd0cb18dfb597c3d2f073fd640d321c7fd14048b2d463d612bcc9ff2b7275d54"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/string_table_gameplay_dialogs_nick.xml",
-      "size": 160188,
-      "sha256": "2359d2f37e32546b19c21ebe0e3bcf4417441dfbb86bda3849495f36d7080538"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/string_table_gameplay_misc.xml",
-      "size": 7724,
-      "sha256": "dc3da3ba1d348475a4013d2c057a33f5fc4099aa6424742f291c30954afeb5d5"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/string_table_gameplay_tasks_nick.xml",
-      "size": 75653,
-      "sha256": "7a12bb10df7b5dec263b49e5e85f5cc48dc892843d139d7b5da8a9081f6729af"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/string_table_includes.xml",
-      "size": 2265,
-      "sha256": "3525b3f27747f5d95126ccd976416f834525cd246e69682b06c5fc2b63565481"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/string_table_ltx_items.xml",
-      "size": 5129,
-      "sha256": "33d54445592b7f064e90efbc9cccbf5fca5742a85be5cc465e3cddd57e8c7cb7"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/string_table_tasks_aes.xml",
-      "size": 97,
-      "sha256": "7f283c297cc57421cb3dd14374fbd6c9ae6efb8e888d56652f4d9b8c14645ae4"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/string_table_tasks_agroprom.xml",
-      "size": 106,
-      "sha256": "722faa7f6fa4a8b30f0430fc402a3cd86f94a2508798db0222ebba5838b7b73b"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/string_table_tasks_bar.xml",
-      "size": 295,
-      "sha256": "7371a4ce471b29d4e2f53f4dbd3cfa450f04f1c025ce68b51765c1f2ceb1cf9a"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/string_table_tasks_darkvalley.xml",
-      "size": 140,
-      "sha256": "3bf4c7edd356462b3a34b7e69486f1644ad787c009f5fd14add18d0417850d66"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/string_table_tasks_deadcity.xml",
-      "size": 104,
-      "sha256": "fc1e330e9e9a0c0f4f8d98ff6759a63589e70620a3d2fe93ee0bbf148393b494"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/string_table_tasks_escape.xml",
-      "size": 223,
-      "sha256": "ce949405caf1d9e5d24253483857ee01ac9f747ce85604a8ee343fe4290b12f3"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/string_table_tasks_garbage.xml",
-      "size": 118,
-      "sha256": "cccbee6ff64b8bf1810285001c7ae9b0d47205d505c47f5494b4ec29aff6c624"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/string_table_tasks_military.xml",
-      "size": 144,
-      "sha256": "ddd61bbfd5e06e003acb2ffddd7d3524a337793ccfd8a64b7dd6b6d730ff0a39"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/string_table_tasks_radar.xml",
-      "size": 127,
-      "sha256": "13e13be8e70ff4a1daa9ef33504a3158877a0c73e024166bd55db7db2a654d60"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/string_table_tasks_sarcofag.xml",
-      "size": 97,
-      "sha256": "f5aa7252c2b92575df45978074e80fadfc03ea16cf1462e180a24d92eac198d5"
-    },
-    {
-      "path": "gamedata/config/text/kk/gameplay/string_table_tasks_yantar.xml",
-      "size": 108,
-      "sha256": "44cb6f71ebcae3afe99490efee5aa2115cfb3d9a90e1388046958ac1aa2471bb"
-    },
-    {
-      "path": "gamedata/config/text/kk/lang.ltx",
-      "size": 22,
-      "sha256": "04a19714eda8645777c3925c8d9041f6ba1c50b995b859c43a23d229c1be9e59"
-    },
-    {
-      "path": "gamedata/config/text/kk/scripts/string_table_level_tips.xml",
-      "size": 2251,
-      "sha256": "1315cf06dbc5e0b300a50e904ad693ade3acd4ae63a49f3802191456585b7c8b"
-    },
-    {
-      "path": "gamedata/config/text/kk/scripts/string_table_scripts_a.xml",
-      "size": 40162,
-      "sha256": "3a80348d0bee0d6e762903de0e27dc8d04ea0f10038674021dc09ef1497bcd2b"
-    },
-    {
-      "path": "gamedata/config/text/kk/scripts/string_table_scripts_b.xml",
-      "size": 8442,
-      "sha256": "76d3ac25403d316b8bd8bbc979b25e7218f27b771aa4e4ffaa2dc0097005252a"
-    },
-    {
-      "path": "gamedata/config/text/kk/scripts/string_table_scripts_c.xml",
-      "size": 58076,
-      "sha256": "9dec7ca27cd727ad346e45df14c7384ad1d9e669b97d74ac05246399b48078b3"
-    },
-    {
-      "path": "gamedata/config/text/kk/scripts/string_table_scripts_news_data.xml",
-      "size": 108919,
-      "sha256": "9c2714e0423176b4a7e6645b152e1a513b6cf65c63e31f6ec26f0786e8d8965a"
-    },
-    {
-      "path": "gamedata/config/text/kk/scripts/string_table_scripts_nick.xml",
-      "size": 173204,
-      "sha256": "84e6c026dcd3946c544236128e7aaa72701b39cd0db711f9589fd35c7551abbd"
-    },
-    {
-      "path": "gamedata/config/text/kk/scripts/string_table_scripts_zone_master.xml",
-      "size": 48059,
-      "sha256": "cf6464ba7b24dd2b884e6fe65a943fd470efa9698a1269b749bdc025d4f6d3ba"
-    },
-    {
-      "path": "gamedata/config/text/kk/scripts/string_table_tips_agroprom.xml",
-      "size": 236,
-      "sha256": "82adea1a4cf969e3ab43d9252aa33c87a2f96b1bdef80595b1d327188997a045"
-    },
-    {
-      "path": "gamedata/config/text/kk/scripts/string_table_tips_bar-rostok.xml",
-      "size": 168,
-      "sha256": "59d3e66732c75e76571f2a71b2eb19fb271b98311fbb42433bc9ab4ad26892a2"
-    },
-    {
-      "path": "gamedata/config/text/kk/scripts/string_table_tips_darkvalley.xml",
-      "size": 121,
-      "sha256": "6937fdc829d41bff6249e305160d8485295daf9794e3fa11348001e03ba9e48a"
-    },
-    {
-      "path": "gamedata/config/text/kk/scripts/string_table_tips_escape.xml",
-      "size": 162,
-      "sha256": "63398c9498912b94e414cf288aa8e56aab0adc893e0ce33e3aa13365eb236f59"
-    },
-    {
-      "path": "gamedata/config/text/kk/scripts/string_table_tips_garbage.xml",
-      "size": 261,
-      "sha256": "8dff7511f1301c327e3988015711046ec5a43d32fabc71fa87cb7bf9ff54f8d6"
-    },
-    {
-      "path": "gamedata/config/text/kk/scripts/string_table_tips_military.xml",
-      "size": 266,
-      "sha256": "1a6b9df2b87c6d9bc8dbaf26f2139427aadbecb43e95e72ad59d93481dcf057d"
-    },
-    {
-      "path": "gamedata/config/text/kk/scripts/string_table_tips_radar.xml",
-      "size": 280,
-      "sha256": "b07bd87c37a27b5daeacd015ce68f76161b4d044a91c3078f5b507de7daa5bc8"
-    },
-    {
-      "path": "gamedata/config/text/kk/scripts/string_table_tips_yantar.xml",
-      "size": 294,
-      "sha256": "3699b9e9172289422e9df25e266de0b7500b684e8bf2447f6a506b00fd94cfd2"
-    },
-    {
-      "path": "gamedata/config/text/kk/scripts/string_table_tutorial.xml",
-      "size": 8353,
-      "sha256": "bea81e1018302370a0f2afc77f6fec1586f9d7bef8e43c9df21bc144eddadf70"
-    },
-    {
-      "path": "gamedata/config/text/kk/string_table_general.xml",
-      "size": 467207,
-      "sha256": "c916537bea3f07c340e10c29df3cee8accc24bc16c30227d478a283a405d4d7d"
-    },
-    {
-      "path": "gamedata/config/text/kk/ui/string_table_ui_olr.xml",
-      "size": 3778,
-      "sha256": "38e3aaf3b4c7dc9fca2fad1cccf23f842ad82e4daa9969b252e9d53a25b74c9f"
-    },
-    {
-      "path": "gamedata/config/text/kk/ui/ui_mp_teamdesc.xml",
-      "size": 175,
-      "sha256": "3badebbb515ddc78361bb4ffccb2200b68c636ca7caac01f1195d94bbbd602c0"
-    },
-    {
-      "path": "gamedata/config/text/kk/ui/ui_st_inventory.xml",
-      "size": 5007,
-      "sha256": "c8ee397d9506688f4ec4df08fde77a6e991238086f8471cc2a2e93a0c1d8f6ea"
-    },
-    {
-      "path": "gamedata/config/text/kk/ui/ui_st_keybinding.xml",
-      "size": 5929,
-      "sha256": "a2b4011850721d8b4f7b36b0ff200c3c30152e8bad31dd75c8a6679cd3c4f5e7"
-    },
-    {
-      "path": "gamedata/config/text/kk/ui/ui_st_mapdesc.xml",
-      "size": 329,
-      "sha256": "29b7772767b058e6f798b47732b904961a524b1b6b9354e71769785a91d8b18d"
-    },
-    {
-      "path": "gamedata/config/text/kk/ui/ui_st_mm.xml",
-      "size": 15061,
-      "sha256": "3c4c19d5b90182c54d3147e40581a04f1ea26fb7d49423c93432bd06d56a4fd8"
-    },
-    {
-      "path": "gamedata/config/text/kk/ui/ui_st_mm_mp.xml",
-      "size": 417,
-      "sha256": "ae211fdf689030bccbec5d8ab50466671f74931db5d1e2dc1b235a4c837903be"
-    },
-    {
-      "path": "gamedata/config/text/kk/ui/ui_st_mp.xml",
-      "size": 191,
-      "sha256": "9b97ad2fd0a296671e480a03ae29f36269999c59f774c3dffb8f6886bfc02a65"
-    },
-    {
-      "path": "gamedata/config/text/kk/ui/ui_st_other.xml",
-      "size": 6480,
-      "sha256": "ce7259b412da54248f4f67d2404c1c236ad2ef3d822557c1da49430ede5e6a9f"
-    },
-    {
-      "path": "gamedata/config/text/kk/ui/ui_st_pda.xml",
-      "size": 5978,
-      "sha256": "0a6937162b129e45868eb966ed1854c43310f673389d6b3003cf657ae488a492"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/stable_dialog_manager.xml",
-      "size": 96431,
-      "sha256": "1629e4b9771f55ef1db31327279066c4c547b73126646802d2b891b2264d7f99"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/stable_dialog_manager_uni.xml",
-      "size": 1019,
-      "sha256": "cc6085e765b016c4caf63f3e426edcea76a497460064a0a3878f8a59c85c3a59"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/stable_dialogs.xml",
-      "size": 1606,
-      "sha256": "27c0640d2f2089926fc883139e831b6f0b4fa0370be6d2a4414b7b2db5ad588d"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/stable_dialogs_aes.xml",
-      "size": 10802,
-      "sha256": "9bfd4fec2ddfeebe7ae397e06a6e000ac27020225f7f09ae03f2bc5dd096e004"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/stable_dialogs_agroprom.xml",
-      "size": 7079,
-      "sha256": "422a3e9252f5b81b14ff3b423ab9a26aeb10870e3d8fef53608df2c7f21fc999"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/stable_dialogs_bar.xml",
-      "size": 198514,
-      "sha256": "e62ba267d2cdbb899ab32c28cd10f809aca796d7adbe96c7e34ddd306bb86b02"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/stable_dialogs_darkvalley.xml",
-      "size": 7566,
-      "sha256": "d5e274a46e14fb370c4ec895de34d59dce9829bfe0df916f730da6dc314a006c"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/stable_dialogs_escape.xml",
-      "size": 133072,
-      "sha256": "4cf33a46836f4f0693775872583afd2fe50241fc30424a6d076d1b9eb25007e0"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/stable_dialogs_garbage.xml",
-      "size": 1232,
-      "sha256": "25a2e30b8d47bd1670f369244723698b5680ce31155e690fb8e0ad26cf23138f"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/stable_dialogs_military.xml",
-      "size": 15503,
-      "sha256": "3b4f3ceb2948005e72fad71d36240d11175881a134cef6d9fd78ba96a07edcbc"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/stable_dialogs_yantar.xml",
-      "size": 37844,
-      "sha256": "df571491c7fdddd70f20751cf23000c7f69b895f2634c2d031d4e7e24ec6fcae"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/string_table_dialogs_nick_agroprom.xml",
-      "size": 9936,
-      "sha256": "3108e2cb8adddda277e6c220adbfe5f4a7dc4d9e044a7505042e3dfb32e17348"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/string_table_dialogs_nick_bar.xml",
-      "size": 44323,
-      "sha256": "46c34c6096bdab2d18f4570658a0cbaaa18e666eb029d7e75ac20157ff367dc3"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/string_table_dialogs_nick_darkvalley.xml",
-      "size": 13373,
-      "sha256": "a73fd0e1fd739bc019c14de959efebe51cbfb961907dc898081f9ae6139ae6e8"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/string_table_dialogs_nick_escape.xml",
-      "size": 48846,
-      "sha256": "ac20b980765bf8f09adfd28d17d3339c7f5fa2eed94b3f44c75c1bd1abe4c6c2"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/string_table_dialogs_nick_factions.xml",
-      "size": 6881,
-      "sha256": "fd88be951296cc95ad4be7a52892bc08e11f5c12b08534bb8c5d2c49be0d0175"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/string_table_dialogs_nick_garbage.xml",
-      "size": 1054,
-      "sha256": "8c08479cf297e8741263c1d0422821786954bdcfdd6b6a9212bebb071feb32cb"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/string_table_dialogs_nick_generic.xml",
-      "size": 22158,
-      "sha256": "e12cdaa938c7c509f9f3b6add9ba4877579bdc4b0034c9cd1a151312d25bb78d"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/string_table_dialogs_nick_military.xml",
-      "size": 1645,
-      "sha256": "3773802687e85a6ca7f84f3a3cbaea49dc5baa87e654d19052afaced2f5f8e52"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/string_table_dialogs_nick_north.xml",
-      "size": 13137,
-      "sha256": "9e21623f948612c71f002438368da5c19d5c42527bcf632f3ea8fbb0adc191d8"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/string_table_dialogs_nick_npcs.xml",
-      "size": 42118,
-      "sha256": "00c177fa22c17d851917fe4798000a2db5d7d9574e541278754b1235c122476f"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/string_table_dialogs_nick_other_locs.xml",
-      "size": 11278,
-      "sha256": "22678778ae638f70a1ff2ef66cdefe85372cb09fb8c20d780934909aa5b66978"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/string_table_dialogs_nick_radar.xml",
-      "size": 2362,
-      "sha256": "88fae58b008574266fb7cfe2b949194d0eddf7e05b57065459ee220d59f5d09d"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/string_table_dialogs_nick_scientists.xml",
-      "size": 30282,
-      "sha256": "b5f3b984557939c2fc2859349705a316e3b24dc1f5d4ca983b2959cf8f69620d"
-    },
-    {
-      "path": "gamedata/config/text/uk/dialogs/string_table_dialogs_nick_yantar.xml",
-      "size": 24818,
-      "sha256": "887bffa4ab74db619b99f003cb533c39cbfaeb290553252c81bfe409e54c0c56"
-    },
-    {
-      "path": "gamedata/config/text/uk/encyclopedia/stable_stories.xml",
-      "size": 51962,
-      "sha256": "460ac6ca98caf54d8a4cda5074b58c427cb6d2a98d104cd9532dd263d19c61ae"
-    },
-    {
-      "path": "gamedata/config/text/uk/encyclopedia/stable_storyline_info_agroprom.xml",
-      "size": 2175,
-      "sha256": "45b4a67a53611991e3f8900af0f7c1a42f9da9c0f1455232c99f386b16c0b9e5"
-    },
-    {
-      "path": "gamedata/config/text/uk/encyclopedia/stable_storyline_info_bar-rostok.xml",
-      "size": 562,
-      "sha256": "4f05bd0bbbbd49545d7dc8cffa733ea41be226611eba41b6361f9ecad495dac6"
-    },
-    {
-      "path": "gamedata/config/text/uk/encyclopedia/stable_storyline_info_bar.xml",
-      "size": 2977,
-      "sha256": "5fa373d9b349b95256abf8d753b809e5d9c39c5a9ea37a1e900b189027f6ec25"
-    },
-    {
-      "path": "gamedata/config/text/uk/encyclopedia/stable_storyline_info_deadcity.xml",
-      "size": 1994,
-      "sha256": "a8061cd56f957df2568e0fb4e77ac47c3b464579a6f7cbef1738c0db63bdb08d"
-    },
-    {
-      "path": "gamedata/config/text/uk/encyclopedia/stable_storyline_info_escape.xml",
-      "size": 1229,
-      "sha256": "fcc72accd4e2fe60d65c529238c9f12103836bb782503cc007b9938979bac604"
-    },
-    {
-      "path": "gamedata/config/text/uk/encyclopedia/stable_storyline_info_garbage.xml",
-      "size": 6994,
-      "sha256": "17d789e5791ef026bb86888f0760454371b5e93e31c1cd7668cb8788eb183362"
-    },
-    {
-      "path": "gamedata/config/text/uk/encyclopedia/stable_storyline_info_military.xml",
-      "size": 8368,
-      "sha256": "47834b0aacb67b4a6b855f4ef00cb0b45799773711eff2322e86977a9bec2027"
-    },
-    {
-      "path": "gamedata/config/text/uk/encyclopedia/stable_storyline_info_pripyat.xml",
-      "size": 1277,
-      "sha256": "0f244521b963ec4358968767e135d8b66707cfc7e0d9277e7bfd51aa8b9b9d13"
-    },
-    {
-      "path": "gamedata/config/text/uk/encyclopedia/stable_storyline_info_radar.xml",
-      "size": 3066,
-      "sha256": "f3f07d7431f520e1023d5c03e5b2fa4f891c0dbd69d1a114f48b3258855e083d"
-    },
-    {
-      "path": "gamedata/config/text/uk/encyclopedia/stable_storyline_info_sarcofag.xml",
-      "size": 1671,
-      "sha256": "4426d09e0ec8fde2f76ebac430fe3bb977186dd1c7fc30507cdb8bc36e31fe4c"
-    },
-    {
-      "path": "gamedata/config/text/uk/encyclopedia/stable_storyline_info_yantar.xml",
-      "size": 9462,
-      "sha256": "76d713156ba2453027cd11df8ca4d0bd0c85d849093739836d106d20e2ef175c"
-    },
-    {
-      "path": "gamedata/config/text/uk/encyclopedia/string_table_enc_equipment.xml",
-      "size": 7574,
-      "sha256": "ba24936db26770dc53e17856fdfd9c6f45d85124fb80e17a71c0a70cbaffc83b"
-    },
-    {
-      "path": "gamedata/config/text/uk/encyclopedia/string_table_enc_mutants.xml",
-      "size": 21950,
-      "sha256": "f84cbd8115ebdd7cda42f08c455397750e72b5b263eed12dfcf7b12e7b98a7bb"
-    },
-    {
-      "path": "gamedata/config/text/uk/encyclopedia/string_table_enc_social.xml",
-      "size": 8612,
-      "sha256": "a751e6322a9445c4bc13c863a4a6546e19e3a6cc53707f251831ec484b92e0f5"
-    },
-    {
-      "path": "gamedata/config/text/uk/encyclopedia/string_table_enc_vehicles.xml",
-      "size": 3626,
-      "sha256": "d0b4c99c35d60dcdf7cfef76b900fb4c7c35b260aa490d9dcd2de3eb5110072d"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/stable_bio_name.xml",
-      "size": 66075,
-      "sha256": "e04b0f83a17ad332ec9d5e81ece1919f6fe364dcec059b296e15115cd9b0c37f"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/stable_game_credits.xml",
-      "size": 3098,
-      "sha256": "43a763f29a735b3404c6916f4a707efc3d341ec23cb1ae70e796ff3936b49122"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/stable_generate_fnames.xml",
-      "size": 12760,
-      "sha256": "11170a8065143c199a03ecfc2ee35fd97481a5148c9255fd011bdc88f4002203"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/stable_generate_snames.xml",
-      "size": 120111,
-      "sha256": "310e46888f67dae2b9e06da34eb6e188772d2c714a2b0d6d43c22bbb054d1ce8"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/stable_statistic_caption.xml",
-      "size": 6429,
-      "sha256": "7d40528f1964933fcdd0d9c2169bde71e234681c73e73474a50416cb177333a9"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/stable_task_manager.xml",
-      "size": 159,
-      "sha256": "61862b5fdf6b0fff18731799ab296183f0a3bd66c06a9f329e4511d818be039e"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/stable_treasure_manager.xml",
-      "size": 359,
-      "sha256": "4bddd16fcfea4fe0a1d5066651696a225ea31dbee7813f951c65f6fd20fff226"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/string_table_gameplay_chars.xml",
-      "size": 29322,
-      "sha256": "42706b3b89eb05b49c4465565f74f11cfb8fcb0400bb9dcbd7be06dfa6d512c3"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/string_table_gameplay_dialogs_nick.xml",
-      "size": 151529,
-      "sha256": "ffb894b12591ecfd4e994e69b60538cd666c63987c44074192086fce674f4f85"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/string_table_gameplay_misc.xml",
-      "size": 7510,
-      "sha256": "87a58fe418fe3c5a43f76dd622c55cc726803e07a3999d16ad2aa22ec73ae03d"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/string_table_gameplay_tasks_nick.xml",
-      "size": 76358,
-      "sha256": "f8d2cdfffa0e5892505a63b5cb73092e770269883abf2e1c19463c2c2a1abe0d"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/string_table_includes.xml",
-      "size": 2265,
-      "sha256": "f2ccfbc12202d4bc51a024365bf1a2936005c566d57c75e1b74a47e48d020338"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/string_table_ltx_items.xml",
-      "size": 5022,
-      "sha256": "8f8bf22ec91880e42d0587286e8dd6a5bf15995894f1122f2298b052e1129c8f"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/string_table_tasks_aes.xml",
-      "size": 94,
-      "sha256": "d8f2b43f9f7add80c58356016c7823e9e9960a4dcaa20577d3d0645e7324dfbe"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/string_table_tasks_agroprom.xml",
-      "size": 95,
-      "sha256": "a95251cf5c55907895b7c4a91eb75664cc230777e2442912943e86bb7a755124"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/string_table_tasks_bar.xml",
-      "size": 289,
-      "sha256": "b8038010057a45d62f7ca4682edfa109678923a168061bc507530be3e67fec82"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/string_table_tasks_darkvalley.xml",
-      "size": 145,
-      "sha256": "ea1173aa86ce5b754dc0b3adb075214f5a8ec6abd33c8258b57ca6b8ac23c7c9"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/string_table_tasks_deadcity.xml",
-      "size": 95,
-      "sha256": "a88a25daa086d4c15e4c95f8c1dfa5dd6c8b1b982a7f853146d58f3abc14add4"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/string_table_tasks_escape.xml",
-      "size": 221,
-      "sha256": "1d3397c6c07b6b9ddf655f5e4a8510e52684d51255b1f71e6b7a558d799e6370"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/string_table_tasks_garbage.xml",
-      "size": 131,
-      "sha256": "9fb696d680a3409a551a16ab3dfaf49a6ad947e500fb31a7ca5ae23117c6c3c5"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/string_table_tasks_military.xml",
-      "size": 143,
-      "sha256": "20e442464078ec0cf12ab32d91ea16eed541c2cbb39d18b40518310aec940ae9"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/string_table_tasks_radar.xml",
-      "size": 113,
-      "sha256": "2dd5c9a1b6f53590108b032a333417ed61e623f9a672de671a7d14b3ccbfa0e9"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/string_table_tasks_sarcofag.xml",
-      "size": 91,
-      "sha256": "fa10d5051ca102d29e7db99f7da68dd848c4bf11fb1ba2103f6749341b533ddd"
-    },
-    {
-      "path": "gamedata/config/text/uk/gameplay/string_table_tasks_yantar.xml",
-      "size": 107,
-      "sha256": "a72dd728a751a5151fad5dfc68c83532e135eb05640b422e5780fbea15ad638f"
-    },
-    {
-      "path": "gamedata/config/text/uk/lang.ltx",
-      "size": 22,
-      "sha256": "04a19714eda8645777c3925c8d9041f6ba1c50b995b859c43a23d229c1be9e59"
-    },
-    {
-      "path": "gamedata/config/text/uk/scripts/string_table_level_tips.xml",
-      "size": 2245,
-      "sha256": "b5d9c4fe4a0fee3e558d790da1ac32fb23b0ed8ac9a830eb59bbf3e294ded663"
-    },
-    {
-      "path": "gamedata/config/text/uk/scripts/string_table_scripts_a.xml",
-      "size": 39993,
-      "sha256": "0c3f9e45473f13580d941125cf5919c9908274e291b56d92c011beffc0ad6c4d"
-    },
-    {
-      "path": "gamedata/config/text/uk/scripts/string_table_scripts_b.xml",
-      "size": 8359,
-      "sha256": "be84232c32144b77a72ccfa48fac04f666862b5b58e2d1887c9cec654462d353"
-    },
-    {
-      "path": "gamedata/config/text/uk/scripts/string_table_scripts_c.xml",
-      "size": 56057,
-      "sha256": "d8eacc98cf0194b09cad4a0b3e2bfbd749ec677c1aa917d36af267f55f8b9dc5"
-    },
-    {
-      "path": "gamedata/config/text/uk/scripts/string_table_scripts_news_data.xml",
-      "size": 104645,
-      "sha256": "a1ac12df5ea454e71a1801ae5965cc5eac19ce69519ff2d1046d94c3e2439f01"
-    },
-    {
-      "path": "gamedata/config/text/uk/scripts/string_table_scripts_nick.xml",
-      "size": 166146,
-      "sha256": "065a48b7a2b45d725cca7ee1173ff4109917300ee3eafb2b4cb5187459c64b22"
-    },
-    {
-      "path": "gamedata/config/text/uk/scripts/string_table_scripts_zone_master.xml",
-      "size": 48028,
-      "sha256": "0d5951c84a5db5ddb94dd43e8d44a05e1d66712ebc1b13391dfc3647cc865ea2"
-    },
-    {
-      "path": "gamedata/config/text/uk/scripts/string_table_tips_agroprom.xml",
-      "size": 199,
-      "sha256": "bc29cc32cbf2eaa3478b6d462527efd2b0784d4971201207da9a1e7e8209dc82"
-    },
-    {
-      "path": "gamedata/config/text/uk/scripts/string_table_tips_bar-rostok.xml",
-      "size": 177,
-      "sha256": "2c55318167af454c5006e0068928e017efc11df51c99b98351489b38fa145dfc"
-    },
-    {
-      "path": "gamedata/config/text/uk/scripts/string_table_tips_darkvalley.xml",
-      "size": 115,
-      "sha256": "f146a55f7ef5b28addf0155f90d7c6b09bc9e397ad45623a975901e61d673f6f"
-    },
-    {
-      "path": "gamedata/config/text/uk/scripts/string_table_tips_escape.xml",
-      "size": 158,
-      "sha256": "ab406d63b7c6c938cb8b78c78640ca77bb29d476ac1afa160e59e5588920c431"
-    },
-    {
-      "path": "gamedata/config/text/uk/scripts/string_table_tips_garbage.xml",
-      "size": 268,
-      "sha256": "a36272e3e35dd723d19089a2bac88bda0d5afbe0e4220dc166897466eb6073c6"
-    },
-    {
-      "path": "gamedata/config/text/uk/scripts/string_table_tips_military.xml",
-      "size": 234,
-      "sha256": "ca167fa83e37bb52aaf25ffbc8a0bcd0da9ef7b549a05bd180a38b92cced8084"
-    },
-    {
-      "path": "gamedata/config/text/uk/scripts/string_table_tips_radar.xml",
-      "size": 262,
-      "sha256": "3477ca478367c6a433b6dbb394d31f81ef9fa03d7d61162dee48b7091d5850f5"
-    },
-    {
-      "path": "gamedata/config/text/uk/scripts/string_table_tips_yantar.xml",
-      "size": 307,
-      "sha256": "3679becba62c2b90ee0206684c1bfff88e9d7f18a63e69ec6169c7bdffce6d9e"
-    },
-    {
-      "path": "gamedata/config/text/uk/scripts/string_table_tutorial.xml",
-      "size": 8456,
-      "sha256": "b77c08682e74751dcaefcc42cdb107d39ea0d83198566d526adbecb1abd1cf85"
-    },
-    {
-      "path": "gamedata/config/text/uk/string_table_general.xml",
-      "size": 456483,
-      "sha256": "006721c0d96a79c2243888056ab3f2e0b51f54876d78b327e27677d7aeeb1173"
-    },
-    {
-      "path": "gamedata/config/text/uk/ui/string_table_ui_olr.xml",
-      "size": 3850,
-      "sha256": "8e8131214c0dc7bbf9e27c1536e047c34beb71a784b3f66db04c875adb7cecc1"
-    },
-    {
-      "path": "gamedata/config/text/uk/ui/ui_mp_teamdesc.xml",
-      "size": 181,
-      "sha256": "644badfceefe20d5350019ced38a4ebb278fb821d04a9c26bf48607564615462"
-    },
-    {
-      "path": "gamedata/config/text/uk/ui/ui_st_inventory.xml",
-      "size": 5098,
-      "sha256": "3e463debff2a445858bfc112bd8680998f6baf378747c67987922a5117b5c70a"
-    },
-    {
-      "path": "gamedata/config/text/uk/ui/ui_st_keybinding.xml",
-      "size": 6000,
-      "sha256": "93afde94ae6671f278fb6a25c80ba27680e8abb801a1a111976127205bc9d0c0"
-    },
-    {
-      "path": "gamedata/config/text/uk/ui/ui_st_mapdesc.xml",
-      "size": 314,
-      "sha256": "9d9978b53fab1847ebb506f8ecb3ed9948f14b42a99578e148c4e59ee3353c3c"
-    },
-    {
-      "path": "gamedata/config/text/uk/ui/ui_st_mm.xml",
-      "size": 14920,
-      "sha256": "0289feddba15e2062ff35c23f9d610c3f76ff0f2e5257bd148236048f9dba1db"
-    },
-    {
-      "path": "gamedata/config/text/uk/ui/ui_st_mm_mp.xml",
-      "size": 417,
-      "sha256": "cfe7ca65a4fa0c818d3757687d3e8c4586d3fa836dd836d577161cac5830deb5"
-    },
-    {
-      "path": "gamedata/config/text/uk/ui/ui_st_mp.xml",
-      "size": 191,
-      "sha256": "2ac489fa0bff9f1b99cfdb4b72f2c361795d1675fa6a3c2e3afa3601fa1bdd80"
-    },
-    {
-      "path": "gamedata/config/text/uk/ui/ui_st_other.xml",
-      "size": 6458,
-      "sha256": "c6f559d81143d0a73c057c7f8676b761c4bfaf02c942ca73faaeb02f0ad79c72"
-    },
-    {
-      "path": "gamedata/config/text/uk/ui/ui_st_pda.xml",
-      "size": 5813,
-      "sha256": "4d59feb842f2aa762055187e16c8b54449e6c02e0c6f9ccb6012faf4224fa957"
-    },
-    {
-      "path": "gamedata/sounds/weapons/protecta_shoot.ogg",
-      "size": 17678,
-      "sha256": "3443f23e1a6f41f5d18b3d34ab87997385b9b9d347eb079f2ab9e63738879fbe"
-    },
-    {
-      "path": "gamedata/textures/act/act_arm_anthrax_golmar.dds",
-      "size": 1048704,
-      "sha256": "21e186ece17cf276323800563bab6e198b5b56adb353e5df398fa1241fa4cc83"
-    },
-    {
-      "path": "gamedata/textures/act/act_arm_anthrax_killer.dds",
-      "size": 1048704,
-      "sha256": "6de11fab36b87183ff48d773ef84f72738943ec7b02d8488e446823ce7e01ea7"
-    },
-    {
-      "path": "gamedata/textures/act/act_arm_anthrax_novice.dds",
-      "size": 1048704,
-      "sha256": "ef2a30c47b240e2ebb60f5efdeb3340493a643582147ca1205f3e4fd626c56ec"
-    },
-    {
-      "path": "gamedata/textures/act/act_arm_anthrax_stalker.dds",
-      "size": 1048704,
-      "sha256": "21e186ece17cf276323800563bab6e198b5b56adb353e5df398fa1241fa4cc83"
-    },
-    {
-      "path": "gamedata/textures/act/act_arm_perchatka_exo.dds",
-      "size": 1048704,
-      "sha256": "3de083ba71aaba0980cb4c4ddef00351d38d5d998fc31b8b24a9b349e6f5f89c"
-    },
-    {
-      "path": "gamedata/textures/act/act_arm_perchatka_golmar.dds",
-      "size": 699192,
-      "sha256": "c46d39d6f4a431df6fed74417dce0df95659b77fd77c23e21cbba9040bd991bb"
-    },
-    {
-      "path": "gamedata/textures/act/act_arm_perchatka_killer.dds",
-      "size": 1048704,
-      "sha256": "06f455b28d4a9a76c1373034e05d31ede74e5cbfee5a41af4c773b92cee94c0e"
-    },
-    {
-      "path": "gamedata/textures/act/act_arm_perchatka_killer_bump#.dds",
-      "size": 1398240,
-      "sha256": "0bbce4ab846c177e6182127bd3f95ee1bed15696d80991442c6f30e603b3f236"
-    },
-    {
-      "path": "gamedata/textures/act/act_arm_perchatka_killer_bump.dds",
-      "size": 1398240,
-      "sha256": "4328d28cf8004fa9a973299c1e724ad098f31e534f2d8af342c972b5b9757733"
-    },
-    {
-      "path": "gamedata/textures/act/act_arm_perchatka_novice.dds",
-      "size": 699192,
-      "sha256": "26fface6f79410a84d32ca827f2fdfa3ee3434a8369692ecfe36fa4f901578cd"
-    },
-    {
-      "path": "gamedata/textures/act/act_arm_perchatka_novice_bump#.dds",
-      "size": 1398240,
-      "sha256": "509b27caaf4e49e4ebb11e51ad3fca1ce318b0d89363e5e0a875d32dab90f5e4"
-    },
-    {
-      "path": "gamedata/textures/act/act_arm_perchatka_novice_bump.dds",
-      "size": 1398240,
-      "sha256": "93c5c1a00b239955eac363a3d8953af07dad50f57c84bc875023f611a3e4de71"
-    },
-    {
-      "path": "gamedata/textures/act/act_arm_rad_golmar.dds",
-      "size": 1048704,
-      "sha256": "7473533d98a1290f109b8b8337127949d7f7e64f53f3b489560289ea8a0cda8f"
-    },
-    {
-      "path": "gamedata/textures/act/act_arm_rad_killer.dds",
-      "size": 1048704,
-      "sha256": "fa9e935ad40ad4a6a8a887bf1f2a8fa6b4770862bc5706b0a07828d5e867811c"
-    },
-    {
-      "path": "gamedata/textures/act/act_arm_rad_novice.dds",
-      "size": 1048704,
-      "sha256": "a9cf86d57e2e25dbff5fe9ebc83032a19bdb37c7214e875d4edd4eea17935d69"
-    },
-    {
-      "path": "gamedata/textures/act/act_arm_rad_stalker.dds",
-      "size": 1048704,
-      "sha256": "7473533d98a1290f109b8b8337127949d7f7e64f53f3b489560289ea8a0cda8f"
-    },
-    {
-      "path": "gamedata/textures/act/act_arm_zombie_golmar.dds",
-      "size": 1048704,
-      "sha256": "fc9dd4a203f5a55ec39c569f3e4eb7fb03c8a8f5e57088e792f5ec2ea1a1c896"
-    },
-    {
-      "path": "gamedata/textures/act/act_arm_zombie_killer.dds",
-      "size": 1048704,
-      "sha256": "80de3ad96d6483bab0d94300b6004fbf3b57a24d444d7bd3c42beb05f1dd2913"
-    },
-    {
-      "path": "gamedata/textures/act/act_arm_zombie_novice.dds",
-      "size": 1048704,
-      "sha256": "d9422e5f8da1675687613fda8e05f4e42bfd7e66c48c7338e94b4dc06ee6f341"
-    },
-    {
-      "path": "gamedata/textures/act/act_arm_zombie_stalker.dds",
-      "size": 1048704,
-      "sha256": "fc9dd4a203f5a55ec39c569f3e4eb7fb03c8a8f5e57088e792f5ec2ea1a1c896"
-    },
-    {
-      "path": "gamedata/textures/act/act_dog_rend.dds",
-      "size": 262272,
-      "sha256": "bb6024470b6cec33ae0e4296513b37334a7a9f7f9d376f78db0aae5f93f79910"
-    },
-    {
-      "path": "gamedata/textures/act/act_pr2_perchatka_golmar.dds",
-      "size": 1048704,
-      "sha256": "ff91ff86eabfafddc454d3dcde82f5ed2ffcf4b234a0fc387af7891edd99fe2c"
-    },
-    {
-      "path": "gamedata/textures/act/act_pr2_perchatka_killer.dds",
-      "size": 1048704,
-      "sha256": "216800873166223c23c0c5d850ea3db49af80332d49e172b82251aa03f6c75de"
-    },
-    {
-      "path": "gamedata/textures/act/act_pr2_perchatka_novice.dds",
-      "size": 1048704,
-      "sha256": "1a3e05a41e20029053b8a18de273286a549a556d1ef1b7ff6c90fa0519887f3d"
-    },
-    {
-      "path": "gamedata/textures/ui/ui_hud_map_arrow.dds",
-      "size": 1520,
-      "sha256": "5a70bcb4ffa39c713cf50b5bf7a5dcd3b34ce973c7a288ccd307d2e79aa8def6"
+      "path": "gamedata.db_22_assets",
+      "size": 12645885,
+      "sha256": "c078be66f00c0bbbb8aa85119a068fa4a2aef83b52b188f15b580fa73d724a31"
     }
   ],
   "delete": []
