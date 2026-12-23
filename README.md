@@ -18,13 +18,13 @@
 
 <p align="center">
   <a href="https://github.com/pradigmaz/xray-olr-patches/releases"><img src="https://img.shields.io/github/v/release/pradigmaz/xray-olr-patches?label=%D0%90%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%BF%D0%B0%D1%82%D1%87&color=blue" alt="Releases"></a>
-  <a href="https://discord.gg/4k4xDZcte"><img src="https://img.shields.io/badge/Discord-%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://discord.gg/HsgncjhMwU"><img src="https://img.shields.io/badge/Discord-%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://vk.me/join/TdgSEGCQCDr8nIjGb67DW24C2jimJnahE38="><img src="https://img.shields.io/badge/VK-%D0%91%D0%B5%D1%81%D0%B5%D0%B4%D0%B0-0077FF?logo=vk&logoColor=white" alt="VK"></a>
   <a href="https://ap-pro.ru/forums/topic/6654-oblivion-lost-remake-30-open-beta/"><img src="https://img.shields.io/badge/AP--PRO-%D0%A2%D0%B5%D0%BC%D0%B0%20%D0%BC%D0%BE%D0%B4%D0%B0-orange" alt="AP-PRO"></a>
 </p>
 
 <p align="center">
-  Официальный репозиторий доставки патчей и компонентов модификации <strong>Oblivion Lost Remake</strong>.
+  Официальный репозиторий доставки патчей, хотфиксов и компонентов модификации <strong>Oblivion Lost Remake 3.x</strong>.
 </p>
 
 ---
@@ -32,11 +32,15 @@
 ## Установка обновлений
 
 ### Через лаунчер (рекомендуется)
-1. Запустите OLR_Launcher.exe из корневой папки игры.
-2. Нажмите проверку обновлений и подтвердите установку.
+1. Если лаунчера ещё нет, скачайте актуальную версию и положите её прямо в **корневую папку игры** (рядом с `fsgame.ltx` и папкой `binaries/`):
+   * **Windows**: [OLR_Launcher.exe](https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.7/OLR_Launcher.exe)
+   * **Linux**: [OLR_Launcher.AppImage](https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.7/OLR_Launcher.AppImage)
+   * Все релизы лаунчера и патчей: [Releases](https://github.com/pradigmaz/xray-olr-patches/releases)
+2. Запустите `OLR_Launcher.exe` (или `OLR_Launcher.AppImage` на Linux) из корневой папки игры.
+3. Нажмите проверку обновлений и подтвердите установку.
 
 ### Вручную
-1. Скачайте актуальный архив olr_hotfix_cumulative.7z со страницы [Releases](https://github.com/pradigmaz/xray-olr-patches/releases).
+1. Скачайте актуальный архив OLR_3.x.x.x_Hotfix.7z со страницы [Releases](https://github.com/pradigmaz/xray-olr-patches/releases).
 2. Распакуйте содержимое в корень игры с заменой файлов.
 
 > [!NOTE]
@@ -57,7 +61,7 @@
 ## Сообщения об ошибках
 
 Если вы столкнулись с вылетом или багом, напишите в любой из официальных каналов:
-* **Discord**: [Присоединиться к серверу](https://discord.gg/4k4xDZcte)
+* **Discord**: [Присоединиться к серверу](https://discord.gg/HsgncjhMwU)
 * **Беседа ВК**: [Вступить в беседу](https://vk.me/join/TdgSEGCQCDr8nIjGb67DW24C2jimJnahE38=)
 * **Форум AP-PRO**: [Oblivion Lost Remake 3.0 Open Beta](https://ap-pro.ru/forums/topic/6654-oblivion-lost-remake-30-open-beta/)
 

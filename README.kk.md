@@ -18,12 +18,12 @@
 
 <p align="center">
   <a href="https://github.com/pradigmaz/xray-olr-patches/releases"><img src="https://img.shields.io/github/v/release/pradigmaz/xray-olr-patches?label=%D3%A8%D0%B7%D0%B5%D0%BA%D1%82%D1%96%20%D0%BF%D0%B0%D1%82%D1%87&color=blue" alt="Releases"></a>
-  <a href="https://discord.gg/4k4xDZcte"><img src="https://img.shields.io/badge/Discord-%D2%9A%D0%B0%D1%83%D1%8B%D0%BC%D0%B4%D0%B0%D1%81%D1%82%D1%8B%D2%9B-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://discord.gg/HsgncjhMwU"><img src="https://img.shields.io/badge/Discord-%D2%9A%D0%B0%D1%83%D1%8B%D0%BC%D0%B4%D0%B0%D1%81%D1%82%D1%8B%D2%9B-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://ap-pro.ru/forums/topic/6654-oblivion-lost-remake-30-open-beta/"><img src="https://img.shields.io/badge/AP--PRO-%D0%9C%D0%BE%D0%B4%20%D1%82%D0%B0%D2%9B%D1%8B%D1%80%D1%8B%D0%B1%D1%8B-orange" alt="AP-PRO"></a>
 </p>
 
 <p align="center">
-  <strong>Oblivion Lost Remake</strong> модификациясының патчтары мен компоненттерін жеткізуге арналған ресми репозиторий.
+  <strong>Oblivion Lost Remake 3.x</strong> модификациясының патчтары, хотфикстері мен компоненттерін жеткізуге арналған ресми репозиторий.
 </p>
 
 ---
@@ -31,11 +31,15 @@
 ## Жаңартуларды орнату
 
 ### Лаунчер арқылы (ұсынылады)
-1. Ойынның түбірлік қалтасынан OLR_Launcher.exe іске қосыңыз.
-2. Жаңартуларды тексеру түймесін басып, орнатуды растаңыз.
+1. Егер лаунчер әлі болмаса, өзекті нұсқасын жүктеп алып, тікелей **ойынның түбірлік қалтасына** салыңыз (`fsgame.ltx` және `binaries/` қалтасының жанына):
+   * **Windows**: [OLR_Launcher.exe](https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.7/OLR_Launcher.exe)
+   * **Linux**: [OLR_Launcher.AppImage](https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.7/OLR_Launcher.AppImage)
+   * Барлық нұсқалар: [Releases](https://github.com/pradigmaz/xray-olr-patches/releases)
+2. Ойынның түбірлік қалтасынан `OLR_Launcher.exe` (немесе Linux жүйесінде `OLR_Launcher.AppImage`) іске қосыңыз.
+3. Жаңартуларды тексеру түймесін басып, орнатуды растаңыз.
 
 ### Қолмен
-1. [Releases](https://github.com/pradigmaz/xray-olr-patches/releases) бетінен өзекті olr_hotfix_cumulative.7z мұрағатын жүктеп алыңыз.
+1. [Releases](https://github.com/pradigmaz/xray-olr-patches/releases) бетінен өзекті OLR_3.x.x.x_Hotfix.7z мұрағатын жүктеп алыңыз.
 2. Мазмұнын файлдарды ауыстыра отырып, ойынның түбірлік қалтасына шығарыңыз.
 
 > [!NOTE]
@@ -56,7 +60,7 @@
 ## Қателер туралы хабарламалар
 
 Егер сіз ойыннан шығып кетуге немесе қатеге тап болсаңыз, кез келген ресми арнаға жазыңыз:
-* **Discord**: [Серверге қосылу](https://discord.gg/4k4xDZcte)
+* **Discord**: [Серверге қосылу](https://discord.gg/HsgncjhMwU)
 * **AP-PRO форумы**: [Oblivion Lost Remake 3.0 Open Beta](https://ap-pro.ru/forums/topic/6654-oblivion-lost-remake-30-open-beta/)
 
 ### Есепке не тіркеу керек

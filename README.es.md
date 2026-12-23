@@ -18,12 +18,12 @@
 
 <p align="center">
   <a href="https://github.com/pradigmaz/xray-olr-patches/releases"><img src="https://img.shields.io/github/v/release/pradigmaz/xray-olr-patches?label=%C3%9Altimo%20parche&color=blue" alt="Releases"></a>
-  <a href="https://discord.gg/4k4xDZcte"><img src="https://img.shields.io/badge/Discord-Comunidad-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://discord.gg/HsgncjhMwU"><img src="https://img.shields.io/badge/Discord-Comunidad-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://ap-pro.ru/forums/topic/6654-oblivion-lost-remake-30-open-beta/"><img src="https://img.shields.io/badge/AP--PRO-Hilo%20del%20mod-orange" alt="AP-PRO"></a>
 </p>
 
 <p align="center">
-  Repositorio oficial para la entrega de parches y componentes de la modificación <strong>Oblivion Lost Remake</strong>.
+  Repositorio oficial para la entrega de parches, hotfixes y componentes de la modificación <strong>Oblivion Lost Remake 3.x</strong>.
 </p>
 
 ---
@@ -31,11 +31,15 @@
 ## Instalación de actualizaciones
 
 ### A través del lanzador (recomendado)
-1. Ejecute OLR_Launcher.exe desde la carpeta raíz del juego.
-2. Haga clic en Buscar actualizaciones y confirme la instalación.
+1. Si aún no tienes el lanzador, descarga la versión actual y colócala directamente en la **carpeta raíz del juego** (junto a `fsgame.ltx` y la carpeta `binaries/`):
+   * **Windows**: [OLR_Launcher.exe](https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.7/OLR_Launcher.exe)
+   * **Linux**: [OLR_Launcher.AppImage](https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.7/OLR_Launcher.AppImage)
+   * Todos los lanzamientos: [Releases](https://github.com/pradigmaz/xray-olr-patches/releases)
+2. Ejecute `OLR_Launcher.exe` (o `OLR_Launcher.AppImage` en Linux) desde la carpeta raíz del juego.
+3. Haga clic en Buscar actualizaciones y confirme la instalación.
 
 ### Manualmente
-1. Descargue el archivo olr_hotfix_cumulative.7z más reciente desde la página de [Releases](https://github.com/pradigmaz/xray-olr-patches/releases).
+1. Descargue el archivo OLR_3.x.x.x_Hotfix.7z más reciente desde la página de [Releases](https://github.com/pradigmaz/xray-olr-patches/releases).
 2. Extraiga el contenido en la carpeta raíz del juego, reemplazando los archivos existentes.
 
 > [!NOTE]
@@ -56,7 +60,7 @@
 ## Informes de errores
 
 Si encuentra un fallo o error, escríbanos en cualquiera de los canales oficiales:
-* **Discord**: [Unirse al servidor](https://discord.gg/4k4xDZcte)
+* **Discord**: [Unirse al servidor](https://discord.gg/HsgncjhMwU)
 * **Foro AP-PRO**: [Oblivion Lost Remake 3.0 Open Beta](https://ap-pro.ru/forums/topic/6654-oblivion-lost-remake-30-open-beta/)
 
 ### Qué adjuntar al informe

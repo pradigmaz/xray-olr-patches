@@ -18,12 +18,12 @@
 
 <p align="center">
   <a href="https://github.com/pradigmaz/xray-olr-patches/releases"><img src="https://img.shields.io/github/v/release/pradigmaz/xray-olr-patches?label=%E6%9C%80%E6%96%B0%E8%A1%A5%E4%B8%81&color=blue" alt="Releases"></a>
-  <a href="https://discord.gg/4k4xDZcte"><img src="https://img.shields.io/badge/Discord-%E7%A4%BE%E5%8C%BA-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://discord.gg/HsgncjhMwU"><img src="https://img.shields.io/badge/Discord-%E7%A4%BE%E5%8C%BA-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://ap-pro.ru/forums/topic/6654-oblivion-lost-remake-30-open-beta/"><img src="https://img.shields.io/badge/AP--PRO-%E6%A8%A1%E7%BB%84%E4%B8%BB%E9%A2%98-orange" alt="AP-PRO"></a>
 </p>
 
 <p align="center">
-  <strong>Oblivion Lost Remake</strong> 模组补丁与组件的官方分发仓库。
+  <strong>Oblivion Lost Remake 3.x</strong> 模组补丁、热修复与组件的官方分发仓库。
 </p>
 
 ---
@@ -31,11 +31,15 @@
 ## 安装更新
 
 ### 通过启动器（推荐）
-1. 从游戏根目录运行 OLR_Launcher.exe。
-2. 点击检查更新并确认安装。
+1. 如果尚未安装启动器，请下载最新版本并直接放入**游戏根目录**（与 `fsgame.ltx` 和 `binaries/` 文件夹同级）：
+   * **Windows**：[OLR_Launcher.exe](https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.7/OLR_Launcher.exe)
+   * **Linux**：[OLR_Launcher.AppImage](https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.7/OLR_Launcher.AppImage)
+   * 所有版本：[Releases](https://github.com/pradigmaz/xray-olr-patches/releases)
+2. 从游戏根目录运行 `OLR_Launcher.exe`（Linux 下运行 `OLR_Launcher.AppImage`）。
+3. 点击检查更新并确认安装。
 
 ### 手动安装
-1. 从 [Releases](https://github.com/pradigmaz/xray-olr-patches/releases) 页面下载最新的 olr_hotfix_cumulative.7z 压缩包。
+1. 从 [Releases](https://github.com/pradigmaz/xray-olr-patches/releases) 页面下载最新的 OLR_3.x.x.x_Hotfix.7z 压缩包。
 2. 将内容解压到游戏根目录并替换现有文件。
 
 > [!NOTE]
@@ -56,7 +60,7 @@
 ## 错误报告
 
 如果遇到崩溃或错误，请在任一官方渠道提交反馈：
-* **Discord**：[加入服务器](https://discord.gg/4k4xDZcte)
+* **Discord**：[加入服务器](https://discord.gg/HsgncjhMwU)
 * **AP-PRO 论坛**：[Oblivion Lost Remake 3.0 Open Beta](https://ap-pro.ru/forums/topic/6654-oblivion-lost-remake-30-open-beta/)
 
 ### 报告应附带的内容
