@@ -1,9 +1,9 @@
 {
-  "version": "3.2.1.1",
-  "revision": 3,
-  "archive_url": "https://github.com/pradigmaz/xray-olr-patches/releases/download/v3.2.1.1/OLR_3.2.1.1_Hotfix.7z",
-  "archive_size": 43342180,
-  "archive_sha256": "2870b1f5b3280074c75b3fd0591cef027dfa8181e2fc95cdfdca66c7e54e90c9",
+  "version": "3.2.1.3",
+  "revision": 1,
+  "archive_url": "https://github.com/pradigmaz/xray-olr-patches/releases/download/v3.2.1.3/OLR_3.2.1.3_Hotfix.7z",
+  "archive_size": 42960877,
+  "archive_sha256": "4f35b72f788900a99bfcece0990b71cb46eee2d7cfac02ae089e642a29dfb8cb",
   "notes_ru": "Кумулятивный хотфикс OLR 3.2.1.1 (x64): исправлен вылет по заданиям на Янтаре и в Тёмной лощине, сцена с напарником на Свалке без выброса при раннем посещении Агропрома, ограничение скорости транспорта (20–22 км/ч), наложение текста в интерфейсе автомобиля на 1366x768 и 4:3, а также враждебность встречающего сталкера в Крысиных катакомбах; включает все изменения 3.2.1 и 3.2.0.1–3.2.0.7.",
   "notes_en": "Cumulative OLR 3.2.1.1 hotfix (x64): fixed Yantar/Darkscape quest crash, Garbage partner cutscene without blowout when visiting Agroprom early, 20–22 km/h vehicle speed cap, overlapping vehicle HUD text on 1366x768 and 4:3, and Rat Catacombs greeter stalker hostility; includes all changes from 3.2.1 and 3.2.0.1–3.2.0.7.",
   "files": [
@@ -2830,42 +2830,42 @@
     {
       "path": "binaries/xrCDB.dll",
       "size": 78848,
-      "sha256": "541bd929262c52f2697f820a8707771f9cad8e83914a001cea0257da2e222c66"
+      "sha256": "89ac5b7d03aaee7c2b2ec17d3f1034d548222655ff9efd1a0ae4f2b3e7881eaa"
     },
     {
       "path": "binaries/xrCore.dll",
       "size": 1427456,
-      "sha256": "67e568395e8d27702d795d2ea2772e2d840754bcbe580cee923d69896ad9bf3d"
+      "sha256": "d94ac3cfb2f05de9c479a977fc7edabcb7825dfe56ed163f1670af5e2956ceae"
     },
     {
       "path": "binaries/xrEngineCore.dll",
-      "size": 1502208,
-      "sha256": "16bfeeb534afa2d470194e93dec3b1c2d26e947cfbe991c2917f433f78d77984"
+      "size": 1502720,
+      "sha256": "9b6cb82cbddbe64b8e6fbd0c2513cd7bed2806900d0047f07838f511405064cf"
     },
     {
       "path": "binaries/xrGame.dll",
-      "size": 10758144,
-      "sha256": "f942271f5fd79ee34715195e7549b278a75ae369101cb030e683c5c351e09fdd"
+      "size": 10759680,
+      "sha256": "e171033232585791dfbc76841941b255356e2c15b79fb242c68d50f194aaccf8"
     },
     {
       "path": "binaries/xrGameSpy.dll",
       "size": 189440,
-      "sha256": "f7a93463705261146dff61d1807681532f2e5cc8c52c88eb60e319efee8181da"
+      "sha256": "959c86cbfbb3b67efd836bfc1925d71de5424fecfe8e823cffb453bd4329818b"
     },
     {
       "path": "binaries/xrNetServer.dll",
       "size": 89600,
-      "sha256": "1961fdddc8f299fac9d40f26ab1ba980fa7912462742ec3234eb0cb9cff335e9"
+      "sha256": "2bf95f5b55ffd10570fb02cf757b2d5d6ebe61f9c74cd3c40233fc8808ad47fd"
     },
     {
       "path": "binaries/xrODE.dll",
       "size": 239104,
-      "sha256": "c009ae2af3f8ffd3d46f46f2237859632d148d7eed917c2815ba3741771726a8"
+      "sha256": "d91883c1ccdf98390bd4f9c9de1844b3694d351d968762bdb10850dadab9fe83"
     },
     {
       "path": "binaries/xrParticles.dll",
       "size": 115712,
-      "sha256": "1b8c49f86632ac3c2098ba53f66b3335de079fd3b7bdd56bf3a2e22d6d62a5c0"
+      "sha256": "fc251fd27fcd505b6e0bba009e6bdcf8ea673ed568527ad50a3a42c67c457c63"
     },
     {
       "path": "binaries/xrRender_R1.dll",
@@ -2885,27 +2885,27 @@
     {
       "path": "binaries/xrSound.dll",
       "size": 296960,
-      "sha256": "3b3a3de2eb0d6f63832ae31f55f51188bb1b723c7777719d10510f59979fbc06"
+      "sha256": "e6d149b824775a4e7a860c0955e173ae8dfbc69f7a7ce128bb369234dc2c09c5"
     },
     {
       "path": "binaries/xrXMLParser.dll",
       "size": 92160,
-      "sha256": "38eb2261635e0aa7237387bc459262a2e12418ed071a77cfa19274fcb737ebd9"
+      "sha256": "d17d47b9cfbb1ba7042a8f65c007b341d0e9f39e337bba4b8739ba8aec00158d"
     },
     {
       "path": "gamedata.db_20_core",
-      "size": 19349995,
-      "sha256": "118007e865a40d54933cc1400111f218564cc4b18a56f93817ef55f04dd935ce"
+      "size": 19351879,
+      "sha256": "27f302b5367fff60a9ac8dffe970b4ea4de4f950f7f58e18d7161919a988f7c7"
     },
     {
       "path": "gamedata.db_21_locales",
-      "size": 4527535,
-      "sha256": "87a438116eba813fbaefff1a40f90fbf18498a229cb83c135a268fc6b04e000e"
+      "size": 4601081,
+      "sha256": "362bb48d030eebdd5e2d55e4463dc57a5c06285fd7c94b83da79c78be035187b"
     },
     {
       "path": "gamedata.db_22_assets",
-      "size": 12645885,
-      "sha256": "c078be66f00c0bbbb8aa85119a068fa4a2aef83b52b188f15b580fa73d724a31"
+      "size": 18422678,
+      "sha256": "8f74d4eb9894ce09c9d24fdb3a04b9b936d2e191d4aa9101e6ec0bb773cae8ae"
     }
   ],
   "delete": []
