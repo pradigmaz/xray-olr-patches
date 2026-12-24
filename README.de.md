@@ -32,7 +32,8 @@
 
 ### Über den Launcher (empfohlen)
 1. Falls der Launcher noch fehlt, laden Sie die aktuelle Version herunter und legen Sie sie direkt in das **Hauptverzeichnis des Spiels** (neben `fsgame.ltx` und den Ordner `binaries/`):
-   * **Windows**: [OLR_Launcher.exe](https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.7/OLR_Launcher.exe)
+   * **Windows 10/11**: [OLR_Launcher.exe](https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.7/OLR_Launcher.exe)
+   * **Windows 7 (DirectX 9, nur RU)**: [OLR_Launcher_Win7.exe](https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.7/OLR_Launcher_Win7.exe)
    * **Linux**: [OLR_Launcher.AppImage](https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.7/OLR_Launcher.AppImage)
    * Alle Launcher- und Patch-Releases: [Releases](https://github.com/pradigmaz/xray-olr-patches/releases)
 2. Starten Sie `OLR_Launcher.exe` (oder `OLR_Launcher.AppImage` unter Linux) aus dem Hauptverzeichnis des Spiels.

@@ -32,7 +32,8 @@
 
 ### Лаунчер арқылы (ұсынылады)
 1. Егер лаунчер әлі болмаса, өзекті нұсқасын жүктеп алып, тікелей **ойынның түбірлік қалтасына** салыңыз (`fsgame.ltx` және `binaries/` қалтасының жанына):
-   * **Windows**: [OLR_Launcher.exe](https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.7/OLR_Launcher.exe)
+   * **Windows 10/11**: [OLR_Launcher.exe](https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.7/OLR_Launcher.exe)
+   * **Windows 7 (DirectX 9, тек RU)**: [OLR_Launcher_Win7.exe](https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.7/OLR_Launcher_Win7.exe)
    * **Linux**: [OLR_Launcher.AppImage](https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.7/OLR_Launcher.AppImage)
    * Барлық нұсқалар: [Releases](https://github.com/pradigmaz/xray-olr-patches/releases)
 2. Ойынның түбірлік қалтасынан `OLR_Launcher.exe` (немесе Linux жүйесінде `OLR_Launcher.AppImage`) іске қосыңыз.

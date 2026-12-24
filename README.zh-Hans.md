@@ -32,7 +32,8 @@
 
 ### 通过启动器（推荐）
 1. 如果尚未安装启动器，请下载最新版本并直接放入**游戏根目录**（与 `fsgame.ltx` 和 `binaries/` 文件夹同级）：
-   * **Windows**：[OLR_Launcher.exe](https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.7/OLR_Launcher.exe)
+   * **Windows 10/11**：[OLR_Launcher.exe](https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.7/OLR_Launcher.exe)
+   * **Windows 7（DirectX 9，仅俄语）**：[OLR_Launcher_Win7.exe](https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.7/OLR_Launcher_Win7.exe)
    * **Linux**：[OLR_Launcher.AppImage](https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.7/OLR_Launcher.AppImage)
    * 所有版本：[Releases](https://github.com/pradigmaz/xray-olr-patches/releases)
 2. 从游戏根目录运行 `OLR_Launcher.exe`（Linux 下运行 `OLR_Launcher.AppImage`）。
