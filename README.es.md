@@ -39,6 +39,10 @@
 2. Ejecute `OLR_Launcher.exe` (o `OLR_Launcher.AppImage` en Linux) desde la carpeta raíz del juego.
 3. Haga clic en Buscar actualizaciones y confirme la instalación.
 
+> [!NOTE]
+> **Compatibilidad con Linux**: probado en **Fedora** y **Linux Mint** (familia Ubuntu). **SteamOS / Steam Deck** tiene soporte experimental (detecta automáticamente Steam Proton + Steam Linux Runtime Sniper), aún no probado en hardware real.
+> **Nota de ejecución**: marque como ejecutable (`chmod +x OLR_Launcher.AppImage`); si falta FUSE2 en versiones recientes de Ubuntu/Mint, instale `libfuse2t64` o ejecute con `--appimage-extract-and-run`.
+
 ### Manualmente
 1. Descargue el archivo OLR_3.x.x.x_Hotfix.7z más reciente desde la página de [Releases](https://github.com/pradigmaz/xray-olr-patches/releases).
 2. Extraiga el contenido en la carpeta raíz del juego, reemplazando los archivos existentes.

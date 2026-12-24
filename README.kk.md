@@ -39,6 +39,10 @@
 2. Ойынның түбірлік қалтасынан `OLR_Launcher.exe` (немесе Linux жүйесінде `OLR_Launcher.AppImage`) іске қосыңыз.
 3. Жаңартуларды тексеру түймесін басып, орнатуды растаңыз.
 
+> [!NOTE]
+> **Linux үйлесімділігі**: **Fedora** және **Linux Mint** (Ubuntu отбасы) жүйелерінде тексерілген. **SteamOS / Steam Deck** жүйесінде эксперименттік қолдау бар (Steam Proton + Steam Linux Runtime Sniper автоанықтау), нақты құрылғыда әлі тексерілмеген.
+> **Іске қосу ескертпесі**: орындалатын файл етіп белгілеңіз (`chmod +x OLR_Launcher.AppImage`); жаңа Ubuntu/Mint жүйелерінде FUSE2 болмаса, `libfuse2t64` орнатыңыз немесе `--appimage-extract-and-run` параметрімен іске қосыңыз.
+
 ### Қолмен
 1. [Releases](https://github.com/pradigmaz/xray-olr-patches/releases) бетінен өзекті OLR_3.x.x.x_Hotfix.7z мұрағатын жүктеп алыңыз.
 2. Мазмұнын файлдарды ауыстыра отырып, ойынның түбірлік қалтасына шығарыңыз.
