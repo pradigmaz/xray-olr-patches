@@ -1,5 +1,26 @@
 [
   {
+    "id": "3.2.2",
+    "title_ru": "Патч OLR 3.2.2 (x64)",
+    "title_en": "OLR 3.2.2 Patch (x64)",
+    "body_ru": "Кумулятивный патч 3.2.2 для Oblivion Lost Remake 3.2 (27.12.2026).\n\nВключает все исправления из 3.2.1–3.2.1.3 и крупные обновления:\n- Устранена серия редких вылетов движка и скриптов, вылет ПДА в «мёртвых зонах», разрядника аномалий и диалога о северных локациях, а также сброс звука в ноль\n- Исправлена система расклинивания оружия и добавлены анимации/звуки расклина для АКС-74, ПМ, Desert Eagle и ВСС «Винторез»\n- Исправлены длинные кодовые замки (включая главную консоль в бункере под Радаром), квесты Жабы/Фобоса/Осведомителя, порча еды, выбросы и пропадание клавиши F на интерактивных объектах\n- Добавлены сглаживание TAA и оптимизации для слабых ПК (кэш шейдеров и коллизий, многопоточное отсечение на динамике, кэш дальних теней солнца)\n- Улучшен интерфейс на высоких разрешениях (карточки инвентаря/обыска, контакты и история диалогов ПДА, автоподгонка шрифта)\n- Добавлен турецкий перевод игры (включая субтитры; автор — giga_stalker) и турецкие символы в шрифт Graffiti1CTT",
+    "body_en": "Cumulative patch 3.2.2 for Oblivion Lost Remake 3.2 (2026-12-27).\n\nIncludes all fixes from 3.2.1–3.2.1.3 and major updates:\n- Fixed a series of engine and script crashes, PDA dead-zone crash/lockup, anomaly discharger crash, northern level dialog crash, and audio volume resetting to zero\n- Fixed weapon unjamming system and added unjamming animations/sounds for AKS-74, PM, Desert Eagle, and VSS Vintorez\n- Fixed long keypad locks (including the main console in the Radar bunker), Toad/Phobos/Informant quests, food spoilage, blowouts, and missing F-key interaction on objects\n- Added TAA anti-aliasing and weak-PC optimizations (disk shader/collision caches, multithreaded culling on dynamic lighting, far sun shadow cache)\n- Improved high-resolution UI (inventory/loot character cards, PDA Contacts and dialog history, font auto-fitting)\n- Added Turkish translation (including subtitles, by giga_stalker) and Turkish glyphs in Graffiti1CTT font",
+    "translations": {
+      "pl": {
+        "title": "Łatka OLR 3.2.2 (x64)",
+        "body": "Zbiorcza łatka 3.2.2 dla Oblivion Lost Remake 3.2 (27.12.2026).\n\nZawiera wszystkie poprawki z 3.2.1–3.2.1.3 oraz duże nowości:\n- Usunięto serię wylotów silnika i skryptów, wylot PDA w „martwych strefach”, rozładowywacza anomalii, dialogu o północnych lokacjach oraz zerowanie głośności dźwięku\n- Naprawiono system usuwania zacięć broni oraz dodano animacje i dźwięki dla AKS-74, PM, Desert Eagle i WSS Wintorez\n- Naprawiono długie zamki szyfrowe (w tym główną konsolę w bunkrze pod Radarem), zadania Żaby/Fobosa/Informatora, psucie się jedzenia, emisje i zanikanie klawisza F na obiektach\n- Dodano wygładzanie TAA oraz optymalizacje dla słabszych PC (pamięć podręczna shaderów i kolizji, wielowątkowe przycinanie na dynamicznym oświetleniu, cache dalekich cieni słońca)\n- Poprawiono interfejs w wysokich rozdzielczościach (karty postaci, Kontakty i historia dialogów w PDA, dopasowanie czcionki)\n- Dodano tureckie tłumaczenie gry (wraz z napisami; autor — giga_stalker) oraz tureckie znaki w czcionce Graffiti1CTT"
+      },
+      "zh": {
+        "title": "OLR 3.2.2 补丁 (x64)",
+        "body": "Oblivion Lost Remake 3.2 累积补丁 3.2.2 (2026-12-27)。\n\n包含 3.2.1–3.2.1.3 的全部修复及重大更新：\n- 修复一系列引擎与脚本崩溃，包括“死区”打开 PDA 崩溃/卡死、异常放电装置崩溃、北部地图对话崩溃以及音量归零问题\n- 修复武器排障系统，并为 AKS-74、PM、沙漠之鹰与 VSS Vintorez 新增排障动画和音效\n- 修复长密码锁（含雷达地堡主控台）、蛤蟆/福波斯/情报贩子任务、食物腐败、喷发以及交互物体按 F 失效问题\n- 新增 TAA 时间抗锯齿及低配电脑优化（着色器与碰撞磁盘缓存、动态光照多线程剔除、远景太阳阴影缓存）\n- 优化高分辨率界面（物品栏/搜刮角色卡、PDA 联系人与对话历史、字体自适应）\n- 新增土耳其语本地化（含字幕，作者 giga_stalker）并在 Graffiti1CTT 字体中补全土耳其语字符"
+      }
+    },
+    "date": "2026-12-27",
+    "tag": "v3.2.2",
+    "url": "https://github.com/pradigmaz/xray-olr-patches/releases/tag/v3.2.2",
+    "image_url": null
+  },
+  {
     "id": "3.2.1.3",
     "title_ru": "Хотфикс 3.2.1.3",
     "title_en": "Hotfix 3.2.1.3",
