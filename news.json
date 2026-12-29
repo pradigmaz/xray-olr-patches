@@ -1,5 +1,26 @@
 [
   {
+    "id": "3.2.2.1",
+    "title_ru": "Хотфикс OLR 3.2.2.1 (x64)",
+    "title_en": "OLR 3.2.2.1 Hotfix (x64)",
+    "body_ru": "Кумулятивный хотфикс 3.2.2.1 для Oblivion Lost Remake 3.2 (29.12.2026). Новая игра не требуется.\n\n- Движок Buildota Engine (x64) обновлён до версии 1.3\n- Исправлена ошибка, из-за которой НПС не лутали трупы, не подбирали артефакты и не участвовали в оффлайн-жизни Зоны (торговля, подбор вещей, оффлайн-бои)\n- Обновлены модели и текстуры: лицо Доктора, куртки новичков (с перчатками), модель вожака слепых псов, сталкера в капюшоне и Журналиста; исправлено отображение рельефа на руках новичка\n- Исправлены и расширены портреты персонажей: добавлены отдельные иконки для Журналиста, Фила, Старейшины карликов, напарника, Информатора, военных спецназовцев и командиров на Кордоне; поправлены иконки свободовцев, сталкера в противогазе и Вожака\n- Добавлены портреты и исправлены имена говорящих мутантов в диалогах и истории ПДА (Пёс, Излом, Плоть, Псевдочеловек, Мозг в колбе); в окне диалога с мутантами больше не остаётся отношение предыдущего собеседника и корректно отображается имя\n- Поправлено положение ПМ на экране, обновлён ВСС «Винторез» (модель из OLR 2.5 с анимацией клина), разделены звуки выстрелов АС «Вал» и ВСС «Винторез»\n- Добавлена раздельная настройка фоновой яркости по локациям (включая подземелья) и поправлена орфография в описаниях костюмов\n- Улучшена стабильность и производительность движка: исправлена серия редких вылетов и зависаний (аура контролёра, инвентарь, физика, рестрикторы, патрули, скриптовые вызовы, цветные теги в интерфейсе, загрузка сохранений и звуков), ускорена анимация персонажей, исправлен выбор аудиоустройств в настройках, а после гибели Мессер больше не продолжает стрелять или целиться",
+    "body_en": "Cumulative hotfix 3.2.2.1 for Oblivion Lost Remake 3.2 (2026-12-29). No new game required.\n\n- Buildota Engine (x64) updated to version 1.3\n- Fixed a bug preventing NPCs from looting corpses, picking up artifacts, and participating in offline A-Life (trading, scavenging, offline combat)\n- Updated models and textures: Doctor's face, rookie jackets with gloves, blind dog leader model, hooded stalker, and Journalist; fixed bump detail rendering on rookie hands\n- Fixed and expanded character portraits: added dedicated icons for Journalist, Phil, Dwarf Elder, companion, Informant, military spetsnaz, and Cordon commanders; refined Freedom, gasmask stalker, and Vozhak portraits\n- Added portraits and fixed names for talking mutants in dialogs and PDA history (Dog, Fracture, Flesh, Pseudohuman, Brain in Jar); mutant dialog cards now show the mutant's name cleanly without carrying over the previous NPC's relation\n- Adjusted PM HUD position, updated VSS Vintorez (OLR 2.5 model with jam animation), and separated AS Val and VSS Vintorez firing sounds\n- Added per-level ambient brightness tuning (including underground areas) and cleaned up outfit description typos\n- Improved engine stability and performance: fixed a series of rare crashes and freezes (controller aura, inventory, physics, restrictors, patrols, script calls, UI color tags, save/sound loading), accelerated character skinning, fixed audio device selection, and stopped Messer from continuing to fire or aim after death",
+    "translations": {
+      "pl": {
+        "title": "Hotfix OLR 3.2.2.1 (x64)",
+        "body": "Kumulatywny hotfix 3.2.2.1 dla Oblivion Lost Remake 3.2 (29.12.2026). Nowa gra nie jest wymagana.\n\n- Silnik Buildota Engine (x64) zaktualizowany do wersji 1.3\n- Naprawiono błąd, przez który NPC nie przeszukiwali ciał, nie podnosili artefaktów i nie brali udziału w życiu offline Zony (handel, zbieranie przedmiotów, walki offline)\n- Zaktualizowano modele i tekstury: twarz Doktora, kurtki nowicjuszy z rękawiczkami, model przywódcy ślepych psów, stalkera w kapturze i Dziennikarza; poprawiono mapowanie wypukłości dłoni nowicjusza\n- Rozszerzono i poprawiono portrety postaci oraz dodano portrety i poprawne nazwy mówiących mutantów w dialogach i historii PDA\n- Poprawiono pozycję PM na ekranie, zaktualizowano WSS Wintorez (model z OLR 2.5 z animacją zacięcia) oraz rozdzielono dźwięki strzałów AS Wał i WSS Wintorez\n- Dodano regulację jasności otoczenia dla poszczególnych lokacji i poprawiono opisy kombinezonów\n- Poprawiono stabilność i wydajność silnika: usunięto serię rzadkich wylotów i zawieszeń, przyspieszono animację postaci, naprawiono wybór urządzeń audio oraz zatrzymywanie strzelania po śmierci Messera"
+      },
+      "zh": {
+        "title": "OLR 3.2.2.1 热修补丁 (x64)",
+        "body": "Oblivion Lost Remake 3.2 累积热修补丁 3.2.2.1 (2026-12-29)，无需重开新档。\n\n- Buildota Engine (x64) 引擎升级至 1.3 版本\n- 修复 NPC 无法搜刮尸体、不拾取神器且不参与离线 A-Life（交易、拾取物品、离线战斗）的严重错误\n- 更新模型与贴图：医生面部、带手套的新手夹克、盲犬首领、兜帽潜行者与记者；修复新手手部凹凸细节显示\n- 修复并扩展角色头像，为对话与 PDA 历史中的会说话变异体补充头像与正确名称，并修复对话框残留上一位 NPC 关系与名称隐藏的问题\n- 调整 PM 手枪屏幕位置，更新 VSS Vintorez（OLR 2.5 模型含卡壳动画），分离 AS Val 与 VSS 射击音效\n- 新增按地图区分的环境亮度调节（含地下设施）并修正护甲文本错别字\n- 提升引擎稳定性与性能：修复一系列罕见崩溃与卡死，加速角色骨骼蒙皮，修复音频设备选择，并修复主角死亡后继续射击或瞄准的问题"
+      }
+    },
+    "date": "2026-12-29",
+    "tag": "v3.2.2.1",
+    "url": "https://github.com/pradigmaz/xray-olr-patches/releases/tag/v3.2.2.1",
+    "image_url": null
+  },
+  {
     "id": "3.2.2",
     "title_ru": "Патч OLR 3.2.2 (x64)",
     "title_en": "OLR 3.2.2 Patch (x64)",

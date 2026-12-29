@@ -1,11 +1,11 @@
 {
-  "version": "3.2.2",
-  "revision": 2,
-  "archive_url": "https://github.com/pradigmaz/xray-olr-patches/releases/download/v3.2.2/OLR_3.2.2_Patch.7z",
-  "archive_size": 42542377,
-  "archive_sha256": "60530f9eb8c7ae4f3e497683ac225a1e953616aa2f9f88591425ccedd71d6048",
-  "notes_ru": "Кумулятивный патч OLR 3.2.2 (x64): устранена серия вылетов движка и скриптов (включая ПДА в мёртвых зонах, разрядник аномалий, диалог о локации на Болотах и северных локациях, сброс звука в ноль), исправлены система расклинивания оружия и длинные кодовые замки, добавлены TAA-сглаживание, дисковый кэш шейдеров/коллизий и многопоточное отсечение на динамике, исправлены квесты, интерфейс 2K/ПДА, добавлен турецкий перевод (giga_stalker) и обновлены модели/анимации расклинивания оружия; включает все изменения 3.2.1–3.2.1.3.",
-  "notes_en": "Cumulative OLR 3.2.2 patch (x64): fixed a batch of engine and script crashes (including PDA in dead zones, anomaly discharger, level info dialog on Swamp and northern levels, audio volume reset to zero), fixed weapon unjamming and long keypad locks, added TAA anti-aliasing, disk shader/collision caches and multithreaded culling on dynamic lighting, fixed quests and 2K/PDA UI, added Turkish translation (giga_stalker) and updated weapon models/unjamming animations; includes all changes from 3.2.1–3.2.1.3.",
+  "version": "3.2.2.1",
+  "revision": 1,
+  "archive_url": "https://github.com/pradigmaz/xray-olr-patches/releases/download/v3.2.2.1/OLR_3.2.2.1_Hotfix.7z",
+  "archive_size": 50558843,
+  "archive_sha256": "09ee778b50f0be8ac774b8b533c9929d5cf2eb0b91a160cb66223b1ba8984d57",
+  "notes_ru": "Кумулятивный хотфикс OLR 3.2.2.1 (x64): движок Buildota Engine (x64) обновлён до версии 1.3; исправлен лут трупов, подбор артефактов и оффлайн-жизнь Зоны у НПС; обновлены модели, текстуры, портреты НПС и говорящих мутантов (включая имена и окно диалога), положение ПМ, ВСС «Винторез» и звуки Вал/ВСС; добавлена раздельная настройка фоновой яркости по локациям, исправлена серия редких вылетов и зависаний движка, ускорена анимация персонажей и поправлен выбор аудиоустройств. Включает все изменения 3.2.1–3.2.2.",
+  "notes_en": "Cumulative hotfix OLR 3.2.2.1 (x64): Buildota Engine (x64) updated to v1.3; fixed NPC corpse looting, artifact pickup, and offline A-Life; updated character models, textures, NPC and talking mutant portraits (including names and dialog cards), PM HUD position, VSS Vintorez model, and Val/VSS sounds; added per-level ambient brightness tuning, fixed a series of rare engine crashes and freezes, improved character skinning performance, and fixed audio device selection. Includes all changes from 3.2.1–3.2.2.",
   "files": [
     {
       "path": "binaries/XR_3DA.exe",
@@ -14,28 +14,28 @@
     },
     {
       "path": "binaries/luabind.dll",
-      "size": 120832,
-      "sha256": "99a7902b68a4e2f2117e81705acb9a8091ca49f2c75ffe4c5750652d32d7284a"
+      "size": 121344,
+      "sha256": "6968da3877ebad3dd7ce19ee5f3d17aad122e899cecc2201c4db55ef41df7fda"
     },
     {
       "path": "binaries/xrCDB.dll",
       "size": 79872,
-      "sha256": "fa1fa85d8dddead8994dfa8321c470e5c63bef6fcba15582e39fcf1d128e16af"
+      "sha256": "aff37586b789e25fbcfce59c28933abf04e47594a2c07e8afcea25ecf151cb6d"
     },
     {
       "path": "binaries/xrCore.dll",
-      "size": 1532416,
-      "sha256": "a1f130e2f75f99dafa99189d3faccc3a378342c8ef8f9be8866e9cf4c6226709"
+      "size": 1532928,
+      "sha256": "4e05608fbd03c178c1e7904595899fb9adb3496923e0cf120616b25c26af2a1e"
     },
     {
       "path": "binaries/xrEngineCore.dll",
-      "size": 1502208,
-      "sha256": "287f9308099d171e7d6a403770ba239ed26b35125eaf91b7c91cf20de8abaafd"
+      "size": 1501184,
+      "sha256": "ba3cfa8670412a0eefd4c7ffefea5b4ea94f36c62c9e6b57a93bbfd599b46db1"
     },
     {
       "path": "binaries/xrGame.dll",
-      "size": 10761216,
-      "sha256": "77d3385287fa0a870866b6cce2587ce3718f0466235168ff8c36511076a6ab19"
+      "size": 10769408,
+      "sha256": "5c049ffeb0b74cb9a228fba246a2d5e68070f14acbc4e51b2f7b45348f6eeacf"
     },
     {
       "path": "binaries/xrGameSpy.dll",
@@ -45,57 +45,57 @@
     {
       "path": "binaries/xrNetServer.dll",
       "size": 90112,
-      "sha256": "db80cb6c80b8b8b8776d234fa9f6a4024e60ddcb1d1d64d50c4fc64deadf3c8e"
+      "sha256": "2e94161539ecbe229c11d958e624299864cf9a765b2a0c5bc0abd75ee6a448a3"
     },
     {
       "path": "binaries/xrODE.dll",
       "size": 239104,
-      "sha256": "b6a2c62eb670e660d725d7be4d6c7acbc37e04d6d527b78248010db63261d6d3"
+      "sha256": "0b64a80cf88b2562a454d7fd1b3f7d66a935476b4f2b11d95465366883994f49"
     },
     {
       "path": "binaries/xrParticles.dll",
       "size": 115712,
-      "sha256": "7b6d5d6429db93c3ec2c727d7a71b1f3308fc3ee1c01d528936c1efaf6352298"
+      "sha256": "fcb2b24f6e3488d536f9b33c94092476cffe255e8b167d042f02e0036b0104d2"
     },
     {
       "path": "binaries/xrRender_R1.dll",
       "size": 565760,
-      "sha256": "9279dab40907bcf80a46beaef41c0f7c1b72e61fc368cfd9a822358408508204"
+      "sha256": "ca1ba3b4b45ec3c62d75bffa1ce91a46219a52fedfe9e66bc6b199cb6cb6fd74"
     },
     {
       "path": "binaries/xrRender_R2.dll",
       "size": 730624,
-      "sha256": "ffa09a585ef68c74a8a8bea04432f3dc178d12d5e8b07cddc692c265af7e5f55"
+      "sha256": "a7325635e3068e55dd3897ffed60f13dca2c57b11f49210aebac23169c8ac1ae"
     },
     {
       "path": "binaries/xrSE_Factory.dll",
-      "size": 2048512,
-      "sha256": "014a008ad94616988cee43ddc42223de776b0eb87ce6f02806e4101f3c38ed92"
+      "size": 2052096,
+      "sha256": "acfae48819154083b8aa95e1d656fa87fcc76d4df02bbb401c367e431d3017c6"
     },
     {
       "path": "binaries/xrSound.dll",
       "size": 309248,
-      "sha256": "c89a12b233fa0ef177c097156e25bdce18e5b6e1bd396788e3d18ff8a32d15fb"
+      "sha256": "bf01ee5eea8c57e9828f15040017baf080114ca1ec21027117cb3b831faba734"
     },
     {
       "path": "binaries/xrXMLParser.dll",
       "size": 92160,
-      "sha256": "dff83479ed03f711a1b7a6e977f7b128efecc6893fd93ccf8f7678eb4d2b2672"
+      "sha256": "2b5e6ede3bfea61b545f600e70e23d0f55db845d8490dc2838f36d2a8602c265"
     },
     {
       "path": "gamedata.db_20_core",
-      "size": 19283489,
-      "sha256": "97bb533a4bdc5a9dc0f685af89792c31454f570c7258239facffd206f9a6d124"
+      "size": 19285098,
+      "sha256": "c8c6fade558b94b59ece3f05828a31c6fe471d1fc51e70c50c023ba3173ca02a"
     },
     {
       "path": "gamedata.db_21_locales",
-      "size": 5557657,
-      "sha256": "2c03e4b9fa15de2474d4ceeeb6bb5f510c689740d185c35b68da721e7346e17b"
+      "size": 5495701,
+      "sha256": "685654d04d2e3c30fbe3ffdcc3caa7430cdda1f4a62ef7638a1f992012ac8a2f"
     },
     {
       "path": "gamedata.db_22_assets",
-      "size": 19550224,
-      "sha256": "7609e1aecf6edaec22afba3920d2a01356781b38520d83cee00719d83a49a997"
+      "size": 29041821,
+      "sha256": "75dd9096b930f6e066f21b10f7c4257531c6badfea3cd91732738a96f5408260"
     }
   ],
   "delete": []
