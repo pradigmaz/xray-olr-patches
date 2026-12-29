@@ -1,11 +1,11 @@
 {
   "version": "3.2.2.2",
-  "revision": 1,
+  "revision": 2,
   "archive_url": "https://github.com/pradigmaz/xray-olr-patches/releases/download/v3.2.2.2/OLR_3.2.2.2_Hotfix.7z",
-  "archive_size": 50558085,
-  "archive_sha256": "77db277fcc07b3d8b909747d2dffd3089f2c34c95d08fd947fe62b60b2747ec3",
-  "notes_ru": "Кумулятивный хотфикс OLR 3.2.2.2 (x64): исправлен случайный вылет рендера при удалении источников света (в том числе в Катакомбах) и вылет при генерации динамических новостей о находке оружия в оффлайне; обновлена версия в главном меню (3.2.2.2); возвращена метка северного перехода из Бара на завод «Росток» на карте ПДА; исправлено смещение ранга и группировки Мессера на 16:9 и ошибки интерфейса 4:3 (ПДА, диалоги, обыск, инвентарь); возвращены эффекты на Болотах, в Мёртвом городе и на Янтаре; отключено моментальное удаление всех трупов монстров при каждом переходе между локациями. Включает все изменения 3.2.0–3.2.2.1.",
-  "notes_en": "Cumulative hotfix OLR 3.2.2.2 (x64): fixed a random renderer crash when removing light sources (including in the Catacombs) and a crash when generating dynamic news about stalkers finding weapons offline; updated main menu version string (3.2.2.2); restored the northern Bar to Rostok level changer marker on the PDA map; fixed Messer's rank and faction alignment in 16:9 and 4:3 UI layout bugs (PDA tasks, dialogs, carbody, inventory); restored disabled level effects on Swamps, Dead City, and Yantar; stopped instant removal of all monster corpses on every level transition so cleanup runs normally after blowouts and sleep. Includes all changes from 3.2.0–3.2.2.1.",
+  "archive_size": 50559151,
+  "archive_sha256": "d8443f72b26702ee3ddb82267173ee453fc5ff6d7f9a960b5f3331218a431aa5",
+  "notes_ru": "Кумулятивный хотфикс OLR 3.2.2.2 (x64, ревизия 2): исправлен вылет рендера при отрисовке теней от отключённых или сменивших сектор источников света (фонарики НПС и т.п.); исправлен случайный вылет рендера при удалении источников света (в том числе в Катакомбах) и вылет при генерации динамических новостей о находке оружия в оффлайне; обновлена версия в главном меню (3.2.2.2); возвращена метка северного перехода из Бара на завод «Росток» на карте ПДА; исправлено смещение ранга и группировки Мессера на 16:9 и ошибки интерфейса 4:3 (ПДА, диалоги, обыск, инвентарь); возвращены эффекты на Болотах, в Мёртвом городе и на Янтаре; отключено моментальное удаление всех трупов монстров при каждом переходе между локациями. Включает все изменения 3.2.0–3.2.2.1.",
+  "notes_en": "Cumulative hotfix OLR 3.2.2.2 (x64, rev 2): fixed a renderer crash when rendering shadows from disabled or sector-switching light sources (such as NPC flashlights); fixed a random renderer crash when removing light sources (including in the Catacombs) and a crash when generating dynamic news about stalkers finding weapons offline; updated main menu version string (3.2.2.2); restored the northern Bar to Rostok level changer marker on the PDA map; fixed Messer's rank and faction alignment in 16:9 and 4:3 UI layout bugs (PDA tasks, dialogs, carbody, inventory); restored disabled level effects on Swamps, Dead City, and Yantar; stopped instant removal of all monster corpses on every level transition so cleanup runs normally after blowouts and sleep. Includes all changes from 3.2.0–3.2.2.1.",
   "files": [
     {
       "path": "binaries/XR_3DA.exe",
@@ -60,12 +60,12 @@
     {
       "path": "binaries/xrRender_R1.dll",
       "size": 565760,
-      "sha256": "e28f8c6f3b2b0f4b18cad560cd53bcc194ffcc01f55841750b77bb127d3be208"
+      "sha256": "9cffdb83d2947463fffd2147f3425edbc078e64a2a65e5ee645c25c031878ecb"
     },
     {
       "path": "binaries/xrRender_R2.dll",
       "size": 730624,
-      "sha256": "b0a35a8003b1356ebdb3a87fe248c01bc61b926e57540325c588d4fde88f2604"
+      "sha256": "98784b781a6f556d86719cbc02237a9d373211036b66f03e04206639ed59895d"
     },
     {
       "path": "binaries/xrSE_Factory.dll",
