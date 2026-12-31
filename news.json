@@ -1,5 +1,30 @@
 [
   {
+    "id": "3.2.2.3",
+    "title_ru": "Хотфикс OLR 3.2.2.3 (x64)",
+    "title_en": "OLR 3.2.2.3 Hotfix (x64)",
+    "body_ru": "Кумулятивный хотфикс 3.2.2.3 для Oblivion Lost Remake 3.2 (01.01.2027).\n\nВключает все исправления из 3.2.0–3.2.2.2 и новые правки:\n- Исправлен вылет при выходе или перезагрузке сохранения после закрытия инвентаря\n- Исправлена замедленная анимация тени игрока от первого лица\n- Исправлено положение LR-300 в руках от третьего лица\n- Обновлён ВСС «Винторез» (модель с отключённой анимацией спринта) и исправлена иконка противогаза\n- Восстановлен нормальный масштаб 3D-превью оружия на широкоформатных экранах (16:9) с сохранением границ в 4:3\n- Возвращено правое выравнивание ранга, группировки и отношения под портретами на 16:9 и убрано уменьшение шрифта для названий группировок из двух слов с сохранением сокращения «...»\n- Обновлена полная китайская локализация (команда: 完全獨走, 意面安丘比, Nero, 怕黑的稀神阿斯, XianVG, Yuzuke, 小面包, AC6)\n- Обновлены турецкие субтитры (автор — giga_stalker)\n- OLR Launcher v2.0.8: обновлены титры переводчиков (добавлен giga_stalker и обновлён состав китайской команды)",
+    "body_en": "Cumulative hotfix 3.2.2.3 for Oblivion Lost Remake 3.2 (2027-01-01).\n\nIncludes all fixes from 3.2.0–3.2.2.2 and new updates:\n- Fixed a crash on disconnect or save reload after closing the inventory\n- Fixed slow-motion first-person player shadow animation\n- Fixed LR-300 third-person hand position\n- Updated VSS Vintorez (model with sprint animation disabled) and fixed the gasmask portrait icon\n- Restored full-size 3D weapon previews on widescreen (16:9) while keeping 4:3 frame bounds\n- Restored right alignment for rank, faction, and relation labels under portraits on 16:9 and stopped shrinking font size on two-word faction names while keeping '...' truncation\n- Updated complete Chinese localization (team: 完全獨走, 意面安丘比, Nero, 怕黑的稀神阿斯, XianVG, Yuzuke, 小面包, AC6)\n- Updated Turkish subtitles (by giga_stalker)\n- OLR Launcher v2.0.8: updated translator credits (added giga_stalker and updated the Chinese team list)",
+    "translations": {
+      "pl": {
+        "title": "Hotfix OLR 3.2.2.3 (x64)",
+        "body": "Kumulatywny hotfix 3.2.2.3 dla Oblivion Lost Remake 3.2 (01.01.2027).\n\nZawiera wszystkie poprawki z 3.2.0–3.2.2.2 oraz nowe zmiany:\n- Naprawiono wylot przy wyjściu lub przeładowaniu zapisu po zamknięciu ekwipunku\n- Naprawiono spowolnioną animację cienia gracza w widoku pierwszoosobowym\n- Poprawiono pozycję LR-300 w dłoniach w widoku trzecioosobowym\n- Zaktualizowano WSS Wintorez (model z wyłączoną animacją sprintu) oraz poprawiono ikonę maski przeciwgazowej\n- Przywrócono normalną skalę podglądu 3D broni na ekranach panoramicznych (16:9) z zachowaniem ramki w 4:3\n- Przywrócono wyrównanie do prawej dla rangi, frakcji i relacji pod portretami na 16:9 oraz usunięto zmniejszanie czcionki dla dwuwyrazowych nazw frakcji z zachowaniem skracania „...”\n- Zaktualizowano pełną chińską lokalizację (zespół: 完全獨走, 意面安丘比, Nero, 怕黑的稀神阿斯, XianVG, Yuzuke, 小面包, AC6)\n- Zaktualizowano tureckie napisy (autor — giga_stalker)\n- OLR Launcher v2.0.8: zaktualizowano listę autorów tłumaczeń (dodano giga_stalker i zaktualizowano skład zespołu chińskiego)"
+      },
+      "zh": {
+        "title": "OLR 3.2.2.3 热修补丁 (x64)",
+        "body": "Oblivion Lost Remake 3.2 累积热修补丁 3.2.2.3 (2027-01-01)。\n\n包含 3.2.0–3.2.2.2 的全部修复及新改动：\n- 修复关闭物品栏后退出或重新读档时的闪退\n- 修复第一人称玩家影子动画变慢的问题\n- 修复 LR-300 在第三人称手持时的位置偏移\n- 更新 VSS Vintorez（关闭冲刺动画的模型）并修复防毒面具头像图标\n- 恢复宽屏 (16:9) 下武器 3D 预览的正常缩放，同时保留 4:3 边框限制\n- 恢复 16:9 头像下方军衔、阵营与关系的右对齐，并停止缩小双词阵营名称的字体大小（保留“...”截断）\n- 更新完整简体中文本地化（汉化团队：完全獨走, 意面安丘比, Nero, 怕黑的稀神阿斯, XianVG, Yuzuke, 小面包, AC6）\n- 更新土耳其语字幕（作者：giga_stalker）\n- OLR Launcher v2.0.8：更新翻译人员鸣谢名单（新增 giga_stalker 并更新中文汉化团队名单）"
+      },
+      "tr": {
+        "title": "OLR 3.2.2.3 Düzeltme Paketi (x64)",
+        "body": "Oblivion Lost Remake 3.2 için kümülatif düzeltme paketi 3.2.2.3 (01.01.2027).\n\n3.2.0–3.2.2.2 sürümlerindeki tüm düzeltmeleri ve yeni değişiklikleri içerir:\n- Envanteri kapattıktan sonra oyundan çıkış veya kayıt yükleme sırasında oluşan çökme düzeltildi\n- Birinci şahıs oyuncu gölgesinin yavaş çekim animasyonu düzeltildi\n- Üçüncü şahıs görünümünde LR-300'ün ellerdeki konumu düzeltildi\n- VSS Vintorez güncellendi (koşma animasyonu devre dışı bırakılmış model) ve gaz maskesi portre simgesi düzeltildi\n- Geniş ekranlarda (16:9) silah 3D önizlemelerinin tam boyutu geri yüklendi (4:3 çerçeve sınırları korundu)\n- 16:9'da portrelerin altındaki rütbe, grup ve ilişki etiketlerinin sağa hizalanması geri yüklendi; iki kelimeli grup adlarında yazı tipi küçültme kaldırıldı ('...' kısaltması korundu)\n- Tam Çince yerelleştirme güncellendi (ekip: 完全獨走, 意面安丘比, Nero, 怕黑的稀神阿斯, XianVG, Yuzuke, 小面包, AC6)\n- Türkçe altyazılar güncellendi (hazırlayan: giga_stalker)\n- OLR Launcher v2.0.8: çevirmen emeği geçenler listesi güncellendi (giga_stalker eklendi ve Çince ekip listesi güncellendi)"
+      }
+    },
+    "date": "2027-01-01",
+    "tag": "v3.2.2.3",
+    "url": "https://github.com/pradigmaz/xray-olr-patches/releases/tag/v3.2.2.3",
+    "image_url": null
+  },
+  {
     "id": "3.2.2.2",
     "title_ru": "Хотфикс OLR 3.2.2.2 (x64, ревизия 2)",
     "title_en": "OLR 3.2.2.2 Hotfix (x64, rev 2)",
@@ -13,6 +38,10 @@
       "zh": {
         "title": "OLR 3.2.2.2 热修补丁 (x64, rev 2)",
         "body": "Oblivion Lost Remake 3.2 累积热修补丁 3.2.2.2 (rev 2, 2026-12-30)。\n\n包含 3.2.0–3.2.2.1 的全部修复及新改动：\n- 修复移除光源时（含地下墓穴）的随机渲染器崩溃\n- 修复渲染已禁用或切换区域光源（如 NPC 手电筒）阴影时的崩溃 (rev 2)\n- 修复生成离线潜行者拾取武器动态新闻时的崩溃\n- 更新主菜单显示的版本号 (3.2.2.2)\n- 恢复 PDA 地图上从酒吧前往罗斯托克工厂的北部切换点标记\n- 修复宽屏界面 (16:9) 下对话、交易与搜刮窗口中梅瑟军衔与阵营的偏移问题\n- 修复 4:3 界面问题：PDA 任务中返回按钮遮挡标题、对话中NPC名字遮挡长台词、“状态”行偏移与 3D 物品模型超出描述框，以及物品栏中梅瑟属性向左超出边框\n- 恢复此前禁用的地图特效（沼泽灵能光束、死城与琥珀厂特效）\n- 停用每次切换地图时立即清除所有变异体尸体的逻辑，恢复在喷发与睡眠后的正常清理"
+      },
+      "tr": {
+        "title": "OLR 3.2.2.2 Düzeltme Paketi (x64, rev 2)",
+        "body": "Oblivion Lost Remake 3.2 için kümülatif düzeltme paketi 3.2.2.2 (rev 2, 30.12.2026).\n\n3.2.0–3.2.2.1 sürümlerindeki tüm düzeltmeleri ve yeni değişiklikleri içerir:\n- Işık kaynakları kaldırılırken (Katakomblar dahil) oluşan rastgele işleyici çökmesi düzeltildi\n- Devre dışı bırakılan veya sektör değiştiren ışık kaynaklarının (NPC el fenerleri vb.) gölgelerini çizerken oluşan işleyici çökmesi düzeltildi (rev 2)\n- Stalker'ların çevrimdışında silah bulduğuna dair dinamik haberler oluşturulurken oluşan çökme düzeltildi\n- Ana menüde görüntülenen sürüm güncellendi (3.2.2.2)\n- PDA haritasında Bar'dan Rostok fabrikasına giden kuzey geçiş işareti geri yüklendi\n- Geniş ekran arayüzünde (16:9) diyalog, ticaret ve arama pencerelerinde Messer'in rütbe ve grup hizalaması düzeltildi\n- 4:3 arayüz hataları düzeltildi: PDA Görevler'de geri düğmesinin başlıkla çakışması, uzun diyalog satırlarında konuşmacı adının çakışması, Durum satırının kayması, 3D eşya modellerinin açıklama çerçevesinden taşması ve envanterde Messer'in özelliklerinin çerçevenin dışına kayması\n- Önceden devre dışı bırakılan harita efektleri geri yüklendi (Bataklık'taki psi-ışını, Ölü Şehir ve Yantar efektleri)\n- Her harita geçişinde tüm mutant cesetlerinin anında silinmesi kapatıldı — temizlik artık patlamalar ve uykudan sonra normal çalışıyor"
       }
     },
     "date": "2026-12-30",
@@ -34,6 +63,10 @@
       "zh": {
         "title": "OLR 3.2.2.1 热修补丁 (x64)",
         "body": "Oblivion Lost Remake 3.2 累积热修补丁 3.2.2.1 (2026-12-29)，无需重开新档。\n\n- Buildota Engine (x64) 引擎升级至 1.3 版本\n- 修复 NPC 无法搜刮尸体、不拾取神器且不参与离线 A-Life（交易、拾取物品、离线战斗）的严重错误\n- 更新模型与贴图：医生面部、带手套的新手夹克、盲犬首领、兜帽潜行者与记者；修复新手手部凹凸细节显示\n- 修复并扩展角色头像，为对话与 PDA 历史中的会说话变异体补充头像与正确名称，并修复对话框残留上一位 NPC 关系与名称隐藏的问题\n- 调整 PM 手枪屏幕位置，更新 VSS Vintorez（OLR 2.5 模型含卡壳动画），分离 AS Val 与 VSS 射击音效\n- 新增按地图区分的环境亮度调节（含地下设施）并修正护甲文本错别字\n- 提升引擎稳定性与性能：修复一系列罕见崩溃与卡死，加速角色骨骼蒙皮，修复音频设备选择，并修复主角死亡后继续射击或瞄准的问题"
+      },
+      "tr": {
+        "title": "OLR 3.2.2.1 Düzeltme Paketi (x64)",
+        "body": "Oblivion Lost Remake 3.2 için kümülatif düzeltme paketi 3.2.2.1 (29.12.2026). Yeni oyun gerekmez.\n\n- Buildota Engine (x64) 1.3 sürümüne güncellendi\n- NPC'lerin cesetleri yağmalamasını, artifakt toplamasını ve çevrimdışı A-Life'a (ticaret, eşya toplama, çevrimdışı çatışma) katılmasını engelleyen hata düzeltildi\n- Modeller ve dokular güncellendi: Doktor'un yüzü, eldivenli çaylak ceketleri, kör köpek lideri modeli, kapüşonlu stalker ve Gazeteci; çaylak ellerindeki kabartma (bump) görünümü düzeltildi\n- Karakter portreleri düzeltildi ve genişletildi; diyaloglarda ve PDA geçmişinde konuşan mutantlar için portreler ve doğru isimler eklendi\n- PM'nin ekrandaki konumu ayarlandı, VSS Vintorez güncellendi (tutukluk animasyonlu OLR 2.5 modeli) ve AS Val ile VSS Vintorez ateş sesleri ayrıldı\n- Harita bazında ortam parlaklığı ayarı eklendi (yeraltı bölümleri dahil) ve zırh açıklamalarındaki yazım hataları düzeltildi\n- Motor kararlılığı ve performansı artırıldı: bir dizi nadir çökme ve donma düzeltildi, karakter animasyonları hızlandırıldı, ses cihazı seçimi düzeltildi ve Messer'in öldükten sonra ateş etmeye veya nişan almaya devam etmesi engellendi"
       }
     },
     "date": "2026-12-29",
@@ -55,6 +88,10 @@
       "zh": {
         "title": "OLR 3.2.2 补丁 (x64)",
         "body": "Oblivion Lost Remake 3.2 累积补丁 3.2.2 (2026-12-27)。\n\n包含 3.2.1–3.2.1.3 的全部修复及重大更新：\n- 修复一系列引擎与脚本崩溃，包括“死区”打开 PDA 崩溃/卡死、异常放电装置崩溃、北部地图对话崩溃以及音量归零问题\n- 修复武器排障系统，并为 AKS-74、PM、沙漠之鹰与 VSS Vintorez 新增排障动画和音效\n- 修复长密码锁（含雷达地堡主控台）、蛤蟆/福波斯/情报贩子任务、食物腐败、喷发以及交互物体按 F 失效问题\n- 新增 TAA 时间抗锯齿及低配电脑优化（着色器与碰撞磁盘缓存、动态光照多线程剔除、远景太阳阴影缓存）\n- 优化高分辨率界面（物品栏/搜刮角色卡、PDA 联系人与对话历史、字体自适应）\n- 新增土耳其语本地化（含字幕，作者 giga_stalker）并在 Graffiti1CTT 字体中补全土耳其语字符"
+      },
+      "tr": {
+        "title": "OLR 3.2.2 Yaması (x64)",
+        "body": "Oblivion Lost Remake 3.2 için kümülatif yama 3.2.2 (27.12.2026).\n\n3.2.1–3.2.1.3 sürümlerindeki tüm düzeltmeleri ve büyük güncellemeleri içerir:\n- Bir dizi motor ve betik çökmesi, \"ölü bölgelerde\" PDA açma çökmesi/kilitlenmesi, anomali deşarj cihazı çökmesi, kuzey haritaları diyalog çökmesi ve ses seviyesinin sıfırlanması düzeltildi\n- Silah tutukluk giderme sistemi düzeltildi; AKS-74, PM, Desert Eagle ve VSS Vintorez için tutukluk giderme animasyonları ve sesleri eklendi\n- Uzun şifreli kilitler (Radar sığınağındaki ana konsol dahil), Toad/Phobos/Informant görevleri, yiyecek bozulması, patlamalar ve etkileşimli nesnelerde F tuşu kaybı düzeltildi\n- TAA kenar yumuşatma ve düşük sistem optimizasyonları eklendi (disk gölgelendirici ve çarpışma önbellekleri, dinamik ışıkta çoklu iş parçacıklı ayıklama, uzak güneş gölge önbelleği)\n- Yüksek çözünürlüklü arayüz iyileştirildi (envanter/yağma karakter kartları, PDA Kişiler ve diyalog geçmişi, otomatik yazı tipi ölçekleme)\n- Türkçe çeviri (altyazılar dahil; hazırlayan: giga_stalker) ve Graffiti1CTT yazı tipine Türkçe karakterler eklendi"
       }
     },
     "date": "2026-12-27",

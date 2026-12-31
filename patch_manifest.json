@@ -1,11 +1,11 @@
 {
-  "version": "3.2.2.2",
-  "revision": 2,
-  "archive_url": "https://github.com/pradigmaz/xray-olr-patches/releases/download/v3.2.2.2/OLR_3.2.2.2_Hotfix.7z",
-  "archive_size": 50559151,
-  "archive_sha256": "d8443f72b26702ee3ddb82267173ee453fc5ff6d7f9a960b5f3331218a431aa5",
-  "notes_ru": "Кумулятивный хотфикс OLR 3.2.2.2 (x64, ревизия 2): исправлен вылет рендера при отрисовке теней от отключённых или сменивших сектор источников света (фонарики НПС и т.п.); исправлен случайный вылет рендера при удалении источников света (в том числе в Катакомбах) и вылет при генерации динамических новостей о находке оружия в оффлайне; обновлена версия в главном меню (3.2.2.2); возвращена метка северного перехода из Бара на завод «Росток» на карте ПДА; исправлено смещение ранга и группировки Мессера на 16:9 и ошибки интерфейса 4:3 (ПДА, диалоги, обыск, инвентарь); возвращены эффекты на Болотах, в Мёртвом городе и на Янтаре; отключено моментальное удаление всех трупов монстров при каждом переходе между локациями. Включает все изменения 3.2.0–3.2.2.1.",
-  "notes_en": "Cumulative hotfix OLR 3.2.2.2 (x64, rev 2): fixed a renderer crash when rendering shadows from disabled or sector-switching light sources (such as NPC flashlights); fixed a random renderer crash when removing light sources (including in the Catacombs) and a crash when generating dynamic news about stalkers finding weapons offline; updated main menu version string (3.2.2.2); restored the northern Bar to Rostok level changer marker on the PDA map; fixed Messer's rank and faction alignment in 16:9 and 4:3 UI layout bugs (PDA tasks, dialogs, carbody, inventory); restored disabled level effects on Swamps, Dead City, and Yantar; stopped instant removal of all monster corpses on every level transition so cleanup runs normally after blowouts and sleep. Includes all changes from 3.2.0–3.2.2.1.",
+  "version": "3.2.2.3",
+  "revision": 1,
+  "archive_url": "https://github.com/pradigmaz/xray-olr-patches/releases/download/v3.2.2.3/OLR_3.2.2.3_Hotfix.7z",
+  "archive_size": 50878336,
+  "archive_sha256": "596f1ff25fa09e8d6098e5e5ab8ed0f551b312075eac8ba07e6fb7b2d9307205",
+  "notes_ru": "Кумулятивный хотфикс OLR 3.2.2.3 (x64): исправлен вылет при выходе или перезагрузке сохранения после закрытия инвентаря; исправлена замедленная анимация тени игрока от первого лица; исправлено положение LR-300 в руках от третьего лица; обновлён ВСС «Винторез» (модель с отключённой анимацией спринта) и исправлена иконка противогаза; восстановлен нормальный масштаб 3D-превью оружия на широкоформатных экранах (16:9) с сохранением границ в 4:3; возвращено правое выравнивание ранга, группировки и отношения под портретами на 16:9 и убрано уменьшение шрифта для названий группировок из двух слов (оставлено аккуратное сокращение с «...»); обновлена полная китайская локализация (команда: 完全獨走, 意面安丘比, Nero, 怕黑的稀神阿斯, XianVG, Yuzuke, 小面包, AC6) и турецкие субтитры (автор — giga_stalker). Включает все изменения 3.2.0–3.2.2.2.",
+  "notes_en": "Cumulative hotfix OLR 3.2.2.3 (x64): fixed a crash on disconnect or save reload after closing the inventory; fixed slow-motion first-person player shadow animation; fixed LR-300 third-person hand position; updated VSS Vintorez (model with sprint animation disabled) and fixed the gasmask portrait icon; restored full-size 3D weapon previews on widescreen (16:9) while keeping 4:3 frame bounds; restored right alignment for rank, faction, and relation labels under portraits on 16:9 and stopped shrinking font size on two-word faction names (keeping clean '...' truncation); updated the complete Chinese localization (team: 完全獨走, 意面安丘比, Nero, 怕黑的稀神阿斯, XianVG, Yuzuke, 小面包, AC6) and Turkish subtitles (by giga_stalker). Includes all changes from 3.2.0–3.2.2.2.",
   "files": [
     {
       "path": "binaries/XR_3DA.exe",
@@ -15,27 +15,27 @@
     {
       "path": "binaries/luabind.dll",
       "size": 121344,
-      "sha256": "6b567fddeb6ec6b76d3fd8dcf13d9a3717266e96a2baaf5d8aebcd035493652a"
+      "sha256": "551da1724e06f6aef2929f6fdf4675d2b648309d4700ecf0be213c3d14b34528"
     },
     {
       "path": "binaries/xrCDB.dll",
       "size": 79872,
-      "sha256": "fcefba981a50da1229cbf78e9d12cf226b51c31f9c7eacfc52d9cc933d12269d"
+      "sha256": "dd3b4f204859460dbf36f5e9c9bfe265f2e94d00184c3f969d09823bebcf3481"
     },
     {
       "path": "binaries/xrCore.dll",
       "size": 1532928,
-      "sha256": "f105f1eff6d438c0ee1a8eb2b83fceb58c273a149f8b22ee68db4e7fdd512d7c"
+      "sha256": "2c7168d3a547b6be1355f2dbcb4c69c35512a251be8f88129eb4dd521134d391"
     },
     {
       "path": "binaries/xrEngineCore.dll",
       "size": 1501184,
-      "sha256": "f93e90df978c598b65d38be4d33d3beb9bb3c934e0a5643dc37455e3f0d838a4"
+      "sha256": "931b8a9e05c53e78c83d65314fda5f01e6787fbd0966868f471cf786dc1d079f"
     },
     {
       "path": "binaries/xrGame.dll",
-      "size": 10769920,
-      "sha256": "cb8e8334809ada1e0155ce0ab5b5d9b61d55912e5f50c466e9c18c3810d7b598"
+      "size": 10769408,
+      "sha256": "2c2e7f3f50c0ab8edd9613b5adb8e84b2f23b94f38ab11fbf6aaac20cffd985b"
     },
     {
       "path": "binaries/xrGameSpy.dll",
@@ -45,7 +45,7 @@
     {
       "path": "binaries/xrNetServer.dll",
       "size": 90112,
-      "sha256": "59f5c421baf434f931731ec731ca7dbc2e7f2a77ac2da8b8f27e993fe8e0a485"
+      "sha256": "c51e22fe5b7f24c639fe70e8936f7e101cddb32160384842a3d5cbc646ad6f4d"
     },
     {
       "path": "binaries/xrODE.dll",
@@ -55,47 +55,47 @@
     {
       "path": "binaries/xrParticles.dll",
       "size": 115712,
-      "sha256": "7fada604ed535c39558bbcf15b142f5da1ef0f45de4f6cbc541a9edc59121d4c"
+      "sha256": "233621a362751f06acaa21798362a09cbd760925955b9dd8b8836b53be6ed54e"
     },
     {
       "path": "binaries/xrRender_R1.dll",
       "size": 565760,
-      "sha256": "9cffdb83d2947463fffd2147f3425edbc078e64a2a65e5ee645c25c031878ecb"
+      "sha256": "2181d49b497daab19ffda23c933f58dc48c21bf02dc312a39eba83b547a3a794"
     },
     {
       "path": "binaries/xrRender_R2.dll",
       "size": 730624,
-      "sha256": "98784b781a6f556d86719cbc02237a9d373211036b66f03e04206639ed59895d"
+      "sha256": "d620aa58c5427c09fb4d34dfbac292ee98bb4ae0455cdee396cc9fd22c99e11f"
     },
     {
       "path": "binaries/xrSE_Factory.dll",
       "size": 2052096,
-      "sha256": "262ad4f29dad4141676900bd45139a2226438961e1eb6fdcfae52882ad08410a"
+      "sha256": "e7bf0cfc00ae65288c3327342eee6a582bf35ec8037e97550cad557789cf765f"
     },
     {
       "path": "binaries/xrSound.dll",
       "size": 309248,
-      "sha256": "e09bc3432e63053f4df9325c8e87aca2b8a6d216297217fe7d71647c1905b5c2"
+      "sha256": "286f31ac11224488445fbfd98e141cbc459c021261b0db583239102a381c220d"
     },
     {
       "path": "binaries/xrXMLParser.dll",
       "size": 92160,
-      "sha256": "65900c1a4167415aee6dbefaf7ff1d9c4993597adb5d37a7228aa84dd24e0fb5"
+      "sha256": "b1d0364dc809944cfe9499a33b4b1aeea803c18003d8d6a8d2ed6d2018a72003"
     },
     {
       "path": "gamedata.db_20_core",
-      "size": 19284891,
-      "sha256": "ee528c0a33c1e94525c251d42121ed8c53449e6006a57ca92c6581e6a20bb737"
+      "size": 19285034,
+      "sha256": "300fef2acbaa0b0784ae824d78a0cff76aca76025293d29374d455c285ae21ca"
     },
     {
       "path": "gamedata.db_21_locales",
-      "size": 5495701,
-      "sha256": "685654d04d2e3c30fbe3ffdcc3caa7430cdda1f4a62ef7638a1f992012ac8a2f"
+      "size": 5616270,
+      "sha256": "31324e7f208671a20bc7509397d557d7ef1dc78803f2a201e8f291aa5bbfa0f2"
     },
     {
       "path": "gamedata.db_22_assets",
-      "size": 29041821,
-      "sha256": "75dd9096b930f6e066f21b10f7c4257531c6badfea3cd91732738a96f5408260"
+      "size": 29349974,
+      "sha256": "e43967b86bddce30d00258790444a77fa9c1f2949a3cf6d76a70129442935af7"
     }
   ],
   "delete": []

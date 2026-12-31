@@ -1,7 +1,11 @@
 {
-  "version": "2.0.6",
-  "url_win_x64": "https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.6/OLR_Launcher.exe",
-  "sha256_win_x64": "d5b54fbc524e77c8e8c4146cc6d022232c77af1b159acaa8b3cd4196faccc4af",
+  "version": "2.0.8",
+  "revision": 1,
+  "importance": "minor",
+  "notes_ru": "OLR Launcher v2.0.8: в титрах указан турецкий переводчик (giga_stalker) и обновлён состав команды китайской локализации.",
+  "notes_en": "OLR Launcher v2.0.8: credited the Turkish translator (giga_stalker) and updated the Chinese localization team roster.",
+  "url_win_x64": "https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.8/OLR_Launcher.exe",
+  "sha256_win_x64": "2a6a73b2fae17eb2a92ec3ecaffbe5f06cb77c357249b15efe92f0e91474fcbb",
   "url_linux_x64": "https://github.com/pradigmaz/xray-olr-patches/releases/download/launcher-v2.0.5/OLR_Launcher.AppImage",
   "sha256_linux_x64": "d763937ae16dfe68677de7167a73bdeb253d0340fff8597adb3888917c1054c6"
 }
