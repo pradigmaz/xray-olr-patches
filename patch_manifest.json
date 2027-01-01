@@ -1,11 +1,11 @@
 {
   "version": "3.2.2.3",
-  "revision": 1,
+  "revision": 2,
   "archive_url": "https://github.com/pradigmaz/xray-olr-patches/releases/download/v3.2.2.3/OLR_3.2.2.3_Hotfix.7z",
-  "archive_size": 50878336,
-  "archive_sha256": "596f1ff25fa09e8d6098e5e5ab8ed0f551b312075eac8ba07e6fb7b2d9307205",
-  "notes_ru": "Кумулятивный хотфикс OLR 3.2.2.3 (x64): исправлен вылет при выходе или перезагрузке сохранения после закрытия инвентаря; исправлена замедленная анимация тени игрока от первого лица; исправлено положение LR-300 в руках от третьего лица; обновлён ВСС «Винторез» (модель с отключённой анимацией спринта) и исправлена иконка противогаза; восстановлен нормальный масштаб 3D-превью оружия на широкоформатных экранах (16:9) с сохранением границ в 4:3; возвращено правое выравнивание ранга, группировки и отношения под портретами на 16:9 и убрано уменьшение шрифта для названий группировок из двух слов (оставлено аккуратное сокращение с «...»); обновлена полная китайская локализация (команда: 完全獨走, 意面安丘比, Nero, 怕黑的稀神阿斯, XianVG, Yuzuke, 小面包, AC6) и турецкие субтитры (автор — giga_stalker). Включает все изменения 3.2.0–3.2.2.2.",
-  "notes_en": "Cumulative hotfix OLR 3.2.2.3 (x64): fixed a crash on disconnect or save reload after closing the inventory; fixed slow-motion first-person player shadow animation; fixed LR-300 third-person hand position; updated VSS Vintorez (model with sprint animation disabled) and fixed the gasmask portrait icon; restored full-size 3D weapon previews on widescreen (16:9) while keeping 4:3 frame bounds; restored right alignment for rank, faction, and relation labels under portraits on 16:9 and stopped shrinking font size on two-word faction names (keeping clean '...' truncation); updated the complete Chinese localization (team: 完全獨走, 意面安丘比, Nero, 怕黑的稀神阿斯, XianVG, Yuzuke, 小面包, AC6) and Turkish subtitles (by giga_stalker). Includes all changes from 3.2.0–3.2.2.2.",
+  "archive_size": 50879267,
+  "archive_sha256": "212b7b0f42b1be257d6adfa7ce327aef234758d3d79159f063b73795ea210ea4",
+  "notes_ru": "Кумулятивный хотфикс OLR 3.2.2.3 (x64, ревизия 2): исправлена ошибка скрипта при закрытии инвентаря (ревизия 2); исправлен вылет при выходе или перезагрузке сохранения после закрытия инвентаря; исправлена замедленная анимация тени игрока от первого лица; исправлено положение LR-300 в руках от третьего лица; обновлён ВСС «Винторез» (модель с отключённой анимацией спринта) и исправлена иконка противогаза; восстановлен нормальный масштаб 3D-превью оружия на широкоформатных экранах (16:9) с сохранением границ в 4:3; возвращено правое выравнивание ранга, группировки и отношения под портретами на 16:9 и убрано уменьшение шрифта для названий группировок из двух слов (оставлено аккуратное сокращение с «...»); обновлена полная китайская локализация (команда: 完全獨走, 意面安丘比, Nero, 怕黑的稀神阿斯, XianVG, Yuzuke, 小面包, AC6) и турецкие субтитры (автор — giga_stalker). Включает все изменения 3.2.0–3.2.2.2.",
+  "notes_en": "Cumulative hotfix OLR 3.2.2.3 (x64, rev 2): fixed a Lua error when closing the inventory (rev 2); fixed a crash on disconnect or save reload after closing the inventory; fixed slow-motion first-person player shadow animation; fixed LR-300 third-person hand position; updated VSS Vintorez (model with sprint animation disabled) and fixed the gasmask portrait icon; restored full-size 3D weapon previews on widescreen (16:9) while keeping 4:3 frame bounds; restored right alignment for rank, faction, and relation labels under portraits on 16:9 and stopped shrinking font size on two-word faction names (keeping clean '...' truncation); updated the complete Chinese localization (team: 完全獨走, 意面安丘比, Nero, 怕黑的稀神阿斯, XianVG, Yuzuke, 小面包, AC6) and Turkish subtitles (by giga_stalker). Includes all changes from 3.2.0–3.2.2.2.",
   "files": [
     {
       "path": "binaries/XR_3DA.exe",
@@ -84,8 +84,8 @@
     },
     {
       "path": "gamedata.db_20_core",
-      "size": 19285034,
-      "sha256": "300fef2acbaa0b0784ae824d78a0cff76aca76025293d29374d455c285ae21ca"
+      "size": 19285027,
+      "sha256": "f042a1bcd502b93c4a7aa6bb6924f9ea796689397d9078df8e99a429640d50d0"
     },
     {
       "path": "gamedata.db_21_locales",
