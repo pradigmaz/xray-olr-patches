@@ -1,11 +1,11 @@
 {
   "version": "3.2.2.3",
-  "revision": 2,
+  "revision": 3,
   "archive_url": "https://github.com/pradigmaz/xray-olr-patches/releases/download/v3.2.2.3/OLR_3.2.2.3_Hotfix.7z",
-  "archive_size": 50879267,
-  "archive_sha256": "212b7b0f42b1be257d6adfa7ce327aef234758d3d79159f063b73795ea210ea4",
-  "notes_ru": "Кумулятивный хотфикс OLR 3.2.2.3 (x64, ревизия 2): исправлена ошибка скрипта при закрытии инвентаря (ревизия 2); исправлен вылет при выходе или перезагрузке сохранения после закрытия инвентаря; исправлена замедленная анимация тени игрока от первого лица; исправлено положение LR-300 в руках от третьего лица; обновлён ВСС «Винторез» (модель с отключённой анимацией спринта) и исправлена иконка противогаза; восстановлен нормальный масштаб 3D-превью оружия на широкоформатных экранах (16:9) с сохранением границ в 4:3; возвращено правое выравнивание ранга, группировки и отношения под портретами на 16:9 и убрано уменьшение шрифта для названий группировок из двух слов (оставлено аккуратное сокращение с «...»); обновлена полная китайская локализация (команда: 完全獨走, 意面安丘比, Nero, 怕黑的稀神阿斯, XianVG, Yuzuke, 小面包, AC6) и турецкие субтитры (автор — giga_stalker). Включает все изменения 3.2.0–3.2.2.2.",
-  "notes_en": "Cumulative hotfix OLR 3.2.2.3 (x64, rev 2): fixed a Lua error when closing the inventory (rev 2); fixed a crash on disconnect or save reload after closing the inventory; fixed slow-motion first-person player shadow animation; fixed LR-300 third-person hand position; updated VSS Vintorez (model with sprint animation disabled) and fixed the gasmask portrait icon; restored full-size 3D weapon previews on widescreen (16:9) while keeping 4:3 frame bounds; restored right alignment for rank, faction, and relation labels under portraits on 16:9 and stopped shrinking font size on two-word faction names (keeping clean '...' truncation); updated the complete Chinese localization (team: 完全獨走, 意面安丘比, Nero, 怕黑的稀神阿斯, XianVG, Yuzuke, 小面包, AC6) and Turkish subtitles (by giga_stalker). Includes all changes from 3.2.0–3.2.2.2.",
+  "archive_size": 50878518,
+  "archive_sha256": "e4e2c2ece0c7e87f7282d72649c23c1963a4df2a4919175f3b3850abbc57ceff",
+  "notes_ru": "Кумулятивный хотфикс OLR 3.2.2.3 (x64, ревизия 3): исправлено положение LR-300 в руках игрока и НПС (ревизия 3); исправлена метка на первую аномалию на Кордоне (ревизия 3); исправлена ошибка скрипта при закрытии инвентаря (ревизия 2); исправлен вылет при выходе или перезагрузке сохранения после закрытия инвентаря; исправлена замедленная анимация тени игрока от первого лица; исправлено положение LR-300 в руках от третьего лица; обновлён ВСС «Винторез» (модель с отключённой анимацией спринта) и исправлена иконка противогаза; восстановлен нормальный масштаб 3D-превью оружия на широкоформатных экранах (16:9) с сохранением границ в 4:3; возвращено правое выравнивание ранга, группировки и отношения под портретами на 16:9 и убрано уменьшение шрифта для названий группировок из двух слов (оставлено аккуратное сокращение с «...»); обновлена полная китайская локализация (команда: 完全獨走, 意面安丘比, Nero, 怕黑的稀神阿斯, XianVG, Yuzuke, 小面包, AC6) и турецкие субтитры (автор — giga_stalker). Включает все изменения 3.2.0–3.2.2.2.",
+  "notes_en": "Cumulative hotfix OLR 3.2.2.3 (x64, rev 3): fixed LR-300 position in player and NPC hands (rev 3); fixed the marker for the first anomaly in Cordon (rev 3); fixed a Lua error when closing the inventory (rev 2); fixed a crash on disconnect or save reload after closing the inventory; fixed slow-motion first-person player shadow animation; fixed LR-300 third-person hand position; updated VSS Vintorez (model with sprint animation disabled) and fixed the gasmask portrait icon; restored full-size 3D weapon previews on widescreen (16:9) while keeping 4:3 frame bounds; restored right alignment for rank, faction, and relation labels under portraits on 16:9 and stopped shrinking font size on two-word faction names (keeping clean '...' truncation); updated the complete Chinese localization (team: 完全獨走, 意面安丘比, Nero, 怕黑的稀神阿斯, XianVG, Yuzuke, 小面包, AC6) and Turkish subtitles (by giga_stalker). Includes all changes from 3.2.0–3.2.2.2.",
   "files": [
     {
       "path": "binaries/XR_3DA.exe",
@@ -84,8 +84,8 @@
     },
     {
       "path": "gamedata.db_20_core",
-      "size": 19285027,
-      "sha256": "f042a1bcd502b93c4a7aa6bb6924f9ea796689397d9078df8e99a429640d50d0"
+      "size": 19285038,
+      "sha256": "35ce88f6acef2e5ffc23d0f1c18e9c390591d3742d1819619825d7c5fd8ff289"
     },
     {
       "path": "gamedata.db_21_locales",
